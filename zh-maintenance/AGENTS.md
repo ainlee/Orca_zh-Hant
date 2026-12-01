@@ -14,6 +14,8 @@
 ## 標準流程
 
 > **專案定位（固定）**：本專案是「繁體中文（台灣）語系社群插件」維護。**不再向官方 `stablyai/orca` 提交翻譯/程式碼，也不再開官方 PR**。回歸插件本身，專注把 `Orca_zh-Hant` 做好；符合 Orca 目前以社群插件發佈語系的模式。
+>
+> **單人維護簡化**：驗證通過後，可直接更新 `main` 並發版；**不強制自開 PR 再合併**。PR 僅在需要審查記錄/CI 時選用。
 
 1. **更新上游/合併翻譯**（在 `zh-maintenance`）：
    ```powershell
@@ -28,8 +30,8 @@
    npm run publish:zh-hant
    ```
    `publish.mjs` 只複製 `config.publish` 指定的桌面/行動/插件 `zh-Hant.json` 到暫存 clone，commit 後推 `i18n/zh-hant-coverage`。遠端同名分支有舊歷史時會用 `--force-with-lease` 更新發佈分支。
-4. **開 PR 並合併**：`ainlee/Orca_zh-Hant` `i18n/zh-hant-coverage -> main`。確認後合併；可用 `gh pr create` / `gh pr merge --merge`。
-5. **若要讓 Orca 社群市場偵測新版本**（僅在需要發布 plugin 版本時）：在 `Orca_zh-Hant` 更新 `orca-plugin.json` `version`、建立 `vX.Y.Z` tag、push `main` + tag。**僅合併 main 不會讓社群目錄/`orca plugin update` 看到新版本**。版本/tag 規則以 `Orca_zh-Hant` 的 [AGENTS.md](https://github.com/ainlee/Orca_zh-Hant/blob/main/AGENTS.md) 為準；此步驟執行前確認。
+   - **單人簡化**：確認內容正確後，可將發佈分支變更併入 `main` 並直接推送，不必開 PR。
+4. **發版（社群市場更新時）**：在 `main` 更新 `orca-plugin.json` `version`（`X.Y.Z`）、建立 `vX.Y.Z` tag、push `main` + tag。**市場偵測依據是 `main` 上的 version + `vX.Y.Z` tag，不是 PR**。版本/tag 規則以 `Orca_zh-Hant` 的 [AGENTS.md](https://github.com/ainlee/Orca_zh-Hant/blob/main/AGENTS.md) 為準；外部推送前確認。
 
 ## 禁止事項
 

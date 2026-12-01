@@ -77,7 +77,8 @@ npm run publish:zh-hant     # 發佈 zh-Hant.json 到 ainlee/Orca_zh-Hant
 - **不要推送官方 `origin`（stablyai/orca）**；`origin` 僅用於抓取上游。
 - `publish.mjs` 會暫存 clone `Orca_zh-Hant`，只複製 `config.publish` 指定的桌面/行動/插件 `zh-Hant.json`，commit 後推送到 `publish.branch`。這可避免 `orca-zh` 內含上游歷史/partial clone 物件造成直接推送失敗。
 - 發佈分支若已有舊遠端歷史，`publish.mjs` 會用 `--force-with-lease` 更新（發佈內容以 zh-maintenance 產出為準）。
-- 推送後在 `Orca_zh-Hant` 開 PR `i18n/zh-hant-coverage -> main` 並合併。**僅合併 main 不會讓 Orca 社群市場偵測新版本**；需要市場更新時，另在 `Orca_zh-Hant` 更新 `orca-plugin.json` 版本、打 `vX.Y.Z` tag、push main+tag（見該 repo AGENTS）。
+- 單人維護時，確認檢查通過後可將發佈變更直接併入 `main` 並推送，**不強制開 PR**；需要審查記錄/CI 時再開 PR。
+- **Orca 社群市場偵測新版本的條件是 `main` 上的新 `orca-plugin.json` version + 對應 `vX.Y.Z` tag**，不是 PR。需要市場更新時，在 `Orca_zh-Hant` 更新版本、打 `vX.Y.Z` tag、push `main` + tag（見該 repo AGENTS）。
 - 推送前仍應先 `npm run check`；外部推送屬離開本機操作，執行前需確認。
 
 ## 注意事項

@@ -70,19 +70,24 @@ node config/scripts/localization/catalog-validation/protected-copy-keys.mjs
 - **禁止**把 `orca-zh` commit/history 直接推到 `Orca_zh-Hant`。
 
 ### 4. 發佈到 Orca_zh-Hant（外部操作前確認）
-在 `zh-maintenance`：
-```powershell
-npm run publish:zh-hant:dry   # 可選
-npm run publish:zh-hant
-```
-- `publish.mjs` 只複製 `config.publish` 指定的桌面/行動/插件 `zh-Hant.json` 到暫存 clone，commit 後推 `i18n/zh-hant-coverage`。
-- 遠端同名分支有舊歷史時，腳本會用 `--force-with-lease` 更新發佈分支。
+單人維護時，**不強制開 PR**；確認檢查通過後，直接更新 `main` 並發版即可。
 
-### 5. PR / 合併 / 發版（外部操作前確認）
-1. 開 PR：`ainlee/Orca_zh-Hant` `i18n/zh-hant-coverage -> main`。
-2. 檢查通過後合併。
-3. 若要讓 Orca 社群市場偵測新版本：在 `main` bump `orca-plugin.json` `version`（三段式），建立 `vX.Y.Z` tag，push `main` + tag。
+在 `zh-maintenance` 可用發佈腳本產出變更：
+```powershell
+npm run publish:zh-hant:dry   # 可選，先看會產出什麼
+npm run publish:zh-hant       # 只複製指定語系檔到暫存 clone，commit 後推 i18n/zh-hant-coverage
+```
+- `publish.mjs` 只複製 `config.publish` 指定的桌面/行動/插件 `zh-Hant.json`，不推 `orca-zh` 歷史。
+- 遠端同名分支有舊歷史時，腳本會用 `--force-with-lease` 更新發佈分支。
+- **簡化流程**：可將發佈分支內容 fast-forward/合併到 `main` 後直接推送；若未來需要審查記錄或 CI，也可選擇開 PR，但不是單人維護的必要工序。
+
+### 5. 發版（外部操作前確認）
+1. 確認要發布的 catalog 已在 `main`（含 `locales/zh-Hant.json`、必要的對照檔同步）。
+2. 在 `main` bump `orca-plugin.json` `version`（三段式 `X.Y.Z`）。
+3. 建立 `vX.Y.Z` tag，push `main` + tag。
 4. 社群目錄等待自動掃描；可到 `https://orca.dev/plugins/ainlee/Orca_zh-Hant` 確認。
+
+> **重點**：Orca 社群市場偵測更新的條件是 `main` 上的新 `version` + 對應 `vX.Y.Z` tag；**不是 PR 本身**。
 
 ## 禁止事項
 
@@ -98,6 +103,6 @@ npm run publish:zh-hant
 - [ ] 上游工作區：官方 localization 驗證通過
 - [ ] `locales/zh-Hant.json`、`src/.../zh-Hant.json`、`mobile/.../zh-Hant.json` 已同步
 - [ ] `orca-plugin.json` version 已更新（`X.Y.Z`）
-- [ ] PR 已合併到 `main`
-- [ ] `vX.Y.Z` tag 已 push（若要社群目錄更新）
+- [ ] 要發布的變更已在 `main`（不強制經 PR）
+- [ ] `orca-plugin.json` `version` 已更新為 `X.Y.Z`，且 `vX.Y.Z` tag 已 push 到正確 commit（若要社群目錄更新）
 - [ ] 安裝驗證通過：`orca plugin install/update`、Settings > Language 可選、主要畫面無大量英文 fallback
