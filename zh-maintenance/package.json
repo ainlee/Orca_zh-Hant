@@ -10,6 +10,7 @@
     "apply": "node scripts/apply.mjs",
     "refresh": "node scripts/refresh.mjs",
     "publish:zh-hant": "node scripts/publish.mjs",
-    "publish:zh-hant:dry": "node scripts/publish.mjs --dry-run"
+    "publish:zh-hant:dry": "node scripts/publish.mjs --dry-run",
+    "release:align": "node scripts/release-orchestrator.mjs"
   }
 }
