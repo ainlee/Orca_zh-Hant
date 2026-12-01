@@ -1113,7 +1113,14 @@
       "openingWorkspace": "正在開啟工作區",
       "checkingHost": "正在檢查主機",
       "downloadingLatestApp": "正在下載最新版應用程式",
-      "downloadProgressFromHost": "來自 {{host}} · {{progress}}"
+      "downloadProgressFromHost": "來自 {{host}} · {{progress}}",
+      "sameBuildFailed": "你的電腦仍在提供相同的應用程式建置版本。請在電腦上更新 Orca 或查看診斷資訊。",
+      "generationUnreadableDetail": "無法讀取已快取的應用程式檔案。",
+      "pageFaultDetail": "開啟應用程式時發生錯誤。",
+      "documentLoadTimeoutDetail": "應用程式載入時間過長。",
+      "pageReadyTimeoutDetail": "應用程式已載入，但未能完成啟動。",
+      "documentLoadFailedDetail": "無法載入頁面。",
+      "diagnostics": "診斷"
     },
     "pageRouteUnavailable": {
       "updateTitle": "更新 Orca",
@@ -1125,6 +1132,11 @@
     },
     "downloadProgress": {
       "megabytes": "{{received}} / {{total}} MB"
+    },
+    "iosTooOld": {
+      "update": "Orca 需要 iOS {{version}} 以上版本。請在「設定」>「一般」>「軟體更新」中更新。",
+      "cannotUpdate": "Orca 需要 iOS {{version}} 以上版本，但此裝置無法安裝。",
+      "noUpdateOffered": "如果沒有顯示可用的更新，Orca 將無法在此裝置上執行。"
     }
   },
   "navigation": {
@@ -1588,6 +1600,8 @@
       "runArchiveTitle": "執行 {{repoName}} 的封存腳本？",
       "archiveScriptChangedTitle": "{{repoName}} 的封存腳本已變更",
       "archiveDescription": "此存放庫的 orca.yaml 會在刪除工作區之前執行。僅在信任此存放庫時才執行。",
+      "archiveSharedFolderDescription": "此專案的所有工作區共用資料夾 {{folder}}。此專案 orca.yaml 中的封存指令碼會在刪除工作區前於該資料夾執行。請僅在信任此專案時執行。",
+      "archiveSharedFolderUnnamedDescription": "此專案的所有工作區共用一個資料夾。此專案 orca.yaml 中的封存指令碼會在刪除工作區前於該資料夾執行。請僅在信任此專案時執行。",
       "archiveScriptLabel": "封存腳本",
       "newArchiveScriptLabel": "新的封存腳本",
       "runOnce": "執行一次",
@@ -3958,6 +3972,8 @@
     },
     "agentMessage": {
       "open": "開啟 {{name}}",
+      "foldedCount": "{{count}} 則訊息",
+      "foldedSinglePreview": "{{subject}}，還有另外 {{more}} 則",
       "row": {
         "started": "已開始",
         "forItems": "針對",
@@ -4103,7 +4119,8 @@
       "pasteHint": "當瀏覽器跳轉到無法載入的頁面時，複製其網址並貼到此處。",
       "manage": "管理 MCP 伺服器",
       "stillFailing": "重新連線後仍然失敗。",
-      "needsNewerOrca": "請更新 {{host}} 上的 Orca，才能在此管理 MCP 伺服器。"
+      "needsNewerOrca": "請更新 {{host}} 上的 Orca，才能在此管理 MCP 伺服器。",
+      "pasteHintCopyLink": "瀏覽器無法自動開啟。請點擊「複製連結」，在瀏覽器中開啟，然後將最終位址貼回這裡。"
     },
     "selectionQuote": {
       "action": "引用",
@@ -4155,7 +4172,15 @@
         "dismiss": "關閉",
         "notSent": "無法傳送給機器人。請再試一次。",
         "notNow": "暫不",
-        "heading": "新機器人"
+        "heading": "新機器人",
+        "runsOn": "在 {{agent}} 上執行",
+        "runsOnLike": "在 {{agent}} 上執行，與 {{bot}} 相同",
+        "asksFor": "需要 {{agent}}",
+        "agentUnavailable": "需要 {{agent}} · {{reason}}。請編輯以選擇代理。",
+        "notOnComputer": "不在 {{computer}} 上",
+        "checkFailed": "無法檢查 {{computer}}",
+        "agentOff": "在 {{computer}} 的代理設定中已關閉",
+        "cantRunOn": "無法在 {{computer}} 上執行"
       },
       "toolAdded": {
         "added": "已新增",
@@ -5867,7 +5892,9 @@
       "botsOffOn": "{{host}} 上的機器人已關閉",
       "updateDesktopFirst": "先更新 {{host}} 上的 Orca",
       "checking": "檢查中…",
-      "longerPurposeNeedsNewerOrca": "用途超過 200 個字元。請縮短，或更新以支援更長的內容。"
+      "longerPurposeNeedsNewerOrca": "用途超過 200 個字元。請縮短，或更新以支援更長的內容。",
+      "agentAsked": "{{bot}} 請求使用 {{agent}}。",
+      "agentAskedUnavailableOn": "{{bot}} 請求使用 {{agent}}，但 {{computer}} 無法執行。"
     },
     "connectorOffer": {
       "connected": "已連線",
@@ -6556,7 +6583,11 @@
           "linked": "{{chat}} 已將 {{link}} 連結到 {{items}}"
         },
         "anotherChat": "另一個對話",
-        "anotherAgent": "另一個代理程式"
+        "anotherAgent": "另一個代理程式",
+        "forBotLead": "致",
+        "forBot": "致 {{name}}",
+        "itemUpdate": "項目更新",
+        "itemUpdateForBot": "項目更新，致 {{name}}"
       },
       "status": {
         "planned": "已規劃",
@@ -6756,7 +6787,8 @@
         "skipped": "已略過",
         "notNow": "暫不",
         "heldImagesLimit": "你的回答會作為一則留言送出，一則留言最多包含 {{max}} 張照片。請移除一些後再試一次。",
-        "heldSkillsLimit": "你的回答會作為一則留言送出，一則留言最多包含 {{max}} 個技能。請移除一些後再試一次。"
+        "heldSkillsLimit": "你的回答會作為一則留言送出，一則留言最多包含 {{max}} 個技能。請移除一些後再試一次。",
+        "heldTextLimit": "你的回答會作為一則留言送出，一則留言最多 {{max}} 個字元。請縮短某則回答後再試一次。"
       },
       "readFailedClosedPage": "無法讀取更多已關閉的事項。",
       "skillLimit": "訊息未傳送。請最多選擇 {{limit}} 個技能檔案後再試一次。"
@@ -7175,6 +7207,7 @@
       "back": "返回工具",
       "problem": "問題",
       "wontStart": "無法啟動",
+      "keyMissing": "找不到已儲存的金鑰",
       "unconfirmed": "未確認",
       "checkAgain": "再次檢查",
       "uses": "使用",
@@ -7339,6 +7372,7 @@
         "rateLimited": "嘗試次數過多。請等一分鐘後再試。",
         "slackUnavailable": "Slack 沒有回應。請再試一次。",
         "slackRefused": "Slack 拒絕設定應用程式。",
+        "slackRefusedReason": "Slack 拒絕設定該應用程式：{{reason}}",
         "unknownBot": "Orca Cloud 尚未見過這個機器人。請稍後再試。",
         "wrongWorkspace": "這個機器人的 Slack 應用程式在另一個工作區。請先從 Slack 中移除它。",
         "notInstalled": "請先將此機器人新增至 Slack。",
@@ -7355,6 +7389,8 @@
         "createShort": "建立",
         "settingUp": "正在設定你的 Slack 應用程式…",
         "readyTitle": "你的 Slack 應用程式已就緒",
+        "prepare": "繼續設定此機器人的 Slack 應用程式，然後在 Slack 中核准。",
+        "continue": "繼續設定",
         "readyDetail": "請在 Slack 中核准以完成設定。若你的工作區需要管理員核准新應用程式，{{name}} 會在他們核准後加入。",
         "approve": "在 Slack 中核准",
         "waiting": "正在等待 Slack…",
@@ -8341,7 +8377,12 @@
       "botsOffByTeam": "你的團隊已關閉機器人，因此 Orca 略過了此次執行。",
       "botMissing": "執行這個自動化的機器人已不存在。",
       "botFolderMissing": "機器人的資料夾已無法使用。",
-      "botPaused": "{{bot}} 已暫停，因此 Orca 略過了這次執行。"
+      "botPaused": "{{bot}} 已暫停，因此 Orca 略過了這次執行。",
+      "earlierRunQueued": "先前的排程執行仍在等待啟動，因此 Orca 略過了這次執行。",
+      "precheckDidNotExit": "預檢未在 {{seconds}} 秒內結束。",
+      "newWorkspaceDidNotStart": "新工作區及其代理未在 {{seconds}} 秒內啟動。",
+      "chatDidNotTakeRun": "代理的聊天未在 {{seconds}} 秒內接收此執行。",
+      "terminalDidNotStart": "代理的終端機未在 {{seconds}} 秒內啟動。"
     },
     "botTarget": {
       "fieldLabel": "機器人或專案",
@@ -8747,7 +8788,6 @@
     "fromPlugins": "來自外掛",
     "inYourAgents": "在你的代理程式中",
     "needsSignIn": "需要登入",
-    "wontStart": "無法啟動",
     "signIn": "登入",
     "projectsOnly": "僅限 {{projects}}",
     "moreFor": "{{name}} 的更多操作",
@@ -8798,7 +8838,37 @@
     "workspacesAllButCount": "全部（排除 {{count}} 個）",
     "headerMissing": "請填寫 {{header}} 才能新增此伺服器。",
     "servers": "伺服器",
-    "unreadable": "無法開啟已儲存的登入或金鑰。請重新登入。"
+    "headerTokenPlaceholder": "貼上權杖（會自動加上 {{prefix}}）",
+    "headerPrefixHint": "貼上你的權杖（會自動加上 {{prefix}}）",
+    "envVar": "環境變數",
+    "envName": "名稱",
+    "envValue": "值",
+    "commandFailed": "找不到指令",
+    "cantReach": "無法連線到 {{host}}",
+    "credentials": "憑證",
+    "unreadableCommand": "無法開啟已儲存的環境值，請在下方重新輸入。",
+    "reenterHeader": "重新輸入標頭",
+    "reenterHeadersNote": "儲存後會取代此伺服器所有已儲存的標頭。儲存前請輸入其所需的每個標頭。",
+    "reenterEnv": "重新輸入環境值",
+    "turnAllOff": "全部關閉",
+    "connecting": "正在連線到 {{host}}…",
+    "addedMany": "已新增 {{count}} 個伺服器",
+    "workspacesAddedLater": "之後新增的工作區",
+    "appliesBusy_one": "套用於新工作階段 · {{count}} 個忙碌中工作階段",
+    "appliesBusy_other": "套用於新工作階段 · {{count}} 個忙碌中工作階段",
+    "appliesWithBusy": "套用於新工作階段 · {{count}} 個忙碌",
+    "restartSessions_one": "重新啟動 {{count}} 個工作階段",
+    "restartSessions_other": "重新啟動 {{count}} 個工作階段",
+    "restartSkippedOnly_one": "無法重新啟動 {{count}} 個工作階段（忙碌或已關閉）",
+    "restartSkippedOnly_other": "無法重新啟動 {{count}} 個工作階段（忙碌或已關閉）",
+    "restartNoneLeft": "沒有需要重新啟動的工作階段",
+    "restartedWithSkipped_one": "已重新啟動 {{count}} 個工作階段 · 跳過 {{skipped}} 個",
+    "restartedWithSkipped_other": "已重新啟動 {{count}} 個工作階段 · 跳過 {{skipped}} 個",
+    "restarted_one": "已重新啟動 {{count}} 個工作階段",
+    "restarted_other": "已重新啟動 {{count}} 個工作階段",
+    "workspacesCount_one": "{{count}} 個工作區",
+    "workspacesCount_other": "{{count}} 個工作區",
+    "unreadableHttp": "無法開啟已儲存的登入或金鑰。請重新登入，或在下方重新輸入其標頭。"
   },
   "hostFolders": {
     "chooseFolderTitle": "選擇資料夾",
