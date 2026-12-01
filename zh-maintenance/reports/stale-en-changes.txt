@@ -1,0 +1,194 @@
+KEY: browser.reopenOnServer.action
+OLD: Reopen on server
+NEW: Open on server
+ZH : 在伺服器上重新開啟
+
+KEY: browser.reopenOnServer.pending
+OLD: Reopening…
+NEW: Opening…
+ZH : 正在重新開啟…
+
+KEY: browser.reopenOnServer.caveat
+OLD: This opens a new page on the remote host at this page’s last address. Signed-in and other transient page state may differ, and a page that came from a form submission opens blank.
+NEW: Opens on the server at this page’s last address. Sign-in state may differ.
+ZH : 這會在遠端主機上，以此頁面上次的網址開啟新頁面。登入狀態及其他暫存狀態可能不同；透過表單提交開啟的頁面則會顯示空白。
+
+KEY: settings.browser.passwords.deleteAllConfirmDescription
+OLD: Every saved password in the {{profile}} profile is permanently deleted. This can’t be undone.
+NEW: All saved passwords, notes, and never-save sites in the {{profile}} profile will be permanently deleted. This can’t be undone.
+ZH : {{profile}} 設定檔中所有已儲存的密碼將被永久刪除，此操作無法復原。
+
+KEY: settings.bots.memoryHistory.chat
+OLD: Chat "{{title}}"
+NEW: Chat “{{title}}”
+ZH : 對話「{{title}}」
+
+KEY: settings.bots.tools.details.authHint
+OLD: If the server needs browser sign-in, Connect appears after its native check.
+NEW: If the server needs browser sign-in, Sign in appears after its native check.
+ZH : 若伺服器需要瀏覽器登入，Connect 會在其原生檢查後出現。
+
+KEY: auto.components.NewWorkspaceComposerCard.addSshHostHint
+OLD: Use an existing machine over SSH
+NEW: Connect over SSH
+ZH : 透過 SSH 使用現有機器
+
+KEY: auto.components.NewWorkspaceComposerCard.addRemoteOrcaServerHint
+OLD: Pair another Orca runtime
+NEW: Orca on another computer
+ZH : 配對另一個 Orca 執行環境
+
+KEY: auto.components.PullRequestPage.dd94111c18
+OLD: Collapse All
+NEW: Collapse all
+ZH : 全部摺疊
+
+KEY: auto.components.PullRequestPage.eb722a5a8c
+OLD: Expand All
+NEW: Expand all
+ZH : 全部展開
+
+KEY: auto.components.TaskPage.eec0c5c079
+OLD: Search Linear issues...
+NEW: Search...
+ZH : 搜尋 Linear 議題...
+
+KEY: auto.components.sidebar.AddRepoHostSelector.addSshHostDetail
+OLD: Use an existing machine over SSH.
+NEW: Connect to a machine over SSH.
+ZH : 透過 SSH 使用現有機器。
+
+KEY: auto.components.sidebar.AddRepoHostSelector.addRemoteServerDetail
+OLD: Pair with Orca running on another computer.
+NEW: Orca on another computer, no SSH needed.
+ZH : 與另一台電腦上執行的 Orca 配對。
+
+KEY: auto.components.sidebar.AddRemoteHostDialog.serverDescription
+OLD: Pair with Orca running on another computer.
+NEW: Pair with Orca on another computer on the same network.
+ZH : 與另一台電腦上執行的 Orca 配對。
+
+KEY: auto.components.sidebar.AddWslHostFormPanel.descriptionMoveFromSidebar
+OLD: Orca runs its server inside the distro, so git, files and terminals run natively in Linux. Projects in this distro that you opened through \\wsl.localhost stay on this computer until you move them from their sidebar menu. Projects on a Windows drive (/mnt/…) also stay here. You can bring a moved project back from the sidebar.
+NEW: Git, files and terminals run natively in Linux. Existing WSL projects stay on Windows until you choose Move to … host in their project menu.
+ZH : Orca 會在該發行版內執行伺服器，因此 Git、檔案與終端機會以原生 Linux 方式運作。你透過 \\wsl.localhost 開啟的此發行版中的專案，在從側邊欄選單移動前會留在這台電腦上。Windows 磁碟機上的專案（/mnt/…）也會留在這裡。你可以隨時從側邊欄將已移動的專案移回。
+
+KEY: auto.components.sidebar.AddWslHostFormPanel.descriptionAutoMove
+OLD: Orca runs its server inside the distro, so git, files and terminals run natively in Linux. Projects in this distro that you opened through \\wsl.localhost move to this host automatically once their terminals are idle. Projects on a Windows drive (/mnt/…) stay on this computer. You can bring a moved project back from the sidebar.
+NEW: Git, files and terminals run natively in Linux. Your WSL projects move here once their terminals are idle.
+ZH : Orca 會在該發行版內執行伺服器，因此 Git、檔案與終端機會以原生 Linux 方式運作。你透過 \\wsl.localhost 開啟的此發行版中的專案，在終端機閒置後會自動移到此主機。Windows 磁碟機上的專案（/mnt/…）會留在這台電腦上。你可以隨時從側邊欄將已移動的專案移回。
+
+KEY: auto.components.sidebar.wslHostRemoval.pending
+OLD: Orca didn’t remove the host yet: {{value0}} Remove it again to retry, or connect it to keep it.
+NEW: Orca didn’t remove the host yet: {{value0}} Remove it again to retry; if Orca still can’t stop its server, it removes the host anyway. Or connect it to keep it.
+ZH : Orca 尚未移除此主機：{{value0}}。請再次移除以重試，或連線至此主機以保留它。
+
+KEY: auto.components.settings.appearance.search.81ef5abc2f
+OLD: Show CPU, memory, terminal sessions, and workspace disk usage in the status bar.
+NEW: Open Resource Manager from the status bar to view CPU, memory, terminal sessions, and workspace disk usage.
+ZH : 在狀態列中顯示 CPU、記憶體、終端機工作階段和工作區磁碟用量。
+
+KEY: auto.components.settings.managedServers.outcome.live
+OLD: Not done: terminals on this server are still running. Close them and try again.
+NEW: Not done: terminals or chats on this server are still running. Close them and try again.
+ZH : 未完成：此伺服器上的終端機仍在執行。請關閉它們後重試。
+
+KEY: auto.components.settings.wslHostsExperimental.description
+OLD: Add a WSL 2 distro as a host. Orca runs its server inside the distro, so git, files and terminals in new projects there run natively in Linux.
+NEW: Run Orca’s server inside a WSL 2 distro, so git, files and terminals run natively in Linux.
+ZH : 將 WSL 2 發行版新增為主機。Orca 在發行版內執行其伺服器，因此其中新專案裡的 git、檔案和終端機都在 Linux 中原生執行。
+
+KEY: auto.components.settings.wslHosts.description
+OLD: Orca runs a server inside each distro. Opening a project never starts a stopped distro: click Start, open a new terminal, or connect it here.
+NEW: Orca runs a server inside each distro. To start a stopped distro, click Start, open a terminal, or connect it here.
+ZH : Orca 在每個發行版內執行一個伺服器。開啟專案不會啟動已停止的發行版：請按一下「啟動」、開啟新終端機，或在此連線它。
+
+KEY: auto.components.settings.wslHosts.notStartedAsWslHost
+OLD: This host's server was started by an SSH host, not as a WSL host, so projects can't move here. Restart it as a WSL host to fix this.
+NEW: An SSH host started this server, so projects can't move here. Restart it as a WSL host to fix this.
+ZH : 此主機的伺服器並非由 WSL 主機啟動，而是由 SSH 主機啟動，因此無法將專案移到此處。請重新以 WSL 主機方式啟動以修正。
+
+KEY: auto.components.settings.wslHosts.restartAsWslHost.description
+OLD: This ends every terminal and agent running on {{host}}, including ones an SSH host opened there. Orca then starts its server again as a WSL host, so projects can move to it.
+NEW: Ends every terminal and agent on {{host}}, including ones an SSH host opened, then restarts Orca’s server as a WSL host.
+ZH : 這會結束在 {{host}} 上執行的所有終端機與代理程式，包含由 SSH 主機在此處開啟的項目。之後 Orca 會以 WSL 主機身分重新啟動其伺服器，專案才能移到此處。
+
+KEY: auto.components.editor.RichMarkdownDocLinkMenu.e17b987473
+OLD: ↑↓ navigate&nbsp;&nbsp;↵ select&nbsp;&nbsp;esc dismiss
+NEW: ↑↓ navigate  ↵ select  esc dismiss
+ZH : ↑↓ 導覽&nbsp;&nbsp;↵ 選擇&nbsp;&nbsp;esc 關閉
+
+KEY: auto.components.automations.externalScope.uncheckedHost
+OLD: External automation managers on {{hostLabel}} could not be checked.
+NEW: Couldn't check {{host}}
+ZH : 無法檢查 {{host}}
+
+KEY: auto.components.automations.externalScope.uncheckedHostCount_other
+OLD: External automation managers on {{count}} hosts could not be checked.
+NEW: Couldn't check {{count}} hosts
+ZH : 無法檢查 {{count}} 台主機上的外部自動化管理工具。
+
+KEY: auto.components.automations.externalScope.uncheckedHostCount_one
+OLD: External automation managers on {{count}} host could not be checked.
+NEW: Couldn't check {{count}} host
+ZH : {{count}} 個主機上的外部自動化管理員無法檢查。
+
+KEY: components.native-chat.workerDock.commandOutputPending
+OLD: Command output is not available yet.
+NEW: No output yet.
+ZH : 命令輸出尚未可用。
+
+KEY: components.settings.nativeChat.promptSuggestionsCopy
+OLD: After Claude replies, its guess at your next message shows in the empty message box. Press Tab to use it. Each guess is an extra request that counts toward your Claude usage.
+NEW: After Claude or Codex replies, its guess at your next message shows in the empty message box. Press Tab to use it. Each guess is an extra request that counts toward that agent's usage.
+ZH : Claude 回覆後，它對你下一則訊息的猜測會顯示在空白的訊息框中。按 Tab 即可使用。每次猜測都是一次額外請求，會計入你的 Claude 用量。
+
+KEY: components.managed-runtime.external
+OLD: Uses the copy of {{agent}} found on this host.
+NEW: Uses your own {{agent}}
+ZH : 使用此主機上找到的 {{agent}} 副本。
+
+KEY: components.managed-runtime.extracting
+OLD: Extracting {{agent}}.
+NEW: Unpacking {{agent}}…
+ZH : 正在解壓縮 {{agent}}。
+
+KEY: components.managed-runtime.verifying
+OLD: Checking the downloaded runtime.
+NEW: Verifying…
+ZH : 正在檢查已下載的執行環境。
+
+KEY: components.managed-runtime.checkingDetail
+OLD: Checking the downloaded runtime
+NEW: Verifying {{agent}}…
+ZH : 正在驗證 {{agent}}…
+
+KEY: components.orchestration.workerAutoClose.bannerRunning
+OLD: Orchestration worker · Closes 2 minutes after it finishes
+NEW: Closes {{minutes}} min after finishing
+ZH : 完成後 {{minutes}} 分鐘關閉
+
+KEY: components.orchestration.workerAutoClose.bannerFinished
+OLD: Orchestration worker finished · Closes in {{countdown}}
+NEW: Finished · closes in {{countdown}}
+ZH : 協作工作者已完成 · {{countdown}}後關閉
+
+KEY: components.orchestration.workerAutoClose.bannerFinishedStatus
+OLD: Orchestration worker finished · Closes soon
+NEW: Worker finished · closes soon
+ZH : 協作工作者已完成 · 即將關閉
+
+KEY: resourceManager.owner.privateBytes
+OLD: Committed by Orca, agents and terminals
+NEW: Committed by Orca, browser, agents and terminals
+ZH : 由 Orca 與終端機認購
+
+KEY: bots.access.reachSlack
+OLD: Post in Slack as @{{name}}
+NEW: Post in Slack as {{name}}
+ZH : 以 @{{name}} 的身分在 Slack 發文
+
+KEY: bots.items.comment.replyOrPick
+OLD: Reply in your own words, or pick an option
+NEW: Reply or pick an option
+ZH : 用自己的話回覆，或選擇一個選項

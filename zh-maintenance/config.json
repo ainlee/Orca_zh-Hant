@@ -1,0 +1,51 @@
+{
+  "repo": "F:/DevProjects/OrcaADE/orca-zh",
+  "upstreamRemote": "origin",
+  "upstreamBranch": "main",
+  "workBranch": "i18n/zh-hant-coverage",
+  "desktopCatalog": "src/renderer/src/i18n/locales",
+  "mobileCatalog": "mobile/src/i18n/locales",
+  "installedApp": {
+    "resourcesDir": "C:/Users/艾因/AppData/Local/Programs/orca/resources",
+    "userDataDir": "C:/Users/艾因/AppData/Roaming/orca",
+    "catalogGlob": "app.asar.unpacked/out/renderer/assets/zh-Hant-*.json",
+    "mainChunkGlob": "app.asar.unpacked/out/main/chunks/zh-Hant-*.js",
+    "exeName": "Orca.exe"
+  },
+  "tmDir": "tm",
+  "openccPath": "F:/DevProjects/OrcaADE/zh-work/node_modules/opencc-js",
+  "knownTagExceptions": {
+    "components.native-chat.sideChat.argumentHint": [
+      "<question>",
+      "<問題>"
+    ]
+  },
+  "ignoreSimplifiedKeys": [
+    "diagnostics.troubleshootCommonIssues.vpnTitle"
+  ],
+  "legalOpenccChars": [
+    "台",
+    "准",
+    "游",
+    "了",
+    "表",
+    "面",
+    "系"
+  ],
+  "publish": {
+    "repoUrl": "https://github.com/ainlee/Orca_zh-Hant.git",
+    "branch": "i18n/zh-hant-coverage",
+    "baseBranch": "main",
+    "desktopPath": "src/renderer/src/i18n/locales/zh-Hant.json",
+    "mobilePath": "mobile/src/i18n/locales/zh-Hant.json",
+    "commitMessage": "補齊桌面與行動版繁中翻譯缺漏",
+    "pluginLocalePath": "locales/zh-Hant.json"
+  },
+  "translationPolicy": {
+    "sourceOfTruth": "en.json",
+    "desktopSource": "src/renderer/src/i18n/locales/en.json",
+    "mobileSource": "mobile/src/i18n/locales/en.json",
+    "notes": "All zh-Hant translations must be based on official upstream English source files. Other locales (including zh.json) are reference-only and must be reviewed against English before adoption. Simplified-to-Traditional conversion is never sufficient as final correctness."
+  },
+  "workspaceRole": "正式漢化插件維護工具；由 Orca_zh-Hant 作為正式工作區發起 rebase/check/publish，orca-zh 可為外部上游參考工作區"
+}

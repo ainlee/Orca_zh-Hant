@@ -1,0 +1,9 @@
+backups/
+node_modules/
+*.log
+
+.tmp-publish-zh-hant/
+plugin/
+focus-audit.json
+i18n-audit.json
+tmp-zhhant-*.json

@@ -14,3 +14,11 @@ node_modules/
 
 # local artifacts
 *.bundle
+
+# zh-maintenance local artifacts
+zh-maintenance/.tmp-publish-zh-hant/
+zh-maintenance/.tmp-publish-zh-hant-release/
+zh-maintenance/backups/
+zh-maintenance/node_modules/
+zh-maintenance/tmp-zhhant-*.json
+

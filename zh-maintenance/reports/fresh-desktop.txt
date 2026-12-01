@@ -1,0 +1,378 @@
+accounts.antigravity.switchSessions.body_one	{{count}} Antigravity session is still running on {{previous}}. Restarting continues the conversation on {{next}}. Busy sessions stop their current work and restart now.
+accounts.antigravity.switchSessions.bodyFreshCount_one	{{count}} of them starts a new conversation, because Orca doesn't know which one it was in.
+accounts.antigravity.switchSessions.freshRestarts_one	{{count}} starts a new conversation, because Orca doesn't know which one it was in.
+accounts.antigravity.switchSessions.reviewBody_one	{{count}} Antigravity session wasn't moved to {{next}}.
+accounts.lastSignedInTooltip	Last signed in: {{value0}}
+accounts.search.ariaLabel	Search accounts
+accounts.search.noMatches	No accounts match “{{value0}}”
+accounts.search.placeholder	Search accounts…
+accounts.search.resultsStatus	{{value0}} of {{value1}} accounts
+agentCliUpdate.cliOnHost	{{cli}} on {{host}}
+agentCliUpdate.sectionHeading	CLIs
+agentCliUpdate.toastDone_one	{{count}} CLI updated
+agentCliUpdate.toastFailedCount_one	{{count}} update failed
+agentCliUpdate.toastUpdating_one	Updating {{current}} of {{count}} CLI
+auto.components.artifacts.ArtifactsPage.deleteBatchStopped_one	Could not delete “{{name}}”. {{count}} more was not deleted.
+auto.components.artifacts.ArtifactsPage.deleted_one	{{count}} artifact deleted
+auto.components.artifacts.ArtifactsPage.deleted_other	{{count}} artifacts deleted
+auto.components.artifacts.ArtifactsPage.deleteManyDescription_one	{{count}} artifact will no longer be available at its public link.
+auto.components.NativeChatResumeToast.failedSome_one	Couldn’t resume {{count}} of {{total}}
+auto.components.NativeChatResumeToast.resumedCount_one	Resumed {{count}}
+auto.components.NativeChatResumeToast.resumedMany_one	Resumed {{count}} agent
+auto.components.new.workspace.ProjectCombobox.manageProjects	Manage projects
+auto.components.NewWorkspaceComposerCard.manageHosts	Manage hosts
+auto.components.PullRequestPage.diffOptions	Diff options
+auto.components.PullRequestPage.diffSplit	Split
+auto.components.PullRequestPage.diffUnified	Unified
+auto.components.PullRequestPage.filesViewedShort	{{viewed}}/{{count}} viewed
+auto.components.PullRequestPage.hideWhitespace	Hide whitespace
+auto.components.PullRequestPage.markedReady	Pull request marked ready
+auto.components.PullRequestPage.markReadyFailed	Failed to mark ready
+auto.components.PullRequestPage.mergeOptions	Merge options
+auto.components.PullRequestPage.openFileOnGitHub	Open file on GitHub
+auto.components.PullRequestPage.reviewOnGitHub	Review on GitHub
+auto.components.PullRequestPage.statusMergedInto	Merged into {{base}}
+auto.components.PullRequestPage.statusNeedsLocalRepo	Needs a local repo
+auto.components.settings.experimental.search.activityCenter.activityCenter	activity center
+auto.components.settings.experimental.search.activityCenter.description	Unified inbox on the app rail for agents and bots that need your attention.
+auto.components.settings.experimental.search.activityCenter.inbox	inbox
+auto.components.settings.experimental.search.activityCenter.title	Activity Center
+auto.components.settings.ExperimentalPane.activityCenter.confirmAppRailConfirm	Turn on both
+auto.components.settings.ExperimentalPane.activityCenter.confirmAppRailDescription	Activity Center lives on the app rail. Turning it on will also turn on the App rail experimental feature.
+auto.components.settings.ExperimentalPane.activityCenter.confirmAppRailTitle	Turn on App rail for Activity Center?
+auto.components.settings.ExperimentalPane.activityCenter.copy	Adds an Activity inbox to the app rail for agents waiting on you, unread completions, and bot requests. Requires App rail.
+auto.components.settings.ExperimentalPane.activityCenter.description	Unified inbox on the app rail for agents and bots that need your attention.
+auto.components.settings.ExperimentalPane.activityCenter.title	Activity Center
+auto.components.settings.ExperimentalPane.activityCenter.toggleLabel	Toggle Activity Center
+auto.components.status.bar.CaffeinateStatusSegment.tooltipAutoActive	Keep computer awake: Active
+auto.components.status.bar.CaffeinateStatusSegment.tooltipAutoIdle	Keep computer awake: Idle
+auto.components.status.bar.CaffeinateStatusSegment.tooltipOff	Keep computer awake: Off
+auto.components.status.bar.CaffeinateStatusSegment.tooltipOn	Keep computer awake: On
+auto.lib.floating.workspace.availability.desktopOnly	Only in the desktop app.
+bots.github.setup.repoCount_one	{{count}} repo
+bots.items.ask.answeredCount	{{count}} of {{total}} answered
+bots.items.ask.other	Other…
+bots.items.ask.otherLabel	Other answer
+bots.items.ask.otherToBox	Shift+Enter answers in the comment box, to attach files
+bots.items.ask.sendOther	Send answer
+bots.items.ask.sentCount	Sent {{count}} of {{total}}
+bots.items.ask.yourAnswer	Your answer…
+bots.templates.backlog-cleanup.does	Lists stale issues, likely duplicates and issues with no owner.
+bots.templates.backlog-cleanup.example1	14 issues untouched since August.
+bots.templates.backlog-cleanup.example2	ORC-511 and ORC-688 look like the same bug.
+bots.templates.backlog-cleanup.firstChat	Lists issues untouched for 60 days, likely duplicates and issues with no owner, for a team you pick.
+bots.templates.backlog-cleanup.line	Finds stale, duplicate and unowned issues.
+bots.templates.backlog-cleanup.name	Backlog cleanup
+bots.templates.backlog-cleanup.reports	Here, on the 1st of each month
+bots.templates.backlog-cleanup.schedules.monthly-list.what	Cleanup list
+bots.templates.backlog-cleanup.schedules.monthly-list.when	1st of each month at 9 AM
+bots.templates.backlog-cleanup.watches	Linear issues for the team you pick
+bots.templates.briefing.does	Writes what changed, what’s blocked and what needs a decision.
+bots.templates.briefing.example1	Mobile v2: 6 issues closed, 2 waiting on design.
+bots.templates.briefing.example2	Needs a decision: ORC-902, push permission copy.
+bots.templates.briefing.firstChat	Writes what changed, what’s blocked and what needs a decision for the projects you pick.
+bots.templates.briefing.line	A weekly brief on the projects you pick.
+bots.templates.briefing.reports	Here, Fridays at 3 PM
+bots.templates.briefing.schedules.weekly-brief.what	The brief
+bots.templates.briefing.schedules.weekly-brief.when	Fridays at 3 PM
+bots.templates.briefing.watches	Linear projects and GitHub repos
+bots.templates.bug-intake.does	Drafts a Linear issue with repro steps for each bug report; files it once approved.
+bots.templates.bug-intake.events.bug-posted.action	Draft an issue
+bots.templates.bug-intake.events.bug-posted.trigger	When someone posts in your bugs channel
+bots.templates.bug-intake.example1	Drafted: “Terminal freezes after sleep on macOS 27”, steps from the thread.
+bots.templates.bug-intake.example2	Possible duplicate of ORC-702.
+bots.templates.bug-intake.firstChat	Reads the channel you pick and drafts an issue for each new bug report. It files them only after you approve.
+bots.templates.bug-intake.line	Turns bug reports in Slack into tracked issues with repro steps.
+bots.templates.bug-intake.name	Bug report intake
+bots.templates.bug-intake.reports	Here, when a bug is reported
+bots.templates.bug-intake.watches	The Slack channel where bugs are reported
+bots.templates.bug-investigation.does	Reproduces the bug in a new workspace, finds where it starts, and proposes a fix.
+bots.templates.bug-investigation.events.linear-assigned.action	Investigate it
+bots.templates.bug-investigation.events.linear-assigned.trigger	When a Linear issue is assigned to you
+bots.templates.bug-investigation.example1	Reproduced ORC-640 on Windows: paste drops the last line when it has no newline.
+bots.templates.bug-investigation.example2	Cause: the paste end marker goes out before the final chunk. Start a fix?
+bots.templates.bug-investigation.firstChat	Give it a bug report or an issue link. It starts an agent in a new workspace that writes down how to reproduce it, then reports the cause. It writes a fix only after you agree.
+bots.templates.bug-investigation.line	Reproduces a reported bug and finds where it starts.
+bots.templates.bug-investigation.name	Bug investigation
+bots.templates.bug-investigation.reports	Here, when it has a repro and a cause
+bots.templates.bug-investigation.watches	Bug reports you hand it, and Linear issues assigned to you
+bots.templates.ci-failures.does	Tells flaky checks from real failures, explains each failure, and keeps a list of flaky checks.
+bots.templates.ci-failures.events.check-failed.action	Say whether it’s flaky or real
+bots.templates.ci-failures.events.check-failed.trigger	When a check fails
+bots.templates.ci-failures.example1	#4130 typecheck: a renamed export, two call sites missed. Fix is one commit.
+bots.templates.ci-failures.example2	Flakiest this week: terminal-resize test, 4 of 30 runs.
+bots.templates.ci-failures.firstChat	Reads the last two weeks of check runs and lists the flaky ones, then explains each failing check on your open pull requests. It starts a fix only after you agree.
+bots.templates.ci-failures.line	Explains failed checks and keeps a list of flaky ones.
+bots.templates.ci-failures.name	CI failures
+bots.templates.ci-failures.needsSetup	GitHub can’t filter failures by branch yet, so the bot looks at every failure in the repo and skips the ones that don’t matter. Each one costs a turn.
+bots.templates.ci-failures.reports	Here, Mondays at 9 AM and when a check fails
+bots.templates.ci-failures.schedules.flaky-list.what	Flaky checks
+bots.templates.ci-failures.schedules.flaky-list.when	Mondays at 9 AM
+bots.templates.ci-failures.watches	Check runs in the repos you pick
+bots.templates.dependency-updates.does	Lists advisories and outdated packages, most urgent first; upgrades one group per pull request once agreed.
+bots.templates.dependency-updates.example1	1 advisory: http-client 6.19 has a high-severity fix in 6.21.
+bots.templates.dependency-updates.example2	4 minor upgrades can go in one pull request.
+bots.templates.dependency-updates.firstChat	Lists outdated and vulnerable packages in a repo you pick, most urgent first. After you agree, an agent opens one pull request per group.
+bots.templates.dependency-updates.line	Checks for outdated and vulnerable packages and proposes upgrades.
+bots.templates.dependency-updates.name	Dependency updates
+bots.templates.dependency-updates.reports	Here, Mondays at 9 AM
+bots.templates.dependency-updates.schedules.weekly-check.what	New advisories and major versions
+bots.templates.dependency-updates.schedules.weekly-check.when	Mondays at 9 AM
+bots.templates.dependency-updates.watches	Packages in the repos you pick
+bots.templates.deploy-watch.does	Summarizes each deploy from the pull requests it shipped, and flags failed ones.
+bots.templates.deploy-watch.events.deploy-called.action	Summarize the deploy
+bots.templates.deploy-watch.events.deploy-called.trigger	When your deploy tool calls
+bots.templates.deploy-watch.example1	Production deploy 14:02: 5 pull requests, including the relay retry fix.
+bots.templates.deploy-watch.example2	Staging deploy failed at migrate: column already exists.
+bots.templates.deploy-watch.firstChat	Gives you an automation address for your deploy tool to call, then summarizes each deploy from the pull requests it shipped.
+bots.templates.deploy-watch.line	Posts what changed in each deploy and flags failed ones.
+bots.templates.deploy-watch.name	Deploy watch
+bots.templates.deploy-watch.needsSetup	No deploy-tool connector: you add the automation’s address to your deploy tool by hand.
+bots.templates.deploy-watch.reports	Here, after each deploy
+bots.templates.deploy-watch.watches	Calls from your deploy tool
+bots.templates.docs-upkeep.does	Lists docs pages that no longer match what merged, with the line that is now wrong.
+bots.templates.docs-upkeep.example1	docs/remote.md still says SSH needs a restart; #4108 removed that.
+bots.templates.docs-upkeep.example2	1 more page mentions the old setting name.
+bots.templates.docs-upkeep.firstChat	Reads last week’s merged pull requests and lists docs pages that now say something wrong.
+bots.templates.docs-upkeep.line	Flags docs that no longer match merged code.
+bots.templates.docs-upkeep.name	Docs upkeep
+bots.templates.docs-upkeep.reports	Here, Wednesdays at 10 AM
+bots.templates.docs-upkeep.schedules.weekly-docs.what	Docs to update
+bots.templates.docs-upkeep.schedules.weekly-docs.when	Wednesdays at 10 AM
+bots.templates.docs-upkeep.watches	Merged pull requests and the docs in the repos you pick
+bots.templates.email-digest.does	Lists emails that need a reply from you, newest first. Never sends email.
+bots.templates.email-digest.example1	2 need a reply: the security review date, and an invoice question.
+bots.templates.email-digest.example2	14 newsletters skipped.
+bots.templates.email-digest.firstChat	Reads today’s inbox and lists emails that need your reply, newest first. It never sends email.
+bots.templates.email-digest.line	Twice a day, the emails that need a reply from you.
+bots.templates.email-digest.name	Email digest
+bots.templates.email-digest.reports	Here, weekdays at 9 AM and 2 PM
+bots.templates.email-digest.schedules.afternoon.what	Emails that need you
+bots.templates.email-digest.schedules.afternoon.when	Weekdays at 2 PM
+bots.templates.email-digest.schedules.morning.what	Emails that need you
+bots.templates.email-digest.schedules.morning.when	Weekdays at 9 AM
+bots.templates.email-digest.watches	Your inbox
+bots.templates.feedback.does	Groups feedback into themes with quotes and counts, and links existing Linear issues.
+bots.templates.feedback.example1	Top theme: pasting in the Windows terminal, 7 people, linked ORC-640.
+bots.templates.feedback.example2	New this week: 3 people asked to export a bot.
+bots.templates.feedback.firstChat	Groups the last month of feedback in the channels you pick into themes, with counts and quotes.
+bots.templates.feedback.line	Turns feedback into a weekly list of themes.
+bots.templates.feedback.name	Feedback digest
+bots.templates.feedback.reports	Here, Mondays at 9 AM
+bots.templates.feedback.schedules.weekly-themes.what	Themes of the week
+bots.templates.feedback.schedules.weekly-themes.when	Mondays at 9 AM
+bots.templates.feedback.watches	Slack feedback channels
+bots.templates.followup.does	Finds questions to you with no reply, and things you said you’d do.
+bots.templates.followup.example1	You told a teammate “I’ll check tomorrow” in #design, 2 days ago.
+bots.templates.followup.example2	ORC-881 has a question for you from yesterday.
+bots.templates.followup.firstChat	Finds questions to you with no reply, and things you said you’d do, in Slack threads and issue comments.
+bots.templates.followup.line	Reminds you of replies you still owe.
+bots.templates.followup.name	Replies you owe
+bots.templates.followup.reports	Here, daily at 4 PM
+bots.templates.followup.schedules.daily-owed.what	What you still owe
+bots.templates.followup.schedules.daily-owed.when	Daily at 4 PM
+bots.templates.followup.watches	Slack threads and Linear comments
+bots.templates.incident-notes.does	Keeps a timestamped timeline, then drafts a blameless write-up.
+bots.templates.incident-notes.events.incident-posted.action	Add it to the timeline
+bots.templates.incident-notes.events.incident-posted.trigger	When someone posts in an incident channel
+bots.templates.incident-notes.example1	14:02 alert fired; 14:09 rollback started; 14:21 errors back to normal.
+bots.templates.incident-notes.example2	Write-up draft ready.
+bots.templates.incident-notes.firstChat	Follows the incident channel you pick and its threads, keeps a timestamped timeline, and drafts a blameless write-up when it’s over.
+bots.templates.incident-notes.line	Keeps a timeline in an incident channel and drafts the write-up.
+bots.templates.incident-notes.name	Incident notes
+bots.templates.incident-notes.reports	Here, during and after an incident
+bots.templates.incident-notes.watches	The incident channel you pick, and its threads
+bots.templates.issue-triage.does	Proposes labels and duplicates, and lists missing details, for each new issue.
+bots.templates.issue-triage.events.issue-opened.action	Propose labels and duplicates
+bots.templates.issue-triage.example1	#2210: bug, windows, duplicate of #2188.
+bots.templates.issue-triage.example2	#2214 has no version or steps. Ask for them?
+bots.templates.issue-triage.firstChat	Goes through the last week of new issues in a repo you pick and proposes labels and duplicates here.
+bots.templates.issue-triage.line	Labels new issues, finds duplicates and asks for missing details.
+bots.templates.issue-triage.name	GitHub issue triage
+bots.templates.issue-triage.reports	Here, when an issue is opened
+bots.templates.issue-triage.watches	New issues in the repos you pick
+bots.templates.meeting-prep.does	Before each meeting, lists the issues, pull requests and docs it is about.
+bots.templates.meeting-prep.events.meeting-soon.action	Prep note
+bots.templates.meeting-prep.events.meeting-soon.trigger	15 minutes before a meeting
+bots.templates.meeting-prep.example1	Mobile sync at 11: ORC-902 needs a decision; #4130 is waiting on you.
+bots.templates.meeting-prep.example2	Doc: “Push permission copy”.
+bots.templates.meeting-prep.firstChat	Looks at today’s calendar and writes a short prep note for each meeting.
+bots.templates.meeting-prep.line	Before each meeting, the issues, pull requests and docs it’s about.
+bots.templates.meeting-prep.name	Meeting prep
+bots.templates.meeting-prep.reports	Here, before each meeting
+bots.templates.meeting-prep.watches	Your calendar
+bots.templates.oncall-handoff.does	Summarizes the week’s alerts and incidents, and lists open follow-ups.
+bots.templates.oncall-handoff.example1	12 alerts, 2 incidents. Disk alert on cell-3 fired 5 times.
+bots.templates.oncall-handoff.example2	3 follow-ups still open.
+bots.templates.oncall-handoff.firstChat	Reads your alert channel and incident issues from the past week and writes the handoff.
+bots.templates.oncall-handoff.line	A weekly summary of alerts, incidents and open follow-ups.
+bots.templates.oncall-handoff.name	On-call handoff
+bots.templates.oncall-handoff.needsSetup	No paging-tool connector: it reads alerts only where they’re posted in Slack.
+bots.templates.oncall-handoff.reports	Here, Fridays at 4 PM
+bots.templates.oncall-handoff.schedules.weekly-handoff.what	Handoff
+bots.templates.oncall-handoff.schedules.weekly-handoff.when	Fridays at 4 PM
+bots.templates.oncall-handoff.watches	Your alert channel and incident issues
+bots.templates.pr-review.does	Reviews each one and lists risky changes and missing tests, with file and line.
+bots.templates.pr-review.events.review-requested.action	Review it and post here
+bots.templates.pr-review.events.review-requested.trigger	When you’re asked to review a pull request
+bots.templates.pr-review.example1	#4121: the retry counter is never reset, so a second outage stops retries.
+bots.templates.pr-review.example2	No test covers the new timeout path.
+bots.templates.pr-review.firstChat	Asks which repos to cover, then reviews the open pull requests waiting on your review and posts its findings here, with file and line. It doesn’t comment on GitHub until you say it can.
+bots.templates.pr-review.line	Reviews pull requests you’re asked to review and lists risky changes.
+bots.templates.pr-review.name	Pull request review
+bots.templates.pr-review.reports	Here, when a review is requested
+bots.templates.pr-review.watches	Pull requests waiting on your review, in the repos you pick
+bots.templates.release-notes.example1	Draft for 1.5: 4 new, 9 fixed, 2 changed.
+bots.templates.release-notes.example2	Biggest change: bots can share skills.
+bots.templates.release-notes.firstChat	Finds the last release tag and drafts notes in three groups: new, fixed, changed. You edit them here.
+bots.templates.release-notes.line	Drafts the next release’s notes from merged pull requests.
+bots.templates.release-notes.reports	Here, when you ask
+bots.templates.release-notes.watches	Pull requests merged since the last release
+bots.templates.release.does	Keeps a short readiness list: failing checks, pull requests waiting for review, open blockers.
+bots.templates.release.example1	1.5 is blocked by one failing check: typecheck on #4121.
+bots.templates.release.example2	Two pull requests still need a review: #4108, #4130.
+bots.templates.release.firstChat	Keeps a short readiness list: failing checks, pull requests waiting for review, open blockers.
+bots.templates.release.line	Tracks what’s blocking the next release.
+bots.templates.release.reports	Here, weekday mornings
+bots.templates.release.schedules.readiness-list.what	Readiness list
+bots.templates.release.schedules.readiness-list.when	Weekdays at 9 AM
+bots.templates.release.watches	Pull requests, checks and workspaces
+bots.templates.security-check.does	Checks them for leaked secrets, injection, missing auth and unsafe defaults.
+bots.templates.security-check.events.pr-merged.action	Check it
+bots.templates.security-check.example1	#4133 logs the full request headers, including the auth token.
+bots.templates.security-check.example2	Nothing else this week.
+bots.templates.security-check.firstChat	Reviews last week’s merged pull requests in a repo you pick and lists anything that needs a second look, with file and line.
+bots.templates.security-check.line	Looks at merged changes for leaked secrets and risky code.
+bots.templates.security-check.name	Security check
+bots.templates.security-check.reports	Here, Mondays at 9 AM and when a pull request merges
+bots.templates.security-check.schedules.weekly-review.what	The week’s merged changes
+bots.templates.security-check.schedules.weekly-review.when	Mondays at 9 AM
+bots.templates.security-check.watches	Merged pull requests in the repos you pick
+bots.templates.spec-drafts.does	Drafts a one-page spec: problem, decision, scope, open questions.
+bots.templates.spec-drafts.example1	Draft: “Bot sharing v2”. 3 decisions, 2 open questions.
+bots.templates.spec-drafts.example2	Saved to your Drive as a doc.
+bots.templates.spec-drafts.firstChat	Give it a Slack thread or a doc. It drafts a one-page spec and asks about anything left open.
+bots.templates.spec-drafts.line	Turns a discussion into a short spec you can share.
+bots.templates.spec-drafts.name	Spec drafting
+bots.templates.spec-drafts.reports	Here, when you ask
+bots.templates.spec-drafts.watches	Slack threads and docs you hand it
+bots.templates.standup.does	Writes yesterday’s notes and today’s plan.
+bots.templates.standup.example1	Yesterday: merged #4121, relay retry. Agents finished 2 workspaces.
+bots.templates.standup.example2	Today: ORC-702, review #4130.
+bots.templates.standup.firstChat	Writes yesterday’s notes from your workspaces, merged pull requests and moved issues. You copy them where your team reads them.
+bots.templates.standup.line	What you and your agents did yesterday, and what’s next.
+bots.templates.standup.name	Daily standup notes
+bots.templates.standup.reports	Here, weekdays at 9 AM
+bots.templates.standup.schedules.daily-notes.what	Standup notes
+bots.templates.standup.schedules.daily-notes.when	Weekdays at 9 AM
+bots.templates.standup.watches	Your workspaces, pull requests and issues
+bots.templates.support.does	Lists unanswered questions with links, and notes which already have a Linear issue.
+bots.templates.support.example1	3 new questions in #help since 11 AM. Oldest: SSH remote keeps disconnecting, 2 hours.
+bots.templates.support.example2	“Can I export a bot?” already has SUP-212.
+bots.templates.support.firstChat	Lists unanswered questions in the Slack channels you pick, with links, and notes which already have an issue.
+bots.templates.support.line	Keeps a list of questions nobody has answered.
+bots.templates.support.reports	Here, every 2 hours on weekdays
+bots.templates.support.schedules.unanswered.what	Unanswered questions
+bots.templates.support.schedules.unanswered.when	Weekdays, every 2 hours from 9 AM to 5 PM
+bots.templates.support.watches	Slack channels you pick
+bots.templates.unreviewed-work.does	Lists workspaces whose agent finished with changes nobody reviewed or opened a pull request for.
+bots.templates.unreviewed-work.example1	mobile-pairing finished yesterday with a 340-line diff, no pull request.
+bots.templates.unreviewed-work.example2	2 more finished this week.
+bots.templates.unreviewed-work.firstChat	Lists workspaces whose agent finished with changes you haven’t reviewed or turned into a pull request. Orca already tells you when an agent is waiting on you; this covers what’s done.
+bots.templates.unreviewed-work.line	A daily list of finished agent work nobody has looked at yet.
+bots.templates.unreviewed-work.name	Unreviewed agent work
+bots.templates.unreviewed-work.reports	Here, weekdays at 9 AM
+bots.templates.unreviewed-work.schedules.daily-list.what	Finished work waiting for review
+bots.templates.unreviewed-work.schedules.daily-list.when	Weekdays at 9 AM
+bots.templates.unreviewed-work.watches	Your Orca workspaces
+bots.templates.workspace-cleanup.does	Lists workspaces that are done or abandoned, with uncommitted changes; removes only the ones you pick.
+bots.templates.workspace-cleanup.example1	6 workspaces are done: their pull requests merged this week.
+bots.templates.workspace-cleanup.example2	2 folders haven’t changed since Oct 20.
+bots.templates.workspace-cleanup.firstChat	Lists workspaces whose pull request merged or that haven’t changed in two weeks, with any uncommitted changes. It removes only the ones you pick.
+bots.templates.workspace-cleanup.line	Finds finished or abandoned workspaces and offers to remove them.
+bots.templates.workspace-cleanup.reports	Here, Fridays at 4 PM
+bots.templates.workspace-cleanup.schedules.weekly-list.what	Workspaces ready to remove
+bots.templates.workspace-cleanup.schedules.weekly-list.when	Fridays at 4 PM
+bots.templates.workspace-cleanup.watches	Your Orca workspaces and their pull requests
+bots.templateSkills.bugReproduction	bug-reproduction
+bots.templateSkills.ciFailureTriage	ci-failure-triage
+bots.templateSkills.dependencyUpgrade	dependency-upgrade
+bots.templateSkills.feedbackThemes	feedback-themes
+bots.templateSkills.incidentTimeline	incident-timeline
+bots.templateSkills.issueTriage	issue-triage
+bots.templateSkills.lines.bug-reproduction	Write down the exact steps that show the bug before looking for its cause.
+bots.templateSkills.lines.ci-failure-triage	Tell a flaky check from a real failure or broken infrastructure, and find the commit that started it.
+bots.templateSkills.lines.dependency-upgrade	Upgrade one group at a time, read the changelog, run the tests, one pull request each.
+bots.templateSkills.lines.feedback-themes	Group feedback into themes with counts and short quotes; link existing issues.
+bots.templateSkills.lines.incident-timeline	Keep a timestamped timeline, then draft a blameless write-up.
+bots.templateSkills.lines.issue-triage	Label, find duplicates, ask for missing repro details in one comment.
+bots.templateSkills.lines.pr-review-checklist	Read a diff for behaviour changes, missing tests and risky edits; cite each finding.
+bots.templateSkills.lines.release-readiness	What blocks a release and how to list it: checks, reviews, open blockers.
+bots.templateSkills.lines.spec-format	A one-page spec: problem, decision, scope, open questions.
+bots.templateSkills.lines.status-brief	Changed, blocked, needs a decision: a brief in under ten lines.
+bots.templateSkills.lines.workspace-hygiene	When a workspace is done or abandoned, and what to check before removing it.
+bots.templateSkills.nameWithFolder	{{name}} ({{folder}})
+bots.templateSkills.prReviewChecklist	pr-review-checklist
+bots.templateSkills.releaseNotesStyle	release-notes-style
+bots.templateSkills.releaseReadiness	release-readiness
+bots.templateSkills.securityChecklist	security-checklist
+bots.templateSkills.specFormat	spec-format
+bots.templateSkills.statusBrief	status-brief
+bots.templateSkills.workspaceHygiene	workspace-hygiene
+browser.cookieImport.notice.importedCount_one	Imported {{countLabel}} cookie
+components.native-chat.workerDock.backgroundCommandCount_one	{{count}} background command
+components.native-chat.workerDock.elsewhereChip_one	{{count}} elsewhere
+components.native-chat.workerDock.elsewhereMoreSpoken_one	{{count}} more running in other chats
+components.native-chat.workerDock.elsewhereRow_one	{{chat}}, {{count}} running, opens chat
+components.native-chat.workerDock.elsewhereRowStatic_one	{{chat}}, {{count}} running
+components.native-chat.workerDock.elsewhereSpoken_one	{{count}} worker running in other chats
+components.native-chat.workerDock.moreChats_one	+{{count}} more chat
+components.native-chat.workers.stopHelperUnconfirmed	Orca couldn’t confirm a helper of {{agent}} stopped.
+components.notes.sendButton.clearPageNotes_one	Clear {{count}} note from this page?
+components.notes.sendButton.sendComments_one	Send {{count}} comment
+components.notes.sendButton.sendCommentsToAgent_one	Send {{count}} comment to an agent
+components.notes.sendButton.sendNotes_one	Send {{count}} note
+components.notes.sendButton.sendNotesToAgent_one	Send {{count}} note to an agent
+components.settings.nativeChat.composerDetailsSearchComposer	composer
+components.settings.nativeChat.composerDetailsSearchRow	bottom row
+components.settings.nativeChat.displayFolderAndBranchDetailsTitle	Display folder and branch details
+components.workspace.cleanup.confirm.title_one	Delete {{count}} workspace?
+components.workspace.cleanup.done.failedLine_one	{{count}} couldn't be deleted.
+components.workspace.cleanup.footer.delete_one	Delete {{count}} workspace
+components.workspace.cleanup.row.uncommittedFiles_one	{{count}} uncommitted file
+orchestration.progressNote.earlierSuffix	(earlier note)
+orchestration.progressNote.fromSuffix	(note from {{clock}})
+resourceManager.browserProcesses	Browser tabs
+resourceManager.endTerminalsWithNoTab_one	End {{count}} terminal with no tab
+resourceManager.endTerminalsWithNoTab_other	End {{count}} terminals with no tab
+resourceManager.homeFolder	Home folder
+resourceManager.killAllSessionsMenu	Kill all sessions…
+resourceManager.noWorkspacesRunning	No workspaces or agents running
+resourceManager.pty.localOwnedCountShort_one	{{count}} Orca PTY
+resourceManager.pty.localOwnedCountShort_other	{{count}} Orca PTYs
+resourceManager.restartLocalMenu	Restart local daemon…
+resourceManager.terminalsWithNoTab_one	{{count}} terminal with no tab
+resourceManager.terminalsWithNoTab_other	{{count}} terminals with no tab
+settings.keepAwake.teamDisabled	Keep computer awake is turned off by your team.
+settings.mcpServers.toast.staleTerminals_one	{{count}} agent terminal uses an older MCP setup
+settings.mcpServers.toast.staleTerminalsOnHost_one	{{count}} agent terminal on {{host}} uses an older MCP setup
+settings.mcpServers.toast.staleTerminalsRestart_one	Restart it to reconnect Orca’s MCP servers.
+settings.mcpServers.toast.staleTerminalsRestartManual_one	Restart it yourself to reconnect Orca’s MCP servers.
+settings.mcpServers.toast.staleTerminalsRestartSome_one	{{restartable}} can be resumed here. Restart the other one yourself.
+statusBar.attention.actionFor	{{action}}, {{name}}
+statusBar.attention.ariaWithMore	{{headline}}, more waiting
+statusBar.attention.busy	Busy
+statusBar.attention.busyOn	Busy: {{names}}
+statusBar.attention.popoverLabel	Agents and updates
+statusBar.attention.resumeAll	Resume all
+statusBar.attention.resumed_one	{{count}} resumed
+statusBar.attention.resumed_other	{{count}} resumed
+statusBar.attention.resumingProgress	Resuming {{done}}/{{total}}
+statusBar.attention.showAgents	Show agents
+statusBar.attention.toCheck_one	{{count}} to check
+statusBar.attention.toCheck_other	{{count}} to check
+statusBar.attention.updatesNeedAttention_one	{{count}} update needs attention
+statusBar.attention.updatesNeedAttention_other	{{count}} updates need attention
+statusBar.attention.updatesWithAttention	{{updates}}, {{attention}}
+workspaceSpace.compact.rescan	Rescan
+workspaceSpace.compact.scanFailed	Scan failed

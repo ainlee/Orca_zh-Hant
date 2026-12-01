@@ -1,0 +1,467 @@
+browser.cookieImport.notice.importedCount_one | EN: Imported {{countLabel}} cookie | ZH: 已匯入 {{countLabel}} 個 Cookie
+settings.keepAwake.teamDisabled | EN: Keep computer awake is turned off by your team. | ZH: 你的團隊已關閉「保持電腦喚醒」。
+settings.mcpServers.toast.restart_one | EN: Restart {{count}} session | ZH: 重新啟動 {{count}} 個工作階段
+settings.mcpServers.toast.staleTerminals_one | EN: {{count}} agent terminal uses an older MCP setup | ZH: {{count}} 個代理程式終端機使用較舊的 MCP 設定
+settings.mcpServers.toast.staleTerminalsOnHost_one | EN: {{count}} agent terminal on {{host}} uses an older MCP setup | ZH: {{host}} 上的 {{count}} 個代理程式終端機使用較舊的 MCP 設定
+settings.mcpServers.toast.staleTerminalsRestart_one | EN: Restart it to reconnect Orca’s MCP servers. | ZH: 重新啟動它，以重新連線 Orca 的 MCP 伺服器。
+settings.mcpServers.toast.staleTerminalsRestartManual_one | EN: Restart it yourself to reconnect Orca’s MCP servers. | ZH: 請自行重新啟動它，以重新連線 Orca 的 MCP 伺服器。
+settings.mcpServers.toast.staleTerminalsRestartSome_one | EN: {{restartable}} can be resumed here. Restart the other one yourself. | ZH: {{restartable}} 可以在此繼續。另一個請自行重新啟動。
+auto.lib.floating.workspace.availability.desktopOnly | EN: Only in the desktop app. | ZH: 僅限桌面應用程式。
+auto.components.NewWorkspaceComposerCard.manageHosts | EN: Manage hosts | ZH: 管理主機
+auto.components.PullRequestPage.statusMergedInto | EN: Merged into {{base}} | ZH: 已合併至 {{base}}
+auto.components.PullRequestPage.statusChecksFailing_one | EN: {{count}} check failing | ZH: {{count}} 個檢查失敗
+auto.components.PullRequestPage.statusChecksFailing_other | EN: {{count}} checks failing | ZH: {{count}} 項檢查失敗
+auto.components.PullRequestPage.statusNeedsLocalRepo | EN: Needs a local repo | ZH: 需要本機存放庫
+auto.components.PullRequestPage.readyForReview | EN: Ready for review | ZH: 可供審查
+auto.components.PullRequestPage.mergeOptions | EN: Merge options | ZH: 合併選項
+auto.components.PullRequestPage.moreActions | EN: More actions | ZH: 更多操作
+auto.components.PullRequestPage.markedReady | EN: Pull request marked ready | ZH: 已將 PR 標示為就緒
+auto.components.PullRequestPage.markReadyFailed | EN: Failed to mark ready | ZH: 無法標示為就緒
+auto.components.PullRequestPage.filesTab | EN: Files | ZH: 檔案
+auto.components.PullRequestPage.hideWhitespace | EN: Hide whitespace | ZH: 隱藏空白
+auto.components.PullRequestPage.diffUnified | EN: Unified | ZH: 整合
+auto.components.PullRequestPage.diffSplit | EN: Split | ZH: 分割
+auto.components.PullRequestPage.filesViewedShort | EN: {{viewed}}/{{count}} viewed | ZH: 已檢視 {{viewed}}/{{count}}
+auto.components.PullRequestPage.diffOptions | EN: Diff options | ZH: 差異選項
+auto.components.PullRequestPage.wrapLines | EN: Wrap lines | ZH: 自動換行
+auto.components.PullRequestPage.openFileOnGitHub | EN: Open file on GitHub | ZH: 在 GitHub 上開啟檔案
+auto.components.PullRequestPage.review | EN: Review | ZH: 審查
+auto.components.PullRequestPage.reviewOnGitHub | EN: Review on GitHub | ZH: 在 GitHub 上審查
+auto.components.status.bar.CaffeinateStatusSegment.tooltipOn | EN: Keep computer awake: On | ZH: 保持電腦喚醒：開啟
+auto.components.status.bar.CaffeinateStatusSegment.tooltipAutoActive | EN: Keep computer awake: Active | ZH: 保持電腦喚醒：作用中
+auto.components.status.bar.CaffeinateStatusSegment.tooltipAutoIdle | EN: Keep computer awake: Idle | ZH: 保持電腦喚醒：閒置
+auto.components.status.bar.CaffeinateStatusSegment.tooltipOff | EN: Keep computer awake: Off | ZH: 保持電腦喚醒：關閉
+auto.components.settings.ExperimentalPane.activityCenter.title | EN: Activity Center | ZH: 活動中心
+auto.components.settings.ExperimentalPane.activityCenter.description | EN: Unified inbox on the app rail for agents and bots that need your attention. | ZH: 應用程式欄上的整合收件匣，用來集中顯示需要你處理的代理程式與機器人。
+auto.components.settings.ExperimentalPane.activityCenter.copy | EN: Adds an Activity inbox to the app rail for agents waiting on you, unread completions, and bot requests. Requires App rail. | ZH: 在應用程式欄新增活動收件匣，集中顯示等待你處理的代理程式、未讀的完成事項與機器人請求。需要應用程式欄。
+auto.components.settings.ExperimentalPane.activityCenter.toggleLabel | EN: Toggle Activity Center | ZH: 切換活動中心
+auto.components.settings.ExperimentalPane.activityCenter.confirmAppRailTitle | EN: Turn on App rail for Activity Center? | ZH: 要為活動中心開啟應用程式欄嗎？
+auto.components.settings.ExperimentalPane.activityCenter.confirmAppRailDescription | EN: Activity Center lives on the app rail. Turning it on will also turn on the App rail experimental feature. | ZH: 活動中心位於應用程式欄。開啟它也會一併開啟「應用程式欄」實驗功能。
+auto.components.settings.ExperimentalPane.activityCenter.confirmAppRailCancel | EN: Cancel | ZH: 取消
+auto.components.settings.ExperimentalPane.activityCenter.confirmAppRailConfirm | EN: Turn on both | ZH: 兩者都開啟
+auto.components.settings.experimental.search.activityCenter.title | EN: Activity Center | ZH: 活動中心
+auto.components.settings.experimental.search.activityCenter.description | EN: Unified inbox on the app rail for agents and bots that need your attention. | ZH: 應用程式欄上的整合收件匣，用來集中顯示需要你處理的代理程式與機器人。
+auto.components.settings.experimental.search.activityCenter.activity | EN: activity | ZH: 活動
+auto.components.settings.experimental.search.activityCenter.activityCenter | EN: activity center | ZH: 活動中心
+auto.components.settings.experimental.search.activityCenter.inbox | EN: inbox | ZH: 收件匣
+auto.components.settings.experimental.search.activityCenter.notifications | EN: notifications | ZH: 通知
+auto.components.settings.experimental.search.activityCenter.agents | EN: agents | ZH: 代理程式
+auto.components.settings.experimental.search.activityCenter.bots | EN: bots | ZH: 機器人
+auto.components.settings.RemoteServerUpdateDialog.offlineHelp | EN: Orca couldn’t reach this server. | ZH: Orca 無法連線至此伺服器。
+auto.components.settings.RemoteServerUpdateDialog.showDetails | EN: Show details | ZH: 顯示詳情
+auto.components.settings.RemoteServerUpdateDialog.hideDetails | EN: Hide details | ZH: 隱藏詳細資訊
+auto.components.new.workspace.ProjectCombobox.manageProjects | EN: Manage projects | ZH: 管理專案
+auto.components.artifacts.ArtifactsPage.deleteManyDescription_one | EN: {{count}} artifact will no longer be available at its public link. | ZH: {{count}} 個成品將不再於其公開連結提供。
+auto.components.artifacts.ArtifactsPage.deleteBatchStopped_one | EN: Could not delete “{{name}}”. {{count}} more was not deleted. | ZH: 無法刪除「{{name}}」。另有 {{count}} 個未刪除。
+auto.components.artifacts.ArtifactsPage.deleted_one | EN: {{count}} artifact deleted | ZH: 已刪除 {{count}} 個成品
+auto.components.artifacts.ArtifactsPage.deleted_other | EN: {{count}} artifacts deleted | ZH: 已刪除 {{count}} 個成品
+auto.components.artifacts.ArtifactListSelectionBar.selected_one | EN: {{count}} selected | ZH: {{count}} 個已選取
+auto.components.NativeChatResumeToast.failedSome_one | EN: Couldn’t resume {{count}} of {{total}} | ZH: 無法繼續 {{total}} 個中的 {{count}} 個
+auto.components.NativeChatResumeToast.resumedMany_one | EN: Resumed {{count}} agent | ZH: 已繼續 {{count}} 個代理程式
+auto.components.NativeChatResumeToast.needYou_one | EN: {{count}} needs you | ZH: {{count}} 個需要你處理
+auto.components.NativeChatResumeToast.resumedCount_one | EN: Resumed {{count}} | ZH: 已繼續 {{count}} 個
+components.native-chat.workers.stopHelperUnconfirmed | EN: Orca couldn’t confirm a helper of {{agent}} stopped. | ZH: Orca 無法確認 {{agent}} 的輔助程序已停止。
+components.native-chat.workerDock.copyCommand | EN: Copy command | ZH: 複製指令
+components.native-chat.workerDock.backgroundCommandCount_one | EN: {{count}} background command | ZH: {{count}} 個背景指令
+components.native-chat.workerDock.elsewhereChip_one | EN: {{count}} elsewhere | ZH: 其他 {{count}} 個
+components.native-chat.workerDock.elsewhereSpoken_one | EN: {{count}} worker running in other chats | ZH: 其他聊天中有 {{count}} 個工作者正在執行
+components.native-chat.workerDock.elsewhereMoreSpoken_one | EN: {{count}} more running in other chats | ZH: 其他聊天中還有 {{count}} 個正在執行
+components.native-chat.workerDock.elsewhereRow_one | EN: {{chat}}, {{count}} running, opens chat | ZH: {{chat}}，{{count}} 個執行中，開啟聊天
+components.native-chat.workerDock.elsewhereRowStatic_one | EN: {{chat}}, {{count}} running | ZH: {{chat}}，{{count}} 個執行中
+components.native-chat.workerDock.moreChats_one | EN: +{{count}} more chat | ZH: 還有 {{count}} 個聊天
+components.workspace.cleanup.confirm.title_one | EN: Delete {{count}} workspace? | ZH: 要刪除 {{count}} 個工作區嗎？
+components.workspace.cleanup.row.uncommittedFiles_one | EN: {{count}} uncommitted file | ZH: {{count}} 個未提交的檔案
+components.workspace.cleanup.footer.delete_one | EN: Delete {{count}} workspace | ZH: 刪除 {{count}} 個工作區
+components.workspace.cleanup.done.failedLine_one | EN: {{count}} couldn't be deleted. | ZH: {{count}} 個無法刪除。
+components.workspace.cleanup.deleting.title_one | EN: Deleting {{count}} workspace | ZH: 正在刪除 {{count}} 個工作區
+components.settings.nativeChat.displayFolderAndBranchDetailsTitle | EN: Display folder and branch details | ZH: 顯示資料夾與分支詳細資訊
+components.settings.nativeChat.composerDetailsSearchComposer | EN: composer | ZH: 輸入區
+components.settings.nativeChat.composerDetailsSearchRow | EN: bottom row | ZH: 底部列
+components.settings.nativeChat.composerDetailsSearchBranch | EN: branch | ZH: 分支
+components.settings.nativeChat.composerDetailsSearchFolder | EN: folder | ZH: 資料夾
+components.notes.sendButton.sendCommentsToAgent_one | EN: Send {{count}} comment to an agent | ZH: 傳送 {{count}} 則留言給代理程式
+components.notes.sendButton.clearPageNotes_one | EN: Clear {{count}} note from this page? | ZH: 要清除此頁面的 {{count}} 則筆記嗎？
+components.notes.sendButton.sendNotesToAgent_one | EN: Send {{count}} note to an agent | ZH: 傳送 {{count}} 則筆記給代理程式
+components.notes.sendButton.sendNotes_one | EN: Send {{count}} note | ZH: 傳送 {{count}} 則筆記
+components.notes.sendButton.sendComments_one | EN: Send {{count}} comment | ZH: 傳送 {{count}} 則留言
+accounts.antigravity.switchSessions.body_one | EN: {{count}} Antigravity session is still running on {{previous}}. Restarting continues the conversation on {{next}}. Busy sessions stop their current work and restart now. | ZH: {{count}} 個 Antigravity 工作階段仍在 {{previous}} 上執行。重新啟動後，對話會在 {{next}} 上繼續。忙碌的工作階段會停止目前的工作並立即重新啟動。
+accounts.antigravity.switchSessions.bodyFreshCount_one | EN: {{count}} of them starts a new conversation, because Orca doesn't know which one it was in. | ZH: 其中 {{count}} 個會開始新的對話，因為 Orca 不知道它原本在哪個工作階段。
+accounts.antigravity.switchSessions.reviewBody_one | EN: {{count}} Antigravity session wasn't moved to {{next}}. | ZH: {{count}} 個 Antigravity 工作階段未移至 {{next}}。
+accounts.antigravity.switchSessions.freshRestarts_one | EN: {{count}} starts a new conversation, because Orca doesn't know which one it was in. | ZH: {{count}} 個會開始新的對話，因為 Orca 不知道它原本在哪個工作階段。
+accounts.lastSignedInTooltip | EN: Last signed in: {{value0}} | ZH: 上次登入：{{value0}}
+accounts.search.placeholder | EN: Search accounts… | ZH: 搜尋帳戶…
+accounts.search.ariaLabel | EN: Search accounts | ZH: 搜尋帳戶
+accounts.search.noMatches | EN: No accounts match “{{value0}}” | ZH: 沒有符合「{{value0}}」的帳戶
+accounts.search.resultsStatus | EN: {{value0}} of {{value1}} accounts | ZH: {{value0}}/{{value1}} 個帳戶
+accounts.search.matchCount | EN: {{value0}} of {{value1}} | ZH: {{value0}}/{{value1}}
+accounts.search.clear | EN: Clear search | ZH: 清除搜尋
+accounts.search.clearButton | EN: Clear | ZH: 清除
+workspaceSpace.compact.rescan | EN: Rescan | ZH: 重新掃描
+workspaceSpace.compact.notScanned | EN: Not scanned | ZH: 未掃描
+workspaceSpace.compact.scanFailed | EN: Scan failed | ZH: 掃描失敗
+resourceManager.pty.localOwnedCountShort_one | EN: {{count}} Orca PTY | ZH: {{count}} 個 Orca PTY
+resourceManager.pty.localOwnedCountShort_other | EN: {{count}} Orca PTYs | ZH: {{count}} 個 Orca PTY
+resourceManager.owner.browser | EN: Browser | ZH: 瀏覽器
+resourceManager.browserProcesses | EN: Browser tabs | ZH: 瀏覽器分頁
+resourceManager.homeFolder | EN: Home folder | ZH: 家目錄
+resourceManager.moreActions | EN: More actions | ZH: 更多操作
+resourceManager.stale | EN: Stale | ZH: 已閒置
+resourceManager.restartLocalMenu | EN: Restart local daemon… | ZH: 重新啟動本機守護行程…
+resourceManager.noWorkspacesRunning | EN: No workspaces or agents running | ZH: 沒有執行中的工作區或代理程式
+resourceManager.terminalsWithNoTab_one | EN: {{count}} terminal with no tab | ZH: {{count}} 個沒有分頁的終端機
+resourceManager.terminalsWithNoTab_other | EN: {{count}} terminals with no tab | ZH: {{count}} 個沒有分頁的終端機
+resourceManager.endTerminalsWithNoTab_one | EN: End {{count}} terminal with no tab | ZH: 結束 {{count}} 個沒有分頁的終端機
+resourceManager.endTerminalsWithNoTab_other | EN: End {{count}} terminals with no tab | ZH: 結束 {{count}} 個沒有分頁的終端機
+resourceManager.killAllSessionsMenu | EN: Kill all sessions… | ZH: 終止所有工作階段…
+bots.github.setup.repoCount_one | EN: {{count}} repo | ZH: {{count}} 個存放庫
+bots.templates.pr-review.name | EN: Pull request review | ZH: PR 審查
+bots.templates.pr-review.line | EN: Reviews pull requests you’re asked to review and lists risky changes. | ZH: 審查有人請你審查的 PR，並列出有風險的變更。
+bots.templates.pr-review.firstChat | EN: Asks which repos to cover, then reviews the open pull requests waiting on your review and posts its findings here, with file and line. It doesn’t comment on GitHub until you say it can. | ZH: 先詢問要涵蓋哪些存放庫，然後審查等待你審查的 PR，並在此發布結果，附上檔案與行號。在你允許之前，它不會在 GitHub 上留言。
+bots.templates.pr-review.watches | EN: Pull requests waiting on your review, in the repos you pick | ZH: 你選擇之存放庫中等待你審查的 PR
+bots.templates.pr-review.does | EN: Reviews each one and lists risky changes and missing tests, with file and line. | ZH: 逐一審查，列出有風險的變更與缺少的測試，並附上檔案與行號。
+bots.templates.pr-review.reports | EN: Here, when a review is requested | ZH: 在此，有人請求審查時
+bots.templates.pr-review.example1 | EN: #4121: the retry counter is never reset, so a second outage stops retries. | ZH: #4121：重試計數器從未重設，因此第二次中斷後就不再重試。
+bots.templates.pr-review.example2 | EN: No test covers the new timeout path. | ZH: 沒有測試涵蓋新的逾時路徑。
+bots.templates.pr-review.events.review-requested.trigger | EN: When you’re asked to review a pull request | ZH: 有人請你審查 PR 時
+bots.templates.pr-review.events.review-requested.action | EN: Review it and post here | ZH: 審查並在這裡發布
+bots.templates.bug-investigation.name | EN: Bug investigation | ZH: 錯誤調查
+bots.templates.bug-investigation.line | EN: Reproduces a reported bug and finds where it starts. | ZH: 重現回報的錯誤並找出問題起點。
+bots.templates.bug-investigation.firstChat | EN: Give it a bug report or an issue link. It starts an agent in a new workspace that writes down how to reproduce it, then reports the cause. It writes a fix only after you agree. | ZH: 提供錯誤回報或議題連結。它會在新的工作區啟動代理程式，記下重現方式，然後回報原因。只有在你同意後才會撰寫修正。
+bots.templates.bug-investigation.watches | EN: Bug reports you hand it, and Linear issues assigned to you | ZH: 你交給它的錯誤回報，以及指派給你的 Linear 議題
+bots.templates.bug-investigation.does | EN: Reproduces the bug in a new workspace, finds where it starts, and proposes a fix. | ZH: 在新的工作區重現錯誤、找出問題起點，並提出修正方案。
+bots.templates.bug-investigation.reports | EN: Here, when it has a repro and a cause | ZH: 在此，取得重現方式與原因時
+bots.templates.bug-investigation.example1 | EN: Reproduced ORC-640 on Windows: paste drops the last line when it has no newline. | ZH: 已在 Windows 上重現 ORC-640：貼上的內容若結尾沒有換行，會漏掉最後一行。
+bots.templates.bug-investigation.example2 | EN: Cause: the paste end marker goes out before the final chunk. Start a fix? | ZH: 原因：貼上結束標記在最後一段內容之前就送出。要開始修正嗎？
+bots.templates.bug-investigation.events.linear-assigned.trigger | EN: When a Linear issue is assigned to you | ZH: 有 Linear 議題指派給你時
+bots.templates.bug-investigation.events.linear-assigned.action | EN: Investigate it | ZH: 調查
+bots.templates.dependency-updates.name | EN: Dependency updates | ZH: 相依套件更新
+bots.templates.dependency-updates.line | EN: Checks for outdated and vulnerable packages and proposes upgrades. | ZH: 檢查過時與有弱點的套件，並提出升級建議。
+bots.templates.dependency-updates.firstChat | EN: Lists outdated and vulnerable packages in a repo you pick, most urgent first. After you agree, an agent opens one pull request per group. | ZH: 列出你選擇之存放庫中過時與有弱點的套件，最急迫的排在前面。經你同意後，代理程式會為每個群組各開一個 PR。
+bots.templates.dependency-updates.watches | EN: Packages in the repos you pick | ZH: 你選擇之存放庫中的套件
+bots.templates.dependency-updates.does | EN: Lists advisories and outdated packages, most urgent first; upgrades one group per pull request once agreed. | ZH: 列出安全性公告與過時的套件，最急迫的排在前面；經你同意後，每個群組各開一個 PR 進行升級。
+bots.templates.dependency-updates.reports | EN: Here, Mondays at 9 AM | ZH: 在此，每週一上午 9 點
+bots.templates.dependency-updates.example1 | EN: 1 advisory: http-client 6.19 has a high-severity fix in 6.21. | ZH: 1 則安全性公告：http-client 6.19 在 6.21 有高嚴重性的修正。
+bots.templates.dependency-updates.example2 | EN: 4 minor upgrades can go in one pull request. | ZH: 4 項次要升級可以放在同一個 PR。
+bots.templates.dependency-updates.schedules.weekly-check.when | EN: Mondays at 9 AM | ZH: 每週一上午 9 點
+bots.templates.dependency-updates.schedules.weekly-check.what | EN: New advisories and major versions | ZH: 新的安全性公告與主要版本
+bots.templates.unreviewed-work.name | EN: Unreviewed agent work | ZH: 未審查的代理程式工作
+bots.templates.unreviewed-work.line | EN: A daily list of finished agent work nobody has looked at yet. | ZH: 每天列出已完成、尚無人查看的代理程式工作。
+bots.templates.unreviewed-work.firstChat | EN: Lists workspaces whose agent finished with changes you haven’t reviewed or turned into a pull request. Orca already tells you when an agent is waiting on you; this covers what’s done. | ZH: 列出代理程式已完成、但其變更尚未經你審查或轉成 PR 的工作區。代理程式在等你處理時，Orca 已經會通知你；這裡涵蓋的是已經完成的工作。
+bots.templates.unreviewed-work.watches | EN: Your Orca workspaces | ZH: 你的 Orca 工作區
+bots.templates.unreviewed-work.does | EN: Lists workspaces whose agent finished with changes nobody reviewed or opened a pull request for. | ZH: 列出代理程式已完成、但其變更尚無人審查或開 PR 的工作區。
+bots.templates.unreviewed-work.reports | EN: Here, weekdays at 9 AM | ZH: 在此，平日上午 9 點
+bots.templates.unreviewed-work.example1 | EN: mobile-pairing finished yesterday with a 340-line diff, no pull request. | ZH: mobile-pairing 昨天完成，差異 340 行，沒有開 PR。
+bots.templates.unreviewed-work.example2 | EN: 2 more finished this week. | ZH: 本週另有 2 個完成。
+bots.templates.unreviewed-work.schedules.daily-list.when | EN: Weekdays at 9 AM | ZH: 平日上午 9 點
+bots.templates.unreviewed-work.schedules.daily-list.what | EN: Finished work waiting for review | ZH: 等待審查的已完成工作
+bots.templates.workspace-cleanup.name | EN: Workspace cleanup | ZH: 工作區清理
+bots.templates.workspace-cleanup.line | EN: Finds finished or abandoned workspaces and offers to remove them. | ZH: 找出已完成或已棄置的工作區，並提供移除選項。
+bots.templates.workspace-cleanup.firstChat | EN: Lists workspaces whose pull request merged or that haven’t changed in two weeks, with any uncommitted changes. It removes only the ones you pick. | ZH: 列出 PR 已合併或已兩週沒有變動的工作區，並附上任何未提交的變更。只會移除你選擇的項目。
+bots.templates.workspace-cleanup.watches | EN: Your Orca workspaces and their pull requests | ZH: 你的 Orca 工作區及其 PR
+bots.templates.workspace-cleanup.does | EN: Lists workspaces that are done or abandoned, with uncommitted changes; removes only the ones you pick. | ZH: 列出已完成或已棄置的工作區，以及其未提交的變更；只會移除你選擇的項目。
+bots.templates.workspace-cleanup.reports | EN: Here, Fridays at 4 PM | ZH: 在此，每週五下午 4 點
+bots.templates.workspace-cleanup.example1 | EN: 6 workspaces are done: their pull requests merged this week. | ZH: 6 個工作區已完成：它們的 PR 已在本週合併。
+bots.templates.workspace-cleanup.example2 | EN: 2 folders haven’t changed since Oct 20. | ZH: 2 個資料夾自 10 月 20 日起就沒有變更。
+bots.templates.workspace-cleanup.schedules.weekly-list.when | EN: Fridays at 4 PM | ZH: 每週五下午 4 點
+bots.templates.workspace-cleanup.schedules.weekly-list.what | EN: Workspaces ready to remove | ZH: 可移除的工作區
+bots.templates.security-check.name | EN: Security check | ZH: 安全性檢查
+bots.templates.security-check.line | EN: Looks at merged changes for leaked secrets and risky code. | ZH: 檢查已合併的變更是否有外洩的機密與有風險的程式碼。
+bots.templates.security-check.firstChat | EN: Reviews last week’s merged pull requests in a repo you pick and lists anything that needs a second look, with file and line. | ZH: 審查你選擇之存放庫上週合併的 PR，列出任何需要再次確認的地方，並附上檔案與行號。
+bots.templates.security-check.watches | EN: Merged pull requests in the repos you pick | ZH: 你選擇之存放庫中已合併的 PR
+bots.templates.security-check.does | EN: Checks them for leaked secrets, injection, missing auth and unsafe defaults. | ZH: 檢查是否有外洩的機密、注入、缺少驗證，以及不安全的預設值。
+bots.templates.security-check.reports | EN: Here, Mondays at 9 AM and when a pull request merges | ZH: 在此，每週一上午 9 點以及 PR 合併時
+bots.templates.security-check.example1 | EN: #4133 logs the full request headers, including the auth token. | ZH: #4133 記錄了完整的請求標頭，包括驗證權杖。
+bots.templates.security-check.example2 | EN: Nothing else this week. | ZH: 本週沒有其他項目。
+bots.templates.security-check.schedules.weekly-review.when | EN: Mondays at 9 AM | ZH: 每週一上午 9 點
+bots.templates.security-check.schedules.weekly-review.what | EN: The week’s merged changes | ZH: 本週合併的變更
+bots.templates.security-check.events.pr-merged.trigger | EN: When a pull request merges | ZH: 當 PR 合併時
+bots.templates.security-check.events.pr-merged.action | EN: Check it | ZH: 檢查
+bots.templates.release.name | EN: Release readiness | ZH: 發布準備情況
+bots.templates.release.line | EN: Tracks what’s blocking the next release. | ZH: 追蹤阻礙下一次發行的項目。
+bots.templates.release.firstChat | EN: Keeps a short readiness list: failing checks, pull requests waiting for review, open blockers. | ZH: 維護簡短的準備清單：失敗的檢查、等待審查的 PR、尚未解決的阻礙。
+bots.templates.release.watches | EN: Pull requests, checks and workspaces | ZH: PR、檢查與工作區
+bots.templates.release.does | EN: Keeps a short readiness list: failing checks, pull requests waiting for review, open blockers. | ZH: 維護簡短的準備清單：失敗的檢查、等待審查的 PR、尚未解決的阻礙。
+bots.templates.release.reports | EN: Here, weekday mornings | ZH: 在此，平日上午
+bots.templates.release.example1 | EN: 1.5 is blocked by one failing check: typecheck on #4121. | ZH: 1.5 因一項失敗的檢查而受阻：#4121 的型別檢查。
+bots.templates.release.example2 | EN: Two pull requests still need a review: #4108, #4130. | ZH: 還有兩個 PR 需要審查：#4108、#4130。
+bots.templates.release.schedules.readiness-list.when | EN: Weekdays at 9 AM | ZH: 平日上午 9 點
+bots.templates.release.schedules.readiness-list.what | EN: Readiness list | ZH: 準備清單
+bots.templates.release-notes.name | EN: Release notes | ZH: 發行說明
+bots.templates.release-notes.line | EN: Drafts the next release’s notes from merged pull requests. | ZH: 根據已合併的 PR 草擬下一次發行的說明。
+bots.templates.release-notes.firstChat | EN: Finds the last release tag and drafts notes in three groups: new, fixed, changed. You edit them here. | ZH: 找出上一個發行標籤，並以三類草擬說明：新增、修正、變更。你可以在這裡編輯。
+bots.templates.release-notes.watches | EN: Pull requests merged since the last release | ZH: 自上次發行以來合併的 PR
+bots.templates.release-notes.reports | EN: Here, when you ask | ZH: 在此，你要求時
+bots.templates.release-notes.example1 | EN: Draft for 1.5: 4 new, 9 fixed, 2 changed. | ZH: 1.5 草稿：4 項新增、9 項修正、2 項變更。
+bots.templates.release-notes.example2 | EN: Biggest change: bots can share skills. | ZH: 最大變更：機器人可以共用技能。
+bots.templates.ci-failures.name | EN: CI failures | ZH: CI 失敗
+bots.templates.ci-failures.line | EN: Explains failed checks and keeps a list of flaky ones. | ZH: 說明失敗的檢查，並維護不穩定項目的清單。
+bots.templates.ci-failures.firstChat | EN: Reads the last two weeks of check runs and lists the flaky ones, then explains each failing check on your open pull requests. It starts a fix only after you agree. | ZH: 讀取過去兩週的檢查執行記錄，列出不穩定的項目，然後說明你待處理 PR 上每項失敗的檢查。只有在你同意後才會開始修正。
+bots.templates.ci-failures.watches | EN: Check runs in the repos you pick | ZH: 你選擇之存放庫中的檢查執行
+bots.templates.ci-failures.does | EN: Tells flaky checks from real failures, explains each failure, and keeps a list of flaky checks. | ZH: 分辨不穩定的檢查與真正的失敗、說明每項失敗，並維護不穩定檢查的清單。
+bots.templates.ci-failures.reports | EN: Here, Mondays at 9 AM and when a check fails | ZH: 在此，每週一上午 9 點以及檢查失敗時
+bots.templates.ci-failures.needsSetup | EN: GitHub can’t filter failures by branch yet, so the bot looks at every failure in the repo and skips the ones that don’t matter. Each one costs a turn. | ZH: GitHub 目前還無法依分支篩選失敗，因此機器人會查看存放庫中的每項失敗，並略過不重要的項目。每一項都會耗費一次回合。
+bots.templates.ci-failures.example1 | EN: #4130 typecheck: a renamed export, two call sites missed. Fix is one commit. | ZH: #4130 型別檢查：某個匯出被重新命名，有兩處呼叫端沒改到。修正只需一個提交。
+bots.templates.ci-failures.example2 | EN: Flakiest this week: terminal-resize test, 4 of 30 runs. | ZH: 本週最不穩定：終端機調整大小測試，30 次執行中有 4 次失敗。
+bots.templates.ci-failures.schedules.flaky-list.when | EN: Mondays at 9 AM | ZH: 每週一上午 9 點
+bots.templates.ci-failures.schedules.flaky-list.what | EN: Flaky checks | ZH: 不穩定的檢查
+bots.templates.ci-failures.events.check-failed.trigger | EN: When a check fails | ZH: 檢查失敗時
+bots.templates.ci-failures.events.check-failed.action | EN: Say whether it’s flaky or real | ZH: 判斷是不穩定還是真正的失敗
+bots.templates.deploy-watch.name | EN: Deploy watch | ZH: 部署監看
+bots.templates.deploy-watch.line | EN: Posts what changed in each deploy and flags failed ones. | ZH: 發布每次部署變更了哪些內容，並標示失敗的部署。
+bots.templates.deploy-watch.firstChat | EN: Gives you an automation address for your deploy tool to call, then summarizes each deploy from the pull requests it shipped. | ZH: 提供一組自動化位址供你的部署工具呼叫，然後根據每次部署所含的 PR 進行摘要。
+bots.templates.deploy-watch.watches | EN: Calls from your deploy tool | ZH: 來自你部署工具的呼叫
+bots.templates.deploy-watch.does | EN: Summarizes each deploy from the pull requests it shipped, and flags failed ones. | ZH: 根據每次部署所包含的 PR 進行摘要，並標示失敗的部署。
+bots.templates.deploy-watch.reports | EN: Here, after each deploy | ZH: 在此，每次部署後
+bots.templates.deploy-watch.needsSetup | EN: No deploy-tool connector: you add the automation’s address to your deploy tool by hand. | ZH: 沒有部署工具連接器：你需要手動將自動化位址加入部署工具。
+bots.templates.deploy-watch.example1 | EN: Production deploy 14:02: 5 pull requests, including the relay retry fix. | ZH: 正式環境部署 14:02：5 個 PR，包括中繼程式重試修正。
+bots.templates.deploy-watch.example2 | EN: Staging deploy failed at migrate: column already exists. | ZH: 預備環境部署在 migrate 階段失敗：欄位已存在。
+bots.templates.deploy-watch.events.deploy-called.trigger | EN: When your deploy tool calls | ZH: 你的部署工具呼叫時
+bots.templates.deploy-watch.events.deploy-called.action | EN: Summarize the deploy | ZH: 摘要部署內容
+bots.templates.support.line | EN: Keeps a list of questions nobody has answered. | ZH: 維護尚無人回答的問題清單。
+bots.templates.support.firstChat | EN: Lists unanswered questions in the Slack channels you pick, with links, and notes which already have an issue. | ZH: 列出你選擇之 Slack 頻道中尚無人回答的問題與連結，並註明哪些已有議題。
+bots.templates.support.watches | EN: Slack channels you pick | ZH: 你選擇的 Slack 頻道
+bots.templates.support.does | EN: Lists unanswered questions with links, and notes which already have a Linear issue. | ZH: 列出尚無人回答的問題與連結，並註明哪些已有 Linear 議題。
+bots.templates.support.reports | EN: Here, every 2 hours on weekdays | ZH: 在此，平日每 2 小時
+bots.templates.support.example1 | EN: 3 new questions in #help since 11 AM. Oldest: SSH remote keeps disconnecting, 2 hours. | ZH: 自上午 11 點起 #help 有 3 個新問題。最久的一則：SSH 遠端一直中斷連線，已 2 小時。
+bots.templates.support.example2 | EN: “Can I export a bot?” already has SUP-212. | ZH: 「可以匯出機器人嗎？」已有 SUP-212。
+bots.templates.support.schedules.unanswered.when | EN: Weekdays, every 2 hours from 9 AM to 5 PM | ZH: 平日，上午 9 點至下午 5 點每 2 小時
+bots.templates.support.schedules.unanswered.what | EN: Unanswered questions | ZH: 尚無人回答的問題
+bots.templates.feedback.name | EN: Feedback digest | ZH: 意見回饋摘要
+bots.templates.feedback.line | EN: Turns feedback into a weekly list of themes. | ZH: 將意見回饋整理成每週的主題清單。
+bots.templates.feedback.firstChat | EN: Groups the last month of feedback in the channels you pick into themes, with counts and quotes. | ZH: 將你選擇之頻道過去一個月的意見回饋依主題分組，附上數量與引述。
+bots.templates.feedback.watches | EN: Slack feedback channels | ZH: Slack 意見回饋頻道
+bots.templates.feedback.does | EN: Groups feedback into themes with quotes and counts, and links existing Linear issues. | ZH: 將意見回饋依主題分組，附上引述與數量，並連結既有的 Linear 議題。
+bots.templates.feedback.reports | EN: Here, Mondays at 9 AM | ZH: 在此，每週一上午 9 點
+bots.templates.feedback.example1 | EN: Top theme: pasting in the Windows terminal, 7 people, linked ORC-640. | ZH: 主要主題：Windows 終端機中的貼上，7 人反映，已連結 ORC-640。
+bots.templates.feedback.example2 | EN: New this week: 3 people asked to export a bot. | ZH: 本週新增：3 人要求匯出機器人。
+bots.templates.feedback.schedules.weekly-themes.when | EN: Mondays at 9 AM | ZH: 每週一上午 9 點
+bots.templates.feedback.schedules.weekly-themes.what | EN: Themes of the week | ZH: 本週主題
+bots.templates.bug-intake.name | EN: Bug report intake | ZH: 錯誤回報收件
+bots.templates.bug-intake.line | EN: Turns bug reports in Slack into tracked issues with repro steps. | ZH: 將 Slack 中的錯誤回報轉為含重現步驟的追蹤議題。
+bots.templates.bug-intake.firstChat | EN: Reads the channel you pick and drafts an issue for each new bug report. It files them only after you approve. | ZH: 讀取你選擇的頻道，並為每則新的錯誤回報草擬議題。只有在你核准後才會建立。
+bots.templates.bug-intake.watches | EN: The Slack channel where bugs are reported | ZH: 回報錯誤的 Slack 頻道
+bots.templates.bug-intake.does | EN: Drafts a Linear issue with repro steps for each bug report; files it once approved. | ZH: 為每則錯誤回報草擬含重現步驟的 Linear 議題；經你核准後才建立。
+bots.templates.bug-intake.reports | EN: Here, when a bug is reported | ZH: 在此，收到錯誤回報時
+bots.templates.bug-intake.example1 | EN: Drafted: “Terminal freezes after sleep on macOS 27”, steps from the thread. | ZH: 已草擬：「macOS 27 睡眠後終端機凍結」，步驟來自討論串。
+bots.templates.bug-intake.example2 | EN: Possible duplicate of ORC-702. | ZH: 可能是 ORC-702 的重複議題。
+bots.templates.bug-intake.events.bug-posted.trigger | EN: When someone posts in your bugs channel | ZH: 有人在你的錯誤回報頻道發文時
+bots.templates.bug-intake.events.bug-posted.action | EN: Draft an issue | ZH: 草擬議題
+bots.templates.issue-triage.name | EN: GitHub issue triage | ZH: GitHub 議題分類
+bots.templates.issue-triage.line | EN: Labels new issues, finds duplicates and asks for missing details. | ZH: 為新議題加上標籤、找出重複項目，並詢問缺少的資訊。
+bots.templates.issue-triage.firstChat | EN: Goes through the last week of new issues in a repo you pick and proposes labels and duplicates here. | ZH: 檢視你選擇之存放庫過去一週的新議題，並在此提出標籤與重複項目建議。
+bots.templates.issue-triage.watches | EN: New issues in the repos you pick | ZH: 你選擇之存放庫中的新議題
+bots.templates.issue-triage.does | EN: Proposes labels and duplicates, and lists missing details, for each new issue. | ZH: 為每個新議題提出標籤與重複項目建議，並列出缺少的資訊。
+bots.templates.issue-triage.reports | EN: Here, when an issue is opened | ZH: 在此，議題開啟時
+bots.templates.issue-triage.example1 | EN: #2210: bug, windows, duplicate of #2188. | ZH: #2210：錯誤、windows、#2188 的重複議題。
+bots.templates.issue-triage.example2 | EN: #2214 has no version or steps. Ask for them? | ZH: #2214 沒有版本或操作步驟。要詢問嗎？
+bots.templates.issue-triage.events.issue-opened.trigger | EN: When an issue is opened | ZH: 當議題被開啟時
+bots.templates.issue-triage.events.issue-opened.action | EN: Propose labels and duplicates | ZH: 建議標籤與重複項目
+bots.templates.briefing.line | EN: A weekly brief on the projects you pick. | ZH: 每週為你選擇的專案提供簡報。
+bots.templates.briefing.firstChat | EN: Writes what changed, what’s blocked and what needs a decision for the projects you pick. | ZH: 為你選擇的專案寫出有哪些變更、哪些受阻，以及哪些需要決定。
+bots.templates.briefing.watches | EN: Linear projects and GitHub repos | ZH: Linear 專案與 GitHub 存放庫
+bots.templates.briefing.does | EN: Writes what changed, what’s blocked and what needs a decision. | ZH: 寫出有哪些變更、哪些受阻，以及哪些需要決定。
+bots.templates.briefing.reports | EN: Here, Fridays at 3 PM | ZH: 在此，每週五下午 3 點
+bots.templates.briefing.example1 | EN: Mobile v2: 6 issues closed, 2 waiting on design. | ZH: Mobile v2：已關閉 6 個議題，2 個等待設計。
+bots.templates.briefing.example2 | EN: Needs a decision: ORC-902, push permission copy. | ZH: 需要決定：ORC-902，推播權限文案。
+bots.templates.briefing.schedules.weekly-brief.when | EN: Fridays at 3 PM | ZH: 每週五下午 3 點
+bots.templates.briefing.schedules.weekly-brief.what | EN: The brief | ZH: 簡報
+bots.templates.docs-upkeep.name | EN: Docs upkeep | ZH: 文件維護
+bots.templates.docs-upkeep.line | EN: Flags docs that no longer match merged code. | ZH: 標示已與合併程式碼不符的文件。
+bots.templates.docs-upkeep.firstChat | EN: Reads last week’s merged pull requests and lists docs pages that now say something wrong. | ZH: 讀取上週合併的 PR，列出目前內容有誤的文件頁面。
+bots.templates.docs-upkeep.watches | EN: Merged pull requests and the docs in the repos you pick | ZH: 已合併的 PR，以及你選擇之存放庫中的文件
+bots.templates.docs-upkeep.does | EN: Lists docs pages that no longer match what merged, with the line that is now wrong. | ZH: 列出已與合併內容不符的文件頁面，並指出現在錯誤的行。
+bots.templates.docs-upkeep.reports | EN: Here, Wednesdays at 10 AM | ZH: 在此，每週三上午 10 點
+bots.templates.docs-upkeep.example1 | EN: docs/remote.md still says SSH needs a restart; #4108 removed that. | ZH: docs/remote.md 仍寫著 SSH 需要重新啟動；#4108 已移除該需求。
+bots.templates.docs-upkeep.example2 | EN: 1 more page mentions the old setting name. | ZH: 另有 1 個頁面提到舊的設定名稱。
+bots.templates.docs-upkeep.schedules.weekly-docs.when | EN: Wednesdays at 10 AM | ZH: 每週三上午 10 點
+bots.templates.docs-upkeep.schedules.weekly-docs.what | EN: Docs to update | ZH: 待更新的文件
+bots.templates.spec-drafts.name | EN: Spec drafting | ZH: 規格草擬
+bots.templates.spec-drafts.line | EN: Turns a discussion into a short spec you can share. | ZH: 將討論轉為可分享的簡短規格。
+bots.templates.spec-drafts.firstChat | EN: Give it a Slack thread or a doc. It drafts a one-page spec and asks about anything left open. | ZH: 提供 Slack 討論串或文件。它會草擬一頁式規格，並針對任何未定事項提問。
+bots.templates.spec-drafts.watches | EN: Slack threads and docs you hand it | ZH: 你交給它的 Slack 討論串與文件
+bots.templates.spec-drafts.does | EN: Drafts a one-page spec: problem, decision, scope, open questions. | ZH: 草擬一頁式規格：問題、決定、範圍、待解問題。
+bots.templates.spec-drafts.reports | EN: Here, when you ask | ZH: 在此，你要求時
+bots.templates.spec-drafts.example1 | EN: Draft: “Bot sharing v2”. 3 decisions, 2 open questions. | ZH: 草稿：「機器人分享 v2」。3 項決定、2 個待解問題。
+bots.templates.spec-drafts.example2 | EN: Saved to your Drive as a doc. | ZH: 已以文件形式儲存到你的雲端硬碟。
+bots.templates.backlog-cleanup.name | EN: Backlog cleanup | ZH: 待辦清單清理
+bots.templates.backlog-cleanup.line | EN: Finds stale, duplicate and unowned issues. | ZH: 找出過時、重複和沒有負責人的議題。
+bots.templates.backlog-cleanup.firstChat | EN: Lists issues untouched for 60 days, likely duplicates and issues with no owner, for a team you pick. | ZH: 為你選擇的團隊列出超過 60 天未變動的議題、可能重複的議題，以及沒有負責人的議題。
+bots.templates.backlog-cleanup.watches | EN: Linear issues for the team you pick | ZH: 你選擇之團隊的 Linear 議題
+bots.templates.backlog-cleanup.does | EN: Lists stale issues, likely duplicates and issues with no owner. | ZH: 列出過時議題、可能重複的議題，以及沒有負責人的議題。
+bots.templates.backlog-cleanup.reports | EN: Here, on the 1st of each month | ZH: 在此，每月 1 日
+bots.templates.backlog-cleanup.example1 | EN: 14 issues untouched since August. | ZH: 有 14 個議題自 8 月起未再變動。
+bots.templates.backlog-cleanup.example2 | EN: ORC-511 and ORC-688 look like the same bug. | ZH: ORC-511 和 ORC-688 看起來是同一個錯誤。
+bots.templates.backlog-cleanup.schedules.monthly-list.when | EN: 1st of each month at 9 AM | ZH: 每月 1 日上午 9 點
+bots.templates.backlog-cleanup.schedules.monthly-list.what | EN: Cleanup list | ZH: 清理清單
+bots.templates.incident-notes.name | EN: Incident notes | ZH: 事件記錄
+bots.templates.incident-notes.line | EN: Keeps a timeline in an incident channel and drafts the write-up. | ZH: 在事件頻道維護時間軸，並草擬事後報告。
+bots.templates.incident-notes.firstChat | EN: Follows the incident channel you pick and its threads, keeps a timestamped timeline, and drafts a blameless write-up when it’s over. | ZH: 追蹤你選擇的事件頻道及其討論串，維護附時間戳記的時間軸，並在事件結束後草擬無責的事後報告。
+bots.templates.incident-notes.watches | EN: The incident channel you pick, and its threads | ZH: 你選擇的事件頻道及其討論串
+bots.templates.incident-notes.does | EN: Keeps a timestamped timeline, then drafts a blameless write-up. | ZH: 維護附時間戳記的時間軸，然後草擬無責的事後報告。
+bots.templates.incident-notes.reports | EN: Here, during and after an incident | ZH: 在此，事件期間與結束後
+bots.templates.incident-notes.example1 | EN: 14:02 alert fired; 14:09 rollback started; 14:21 errors back to normal. | ZH: 14:02 觸發警示；14:09 開始回滾；14:21 錯誤恢復正常。
+bots.templates.incident-notes.example2 | EN: Write-up draft ready. | ZH: 事後報告草稿已就緒。
+bots.templates.incident-notes.events.incident-posted.trigger | EN: When someone posts in an incident channel | ZH: 有人在事件頻道發文時
+bots.templates.incident-notes.events.incident-posted.action | EN: Add it to the timeline | ZH: 加入時間軸
+bots.templates.oncall-handoff.name | EN: On-call handoff | ZH: 待命交接
+bots.templates.oncall-handoff.line | EN: A weekly summary of alerts, incidents and open follow-ups. | ZH: 每週摘要警示、事件與未完成的後續事項。
+bots.templates.oncall-handoff.firstChat | EN: Reads your alert channel and incident issues from the past week and writes the handoff. | ZH: 讀取你過去一週的警示頻道與事件議題，並撰寫交接內容。
+bots.templates.oncall-handoff.watches | EN: Your alert channel and incident issues | ZH: 你的警示頻道與事件議題
+bots.templates.oncall-handoff.does | EN: Summarizes the week’s alerts and incidents, and lists open follow-ups. | ZH: 摘要本週的警示與事件，並列出尚未完成的後續事項。
+bots.templates.oncall-handoff.reports | EN: Here, Fridays at 4 PM | ZH: 在此，每週五下午 4 點
+bots.templates.oncall-handoff.needsSetup | EN: No paging-tool connector: it reads alerts only where they’re posted in Slack. | ZH: 沒有傳呼工具連接器：它只會讀取發布在 Slack 中的警示。
+bots.templates.oncall-handoff.example1 | EN: 12 alerts, 2 incidents. Disk alert on cell-3 fired 5 times. | ZH: 12 則警示、2 起事件。cell-3 的磁碟警示觸發 5 次。
+bots.templates.oncall-handoff.example2 | EN: 3 follow-ups still open. | ZH: 仍有 3 項後續事項未完成。
+bots.templates.oncall-handoff.schedules.weekly-handoff.when | EN: Fridays at 4 PM | ZH: 每週五下午 4 點
+bots.templates.oncall-handoff.schedules.weekly-handoff.what | EN: Handoff | ZH: 交接
+bots.templates.followup.name | EN: Replies you owe | ZH: 待回覆事項
+bots.templates.followup.line | EN: Reminds you of replies you still owe. | ZH: 提醒你仍欠的答覆。
+bots.templates.followup.firstChat | EN: Finds questions to you with no reply, and things you said you’d do, in Slack threads and issue comments. | ZH: 在 Slack 討論串與議題留言中，找出尚無人回覆、指向你的問題，以及你說過要做的事。
+bots.templates.followup.watches | EN: Slack threads and Linear comments | ZH: Slack 討論串與 Linear 留言
+bots.templates.followup.does | EN: Finds questions to you with no reply, and things you said you’d do. | ZH: 找出尚無人回覆、指向你的問題，以及你說過要做的事。
+bots.templates.followup.reports | EN: Here, daily at 4 PM | ZH: 在此，每天下午 4 點
+bots.templates.followup.example1 | EN: You told a teammate “I’ll check tomorrow” in #design, 2 days ago. | ZH: 你 2 天前在 #design 告訴同事「我明天會確認」。
+bots.templates.followup.example2 | EN: ORC-881 has a question for you from yesterday. | ZH: ORC-881 有一則昨天對你提出的問題。
+bots.templates.followup.schedules.daily-owed.when | EN: Daily at 4 PM | ZH: 每天下午 4 點
+bots.templates.followup.schedules.daily-owed.what | EN: What you still owe | ZH: 你仍待回覆的事項
+bots.templates.standup.name | EN: Daily standup notes | ZH: 每日站立會議記錄
+bots.templates.standup.line | EN: What you and your agents did yesterday, and what’s next. | ZH: 你和代理程式昨天做了什麼，以及接下來要做什麼。
+bots.templates.standup.firstChat | EN: Writes yesterday’s notes from your workspaces, merged pull requests and moved issues. You copy them where your team reads them. | ZH: 根據你的工作區、已合併的 PR 與狀態變更的議題，寫出昨天的記錄。你再複製到團隊會看到的地方。
+bots.templates.standup.watches | EN: Your workspaces, pull requests and issues | ZH: 你的工作區、PR 與議題
+bots.templates.standup.does | EN: Writes yesterday’s notes and today’s plan. | ZH: 寫出昨天的記錄與今天的計畫。
+bots.templates.standup.reports | EN: Here, weekdays at 9 AM | ZH: 在此，平日上午 9 點
+bots.templates.standup.example1 | EN: Yesterday: merged #4121, relay retry. Agents finished 2 workspaces. | ZH: 昨天：合併 #4121、中繼程式重試。代理程式完成了 2 個工作區。
+bots.templates.standup.example2 | EN: Today: ORC-702, review #4130. | ZH: 今天：ORC-702、審查 #4130。
+bots.templates.standup.schedules.daily-notes.when | EN: Weekdays at 9 AM | ZH: 平日上午 9 點
+bots.templates.standup.schedules.daily-notes.what | EN: Standup notes | ZH: 站立會議記錄
+bots.templates.email-digest.name | EN: Email digest | ZH: 電子郵件摘要
+bots.templates.email-digest.line | EN: Twice a day, the emails that need a reply from you. | ZH: 每天兩次，列出需要你回覆的電子郵件。
+bots.templates.email-digest.firstChat | EN: Reads today’s inbox and lists emails that need your reply, newest first. It never sends email. | ZH: 讀取今天的收件匣，列出需要你回覆的電子郵件，最新的排在前面。絕不會代為寄送郵件。
+bots.templates.email-digest.watches | EN: Your inbox | ZH: 你的收件匣
+bots.templates.email-digest.does | EN: Lists emails that need a reply from you, newest first. Never sends email. | ZH: 列出需要你回覆的電子郵件，最新的排在前面。絕不會代為寄送郵件。
+bots.templates.email-digest.reports | EN: Here, weekdays at 9 AM and 2 PM | ZH: 在此，平日上午 9 點與下午 2 點
+bots.templates.email-digest.example1 | EN: 2 need a reply: the security review date, and an invoice question. | ZH: 2 封需要回覆：安全性審查日期，以及一則發票問題。
+bots.templates.email-digest.example2 | EN: 14 newsletters skipped. | ZH: 已略過 14 封電子報。
+bots.templates.email-digest.schedules.morning.when | EN: Weekdays at 9 AM | ZH: 平日上午 9 點
+bots.templates.email-digest.schedules.morning.what | EN: Emails that need you | ZH: 需要你處理的電子郵件
+bots.templates.email-digest.schedules.afternoon.when | EN: Weekdays at 2 PM | ZH: 平日下午 2 點
+bots.templates.email-digest.schedules.afternoon.what | EN: Emails that need you | ZH: 需要你處理的電子郵件
+bots.templates.meeting-prep.name | EN: Meeting prep | ZH: 會議準備
+bots.templates.meeting-prep.line | EN: Before each meeting, the issues, pull requests and docs it’s about. | ZH: 在每次會議前，提供會議相關的議題、PR 與文件。
+bots.templates.meeting-prep.firstChat | EN: Looks at today’s calendar and writes a short prep note for each meeting. | ZH: 查看今天的行事曆，並為每場會議撰寫簡短的準備筆記。
+bots.templates.meeting-prep.watches | EN: Your calendar | ZH: 你的行事曆
+bots.templates.meeting-prep.does | EN: Before each meeting, lists the issues, pull requests and docs it is about. | ZH: 在每次會議前，列出會議相關的議題、PR 與文件。
+bots.templates.meeting-prep.reports | EN: Here, before each meeting | ZH: 在此，每次會議前
+bots.templates.meeting-prep.example1 | EN: Mobile sync at 11: ORC-902 needs a decision; #4130 is waiting on you. | ZH: 11 點 Mobile 同步會議：ORC-902 需要決定；#4130 正在等你。
+bots.templates.meeting-prep.example2 | EN: Doc: “Push permission copy”. | ZH: 文件：「推播權限文案」。
+bots.templates.meeting-prep.events.meeting-soon.trigger | EN: 15 minutes before a meeting | ZH: 會議前 15 分鐘
+bots.templates.meeting-prep.events.meeting-soon.action | EN: Prep note | ZH: 準備筆記
+bots.items.ask.other | EN: Other… | ZH: 其他…
+bots.items.ask.yourAnswer | EN: Your answer… | ZH: 你的答案…
+bots.items.ask.otherLabel | EN: Other answer | ZH: 其他答案
+bots.items.ask.otherToBox | EN: Shift+Enter answers in the comment box, to attach files | ZH: Shift+Enter 在留言框中回答，可附加檔案
+bots.items.ask.sendOther | EN: Send answer | ZH: 傳送答案
+bots.items.ask.answered | EN: Answered | ZH: 已回答
+bots.items.ask.answeredCount | EN: {{count}} of {{total}} answered | ZH: 已回答 {{count}}/{{total}}
+bots.items.ask.sentCount | EN: Sent {{count}} of {{total}} | ZH: 已傳送 {{count}}/{{total}}
+bots.items.ask.change | EN: Change | ZH: 變更
+bots.templateSkills.nameWithFolder | EN: {{name}} ({{folder}}) | ZH: {{name}}（{{folder}}）
+bots.templateSkills.prReviewChecklist | EN: pr-review-checklist | ZH: pr-review-checklist
+bots.templateSkills.bugReproduction | EN: bug-reproduction | ZH: bug-reproduction
+bots.templateSkills.ciFailureTriage | EN: ci-failure-triage | ZH: ci-failure-triage
+bots.templateSkills.releaseReadiness | EN: release-readiness | ZH: release-readiness
+bots.templateSkills.releaseNotesStyle | EN: release-notes-style | ZH: release-notes-style
+bots.templateSkills.dependencyUpgrade | EN: dependency-upgrade | ZH: dependency-upgrade
+bots.templateSkills.securityChecklist | EN: security-checklist | ZH: security-checklist
+bots.templateSkills.issueTriage | EN: issue-triage | ZH: issue-triage
+bots.templateSkills.feedbackThemes | EN: feedback-themes | ZH: feedback-themes
+bots.templateSkills.statusBrief | EN: status-brief | ZH: status-brief
+bots.templateSkills.specFormat | EN: spec-format | ZH: spec-format
+bots.templateSkills.incidentTimeline | EN: incident-timeline | ZH: incident-timeline
+bots.templateSkills.workspaceHygiene | EN: workspace-hygiene | ZH: workspace-hygiene
+bots.templateSkills.lines.pr-review-checklist | EN: Read a diff for behaviour changes, missing tests and risky edits; cite each finding. | ZH: 閱讀差異以找出行為變更、缺少的測試與有風險的修改；每項發現都要引用出處。
+bots.templateSkills.lines.bug-reproduction | EN: Write down the exact steps that show the bug before looking for its cause. | ZH: 在尋找原因之前，先寫下能重現錯誤的確切步驟。
+bots.templateSkills.lines.ci-failure-triage | EN: Tell a flaky check from a real failure or broken infrastructure, and find the commit that started it. | ZH: 分辨不穩定的檢查、真正的失敗或損壞的基礎設施，並找出開始出問題的提交。
+bots.templateSkills.lines.release-readiness | EN: What blocks a release and how to list it: checks, reviews, open blockers. | ZH: 哪些因素阻礙發行，以及如何列出：檢查、審查、未解決的阻礙。
+bots.templateSkills.lines.dependency-upgrade | EN: Upgrade one group at a time, read the changelog, run the tests, one pull request each. | ZH: 一次升級一個群組，閱讀變更記錄、執行測試，每個群組各開一個 PR。
+bots.templateSkills.lines.issue-triage | EN: Label, find duplicates, ask for missing repro details in one comment. | ZH: 加上標籤、找出重複項目，並在同一則留言中詢問缺少的重現資訊。
+bots.templateSkills.lines.feedback-themes | EN: Group feedback into themes with counts and short quotes; link existing issues. | ZH: 將意見回饋依主題分組，附上數量與簡短引述；連結既有議題。
+bots.templateSkills.lines.status-brief | EN: Changed, blocked, needs a decision: a brief in under ten lines. | ZH: 已變更、受阻、需要決定：十行以內的簡報。
+bots.templateSkills.lines.spec-format | EN: A one-page spec: problem, decision, scope, open questions. | ZH: 一頁式規格：問題、決定、範圍、待解問題。
+bots.templateSkills.lines.incident-timeline | EN: Keep a timestamped timeline, then draft a blameless write-up. | ZH: 維護附時間戳記的時間軸，然後草擬無責的事後報告。
+bots.templateSkills.lines.workspace-hygiene | EN: When a workspace is done or abandoned, and what to check before removing it. | ZH: 何時算完成或棄置工作區，以及移除前要檢查什麼。
+agentCliUpdate.toastUpdating_one | EN: Updating {{current}} of {{count}} CLI | ZH: 正在更新 {{count}} 個 CLI 中的第 {{current}} 個
+agentCliUpdate.toastDone_one | EN: {{count}} CLI updated | ZH: 已更新 {{count}} 個 CLI
+agentCliUpdate.toastFailedCount_one | EN: {{count}} update failed | ZH: {{count}} 項更新失敗
+agentCliUpdate.sectionHeading | EN: CLIs | ZH: CLI
+agentCliUpdate.failedStatus | EN: Failed | ZH: 失敗
+agentCliUpdate.cliOnHost | EN: {{cli}} on {{host}} | ZH: {{host}} 上的 {{cli}}
+orchestration.progressNote.earlierSuffix | EN: (earlier note) | ZH: （先前的筆記）
+orchestration.progressNote.fromSuffix | EN: (note from {{clock}}) | ZH: （來自 {{clock}} 的筆記）
+statusBar.attention.agents | EN: Agents | ZH: 代理程式
+statusBar.attention.updates | EN: Updates | ZH: 更新
+statusBar.attention.resume | EN: Resume | ZH: 繼續
+statusBar.attention.resumeAll | EN: Resume all | ZH: 全部繼續
+statusBar.attention.retry | EN: Retry | ZH: 重試
+statusBar.attention.open | EN: Open | ZH: 開啟中
+statusBar.attention.orca | EN: Orca | ZH: Orca
+statusBar.attention.servers | EN: Servers | ZH: 伺服器
+statusBar.attention.skills | EN: Skills | ZH: 技能
+statusBar.attention.resumingProgress | EN: Resuming {{done}}/{{total}} | ZH: 正在繼續 {{done}}/{{total}}
+statusBar.attention.updatesCount_one | EN: {{count}} update | ZH: {{count}} 個更新
+statusBar.attention.updatesCount_other | EN: {{count}} updates | ZH: 有 {{count}} 項可用更新
+statusBar.attention.ariaWithMore | EN: {{headline}}, more waiting | ZH: {{headline}}，還有更多等待中
+statusBar.attention.popoverLabel | EN: Agents and updates | ZH: 代理程式與更新
+statusBar.attention.actionFor | EN: {{action}}, {{name}} | ZH: {{action}}，{{name}}
+statusBar.attention.toCheck_one | EN: {{count}} to check | ZH: {{count}} 個待檢查
+statusBar.attention.toCheck_other | EN: {{count}} to check | ZH: {{count}} 個待檢查
+statusBar.attention.failed_one | EN: {{count}} failed | ZH: {{count}} 個已失敗
+statusBar.attention.failed_other | EN: {{count}} failed | ZH: {{count}} 個已失敗
+statusBar.attention.resumed_one | EN: {{count}} resumed | ZH: 已繼續 {{count}} 個
+statusBar.attention.resumed_other | EN: {{count}} resumed | ZH: 已繼續 {{count}} 個
+statusBar.attention.showAgents | EN: Show agents | ZH: 顯示代理程式
+statusBar.attention.updatesNeedAttention_one | EN: {{count}} update needs attention | ZH: {{count}} 項更新需要處理
+statusBar.attention.updatesNeedAttention_other | EN: {{count}} updates need attention | ZH: {{count}} 項更新需要處理
+statusBar.attention.updatesWithAttention | EN: {{updates}}, {{attention}} | ZH: {{updates}}，{{attention}}
+statusBar.attention.needAttention_one | EN: {{count}} needs attention | ZH: {{count}} 個需要處理
+statusBar.attention.needAttention_other | EN: {{count}} need attention | ZH: {{count}} 個需要處理
+statusBar.attention.busy | EN: Busy | ZH: 忙碌
+statusBar.attention.busyOn | EN: Busy: {{names}} | ZH: 忙碌：{{names}}
+browser.reopenOnServer.action | EN: Open on server | ZH: 在伺服器上開啟
+browser.reopenOnServer.pending | EN: Opening… | ZH: 正在開啟…
+browser.reopenOnServer.caveat | EN: Opens on the server at this page’s last address. Sign-in state may differ. | ZH: 會在伺服器上以此頁面最後的網址開啟。登入狀態可能不同。
+settings.browser.passwords.deleteAllConfirmDescription | EN: All saved passwords, notes, and never-save sites in the {{profile}} profile will be permanently deleted. This can’t be undone. | ZH: {{profile}} 設定檔中所有已儲存的密碼、筆記與「絕不儲存」網站都會被永久刪除。此操作無法復原。
+settings.bots.tools.details.authHint | EN: If the server needs browser sign-in, Sign in appears after its native check. | ZH: 若伺服器需要瀏覽器登入，「登入」會在其原生檢查後出現。
+auto.components.NewWorkspaceComposerCard.addSshHostHint | EN: Connect over SSH | ZH: 透過 SSH 連線
+auto.components.NewWorkspaceComposerCard.addRemoteOrcaServerHint | EN: Orca on another computer | ZH: 另一台電腦上的 Orca
+auto.components.TaskPage.eec0c5c079 | EN: Search... | ZH: 搜尋…
+auto.components.sidebar.AddRepoHostSelector.addSshHostDetail | EN: Connect to a machine over SSH. | ZH: 透過 SSH 連線至電腦。
+auto.components.sidebar.AddRepoHostSelector.addRemoteServerDetail | EN: Orca on another computer, no SSH needed. | ZH: 另一台電腦上的 Orca，無須 SSH。
+auto.components.sidebar.AddRemoteHostDialog.serverDescription | EN: Pair with Orca on another computer on the same network. | ZH: 與同一網路上另一台電腦的 Orca 配對。
+auto.components.sidebar.AddWslHostFormPanel.descriptionMoveFromSidebar | EN: Git, files and terminals run natively in Linux. Existing WSL projects stay on Windows until you choose Move to … host in their project menu. | ZH: Git、檔案與終端機會以原生 Linux 方式運作。既有的 WSL 專案會留在 Windows，直到你在專案選單中選擇「移至 … 主機」。
+auto.components.sidebar.AddWslHostFormPanel.descriptionAutoMove | EN: Git, files and terminals run natively in Linux. Your WSL projects move here once their terminals are idle. | ZH: Git、檔案與終端機會以原生 Linux 方式運作。WSL 專案在終端機閒置後會移到此處。
+auto.components.sidebar.wslHostRemoval.pending | EN: Orca didn’t remove the host yet: {{value0}} Remove it again to retry; if Orca still can’t stop its server, it removes the host anyway. Or connect it to keep it. | ZH: Orca 尚未移除此主機：{{value0}}。請再次移除以重試；若 Orca 仍無法停止其伺服器，仍會移除主機。或連線至此主機以保留它。
+auto.components.settings.appearance.search.81ef5abc2f | EN: Open Resource Manager from the status bar to view CPU, memory, terminal sessions, and workspace disk usage. | ZH: 從狀態列開啟資源管理員，以檢視 CPU、記憶體、終端機工作階段和工作區磁碟用量。
+auto.components.settings.managedServers.outcome.live | EN: Not done: terminals or chats on this server are still running. Close them and try again. | ZH: 未完成：此伺服器上的終端機或聊天仍在執行。請關閉它們後重試。
+auto.components.settings.wslHostsExperimental.description | EN: Run Orca’s server inside a WSL 2 distro, so git, files and terminals run natively in Linux. | ZH: 在 WSL 2 發行版內執行 Orca 的伺服器，讓 git、檔案和終端機以原生 Linux 方式運作。
+auto.components.settings.wslHosts.description | EN: Orca runs a server inside each distro. To start a stopped distro, click Start, open a terminal, or connect it here. | ZH: Orca 在每個發行版內執行伺服器。若要啟動已停止的發行版，請按一下「啟動」、開啟終端機，或在此連線。
+auto.components.settings.wslHosts.notStartedAsWslHost | EN: An SSH host started this server, so projects can't move here. Restart it as a WSL host to fix this. | ZH: 此伺服器是由 SSH 主機啟動，因此無法將專案移到此處。請重新以 WSL 主機方式啟動以修正。
+auto.components.settings.wslHosts.restartAsWslHost.description | EN: Ends every terminal and agent on {{host}}, including ones an SSH host opened, then restarts Orca’s server as a WSL host. | ZH: 結束 {{host}} 上所有終端機與代理程式（包含 SSH 主機開啟的項目），然後以 WSL 主機身分重新啟動 Orca 的伺服器。
+auto.components.settings.serverList.updateAll | EN: Update all | ZH: 全部更新
+auto.components.editor.RichMarkdownDocLinkMenu.e17b987473 | EN: ↑↓ navigate  ↵ select  esc dismiss | ZH: ↑↓ 導覽  ↵ 選擇  esc 關閉
+auto.components.automations.externalScope.uncheckedHost | EN: Couldn't check {{host}} | ZH: 無法檢查 {{host}}
+auto.components.automations.externalScope.uncheckedHostCount_one | EN: Couldn't check {{count}} host | ZH: 無法檢查 {{count}} 台主機
+auto.components.automations.externalScope.uncheckedHostCount_other | EN: Couldn't check {{count}} hosts | ZH: 無法檢查 {{count}} 台主機
+components.native-chat.workerDock.commandOutputPending | EN: No output yet. | ZH: 尚無輸出。
+components.settings.nativeChat.promptSuggestionsCopy | EN: After Claude or Codex replies, its guess at your next message shows in the empty message box. Press Tab to use it. Each guess is an extra request that counts toward that agent's usage. | ZH: Claude 或 Codex 回覆後，它對你下一則訊息的猜測會顯示在空白的訊息框中。按 Tab 即可使用。每次猜測都是一次額外請求，會計入該代理程式的用量。
+components.managed-runtime.external | EN: Uses your own {{agent}} | ZH: 使用你自己的 {{agent}}
+components.managed-runtime.extracting | EN: Unpacking {{agent}}… | ZH: 正在解壓縮 {{agent}}…
+components.managed-runtime.verifying | EN: Verifying… | ZH: 正在驗證…
+components.managed-runtime.checkingDetail | EN: Verifying {{agent}}… | ZH: 正在驗證 {{agent}}…
+components.orchestration.workerAutoClose.bannerRunning | EN: Closes {{minutes}} min after finishing | ZH: 完成後 {{minutes}} 分鐘關閉
+components.orchestration.workerAutoClose.bannerFinished | EN: Finished · closes in {{countdown}} | ZH: 已完成 · {{countdown}}後關閉
+components.orchestration.workerAutoClose.bannerFinishedStatus | EN: Worker finished · closes soon | ZH: 工作者已完成 · 即將關閉
+resourceManager.owner.privateBytes | EN: Committed by Orca, browser, agents and terminals | ZH: 由 Orca、瀏覽器、代理程式與終端機佔用
+automations.botTarget.resultsToThread | EN: The event's thread | ZH: 事件的討論串
+bots.access.reachSlack | EN: Post in Slack as {{name}} | ZH: 以 {{name}} 的身分在 Slack 發文
+bots.items.comment.replyOrPick | EN: Reply or pick an option | ZH: 回覆或選擇一個選項

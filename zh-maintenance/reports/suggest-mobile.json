@@ -1,0 +1,8 @@
+{
+  "bots.groups.moreCount_one": "另外 {{count}} 則",
+  "bots.groups.workingCount_one": "{{count}} 個執行中",
+  "bots.templates.issue-triage.events.issue-opened.trigger": "當議題被開啟",
+  "bots.templates.security-check.events.pr-merged.trigger": "當 PR 合併",
+  "host.updates.notNow": "暫時不要",
+  "session.tabBar.needYou_one": "{{count}} 個需要您處理"
+}

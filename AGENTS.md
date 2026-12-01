@@ -1,121 +1,103 @@
 # Orca_zh-Hant 維護工作流程（AGENTS）
 
-本 repo 是 **Orca 繁體中文（zh-Hant）完整修補** 的 data-only language-pack plugin。目標：在不修改 Orca 內建語系檔的前提下，透過 GitHub 安裝提供完整繁中介面。
+本 repo 是 **Orca 繁體中文（zh-Hant）社群漢化插件**的**正式維護工作區**。目標：以官方上游英文 `en.json` 為基準，維護完整、符合台灣用語的 zh-Hant catalog，並透過 Orca 社群插件機制發佈。
+
+## 工作區分工（避免再搞混）
+
+| 位置 | 角色 | 用途 |
+| --- | --- | --- |
+| `F:\DevProjects\Orca_zh-Hant` | **正式插件工作區** | 翻譯/TM、rebase/check、PR/合併、版本 bump、tag、社群插件發佈。新會話從這裡開始。 |
+| `F:\DevProjects\OrcaADE` | **R&D / 實驗基地** | 上游追蹤、流程實驗、新工具或新專案孵化；成熟後再遷回正式工作區。 |
+| `F:\DevProjects\OrcaADE\orca-zh`（或 `zh-maintenance/config.json` 指定的 repo） | **上游參考工作區** | 取得官方上游原始碼、英文 `en.json`、執行官方 localization 驗證。不是插件發佈來源。 |
+
+> 規則：**正式維護與發佈在 Orca_zh-Hant；上游原始碼/實驗可放 OrcaADE，但由 Orca_zh-Hant 的設定指向。**
 
 ## 關鍵事實（不要違反）
 
 - **Plugin 類型**：`manifestVersion: 2`、`execution: "data"`、`contributes.languagePacks`。
-- **安裝來源**：`https://github.com/ainlee/Orca_zh-Hant.git`（安裝 key 預期為 `ainlee.zh-hant-full-patch`，publisher 由 GitHub owner 推導）。
-- **完整 catalog 必須**：language pack 缺鍵會 fallback 到英文（`en`）。因此 `locales/zh-Hant.json` 必須維持「完整 catalog」，不可只放差異鍵。
-- **不要改內建 asset**：不要覆寫 Orca 安裝目錄內的 `zh-Hant-*.json` / `app.asar` 內容；維護方式是更新 plugin、重裝/更新 plugin。
+- **安裝來源**：`https://github.com/ainlee/Orca_zh-Hant.git`（安裝 key 預期為 `ainlee.zh-hant-full-patch`）。
+- **完整 catalog 必須**：language pack 缺鍵會 fallback 到英文（`en`）。`locales/zh-Hant.json` 必須維持完整 catalog，不可只放差異鍵。
+- **不要改內建 asset**：不要覆寫 Orca 安裝目錄內的 `zh-Hant-*.json` / `app.asar` 內容；維護方式是更新 plugin。
 - **受保護字串**：Orca 會忽略部分安全/系統敏感字串（plugin validate 可能出現 "protected strings are ignored" 警告），屬預期行為。
-- **版本策略**：`orca-plugin.json` 的 `version` 與 Git tag 使用 `X.Y.Z` / `vX.Y.Z` 三段語意版。Orca 社群目錄與 `orca plugin install/update` 只認 `vX.Y.Z` tag；**不要使用四段版號**（如 `1.4.269.1`）。同一官方版內的翻譯修補請遞增第三段（例如 `1.4.269` → `1.4.270` → `1.4.271`），並在 commit message 註明對應 Orca 版本/修補內容。
-- **社群目錄收錄**：已加 `orca-plugin` topic 的 repo 由 [orca-community-plugins](https://github.com/stablyai/orca-community-plugins) 自動掃描；**不需要每次提交申請/PR**。更新版本時只要推新的 `vX.Y.Z` tag，目錄會在下次掃描時抓最新 tag。僅 push `main` 不會更新目錄版本。
+- **翻譯基準**：一律以**官方上游英文 `en.json`** 為語意與鍵集基準。`zh.json` 或其他語系僅可參考，且必須對照英文確認；簡中轉繁不可作為最終正確性依據。
+- **版本策略**：`orca-plugin.json` `version` 與 Git tag 使用 `X.Y.Z` / `vX.Y.Z`。Orca 社群目錄與 `orca plugin update` 只認 `vX.Y.Z` tag；**不要使用四段版號**。同一官方版內翻譯修補遞增第三段，commit message 註明對應 Orca 版本/修補內容。
+- **社群目錄收錄**：已加 `orca-plugin` topic 的 repo 由 orca-community-plugins 自動掃描。**只 push `main` 不會更新目錄版本**；更新版本需 push 新的 `vX.Y.Z` tag。
 
-## 檔案角色
+## 重要檔案
 
 | 檔案/目錄 | 角色 | 更新時機 |
 |---|---|---|
 | `orca-plugin.json` | Plugin manifest（版本、languagePack 路徑） | 每次發布都要檢查/更新 `version` |
-| `locales/zh-Hant.json` | **Plugin 實際載入的繁中 catalog（canonical）** | 官方更新/翻譯修補時更新 |
-| `src/renderer/src/i18n/locales/zh-Hant.json` | 維護/對照來源（歷史相容） | 建議與 `locales/zh-Hant.json` 同步 |
-| `mobile/.../zh-Hant.json` | 行動版語系（若有維護） | 依行動版需求更新 |
-| `maintenance/` | 檢查/合併/驗證腳本與缺漏清單 | 需要時使用；注意腳本可能含舊工作區路徑假設 |
+| `locales/zh-Hant.json` | **Plugin 實際載入的繁中 catalog（canonical）** | 翻譯修補時更新 |
+| `src/renderer/src/i18n/locales/zh-Hant.json` | 桌面/維護對照來源 | 與 canonical 同步 |
+| `mobile/src/i18n/locales/zh-Hant.json` | 行動版語系 | 依行動版需求更新 |
+| `zh-maintenance/` | **正式翻譯維護工具鏈**（TM、rebase/check/publish/scripts） | 日常維護與發佈 |
+| `maintenance-legacy/` | 舊版一次性腳本封存 | 僅備查，不作為標準流程 |
 | `README.md` | 安裝說明 | 流程或版本策略變更時更新 |
 
-> 原則：**先更新 `locales/zh-Hant.json`**，再同步 `src/renderer/src/i18n/locales/zh-Hant.json`（兩者應保持一致）。
+> 原則：**`locales/zh-Hant.json` 是插件 canonical**；`publish.mjs` 會把上游工作區產出的桌面/行動 `zh-Hant.json` 同步到插件路徑。
 
-## 官方新版本發布時的標準流程
+## 標準維護流程
 
 ### 0. 準備
+- 在 `F:\DevProjects\Orca_zh-Hant` 作業。
+- 確認 `zh-maintenance/config.json` 的 `repo` 指向正確的上游 Orca 工作區（預設可為 `F:/DevProjects/OrcaADE/orca-zh`）。
+- 需要上游新版本時，確認上游工作區可 fetch `origin/main`。
 
-- 確認目標 Orca 版本（例：`1.4.270`）。
-- 在本機保留對應版本的 Orca 安裝/原始碼參考（至少要能取得新版本 `en.json` 或官方 `zh-Hant` 基準）。
-- 工作目錄：`F:\DevProjects\Orca_zh-Hant`。
-
-### 1. 取得/更新繁中 catalog
-
-依情況選一種：
-
-1. **有官方/上游新版 zh-Hant**：以新版完整 `zh-Hant.json` 為基底，合併既有繁中修補（避免退回簡中或英文）。
-2. **只有新版 en.json / 缺漏鍵**：先找出新增/缺漏 key，補齊繁中翻譯後合併回完整 catalog。
-3. **快速修補**：直接編修 `locales/zh-Hant.json`，但仍要確保 key 完整、JSON 有效、無簡體殘留。
-
-更新後同步：
-
+### 1. 取得上游基準並合併翻譯（在 `zh-maintenance`）
 ```powershell
-Copy-Item .\locales\zh-Hant.json .\src\renderer\src\i18n\locales\zh-Hant.json -Force
+cd F:\DevProjects\Orca_zh-Hant\zh-maintenance
+npm run rebase
+npm run check
 ```
+- `rebase`：fetch/merge 上游、以 TM 重寫 `zh-Hant.json`。
+- 有缺鍵時 `rebase` exit 2，待譯清單在 `reports/needs-translation-*.json`；補 `tm/*.json` 後重跑 `rebase/check`。
+- `check` 必須通過：鍵完整、佔位符/標籤、無簡體殘留。
 
-### 2. 本地檢查
-
+### 2. 驗證（在上游工作區 `config.repo`）
+在 `config.repo`（例如 `F:\DevProjects\OrcaADE\orca-zh`）執行官方驗證：
 ```powershell
-# JSON 可解析
-Get-Content .\locales\zh-Hant.json -Raw | ConvertFrom-Json | Out-Null
-
-# 檔案大小/雜湊（確認有變更）
-Get-FileHash .\locales\zh-Hant.json -Algorithm SHA256
-
-# 與 src 對照一致
-Get-FileHash .\locales\zh-Hant.json,.\src\renderer\src\i18n\locales\zh-Hant.json -Algorithm SHA256
+node config/scripts/localization/catalog-validation/verify-localization-catalogs.mjs
+node config/scripts/localization/catalog-validation/verify-mobile-localization.mjs
+node config/scripts/localization/source-extraction/verify-localization-extraction.mjs
+node config/scripts/localization/catalog-validation/protected-copy-keys.mjs
 ```
+> 這些是官方上游腳本，因此在上游工作區執行；但流程由 Orca_zh-Hant 正式工作區發起與追蹤。
 
-如需更完整檢查，可參考 `maintenance/` 腳本（執行前先檢視腳本路徑假設）：
+### 3. 提交翻譯工作區變更（上游工作區，不對官方提 PR）
+- 在 `config.repo`（orca-zh）依該 repo 規則 commit 翻譯檔變更。
+- **禁止** push 到 `stablyai/orca` 或對官方 repo 開 PR。
+- **禁止**把 `orca-zh` commit/history 直接推到 `Orca_zh-Hant`。
 
-- `maintenance/validate.mjs` / `validate-all.mjs`
-- `maintenance/final-check.mjs`
-- `maintenance/ui-term-audit.mjs`
-- `maintenance/simp-scan*.mjs`（簡體殘留掃描）
-
-### 3. 更新 manifest 版本
-
-編輯 `orca-plugin.json`：
-
-- `version`：跟隨官方版號（建議）或使用 patch 版。
-- `engines.orca`：若新版本有最低相容需求再調整；通常維持 `>=1.4.245` 或依實測更新。
-
-### 4. Commit / Tag / Push
-
+### 4. 發佈到 Orca_zh-Hant（外部操作前確認）
+在 `zh-maintenance`：
 ```powershell
-Set-Location F:\DevProjects\Orca_zh-Hant
-git add orca-plugin.json locales/zh-Hant.json src/renderer/src/i18n/locales/zh-Hant.json README.md AGENTS.md
-git commit -m "chore: update zh-Hant catalog for Orca <X.Y.Z>"
-git tag v<X.Y.Z>   # 目錄只認 vX.Y.Z；同版修補請用下一個三段版號，例如 v1.4.272
-git push origin main --tags
+npm run publish:zh-hant:dry   # 可選
+npm run publish:zh-hant
 ```
+- `publish.mjs` 只複製 `config.publish` 指定的桌面/行動/插件 `zh-Hant.json` 到暫存 clone，commit 後推 `i18n/zh-hant-coverage`。
+- 遠端同名分支有舊歷史時，腳本會用 `--force-with-lease` 更新發佈分支。
 
-> 社群目錄只會抓新的 `vX.Y.Z` tag。若只更新內容沒打 tag，GitHub repo 會更新，但 Orca 社群目錄/`plugin update` 不會看到新版本。
+### 5. PR / 合併 / 發版（外部操作前確認）
+1. 開 PR：`ainlee/Orca_zh-Hant` `i18n/zh-hant-coverage -> main`。
+2. 檢查通過後合併。
+3. 若要讓 Orca 社群市場偵測新版本：在 `main` bump `orca-plugin.json` `version`（三段式），建立 `vX.Y.Z` tag，push `main` + tag。
+4. 社群目錄等待自動掃描；可到 `https://orca.dev/plugins/ainlee/Orca_zh-Hant` 確認。
 
-> 注意：push 是離開本機的遠端操作；執行前確認變更內容正確。
+## 禁止事項
 
-### 5. 安裝驗證
+- 禁止推送/提交 `stablyai/orca`（官方 upstream）或對官方 repo 開 PR。
+- 禁止把 `orca-zh` 的 commit/history 推到 `Orca_zh-Hant`。
+- 禁止用簡中轉繁作為最終正確性依據；翻譯以英文 `en.json` 為基準。
+- 禁止未經稽核把 OpenCC 自動轉換直接寫入 TM。
+- 除 `temp/` 外不要直接刪檔；外部推送/合併前確認。
 
-```powershell
-& "C:\Users\艾因\AppData\Local\Programs\orca\resources\bin\orca.exe" plugin install https://github.com/ainlee/Orca_zh-Hant.git --json
-& "C:\Users\艾因\AppData\Local\Programs\orca\resources\bin\orca.exe" plugin list --json
-```
+## 發版檢查清單
 
-驗證清單：
-
-- [ ] `plugin list` 顯示 `ainlee.zh-hant-full-patch`，版本正確。
-- [ ] Orca 重啟後 **Settings > Language** 可選「繁體中文（台灣）完整修補」。
-- [ ] 主要畫面無大量英文 fallback、無載入錯誤。
-- [ ] 若有「找不到版本標籤」提示：確認對應 tag 已 push；不影響已安裝 commit 內容。
-
-## 常見問題
-
-- **安裝回 `runtime_unavailable`**：Orca 主程式尚未完全啟動或缺 `%APPDATA%\orca\orca-runtime.json`，先啟動 Orca 再重試。
-- **語言切換失敗/異常**：檢查 JSON 是否完整、是否有破壞性 key 結構；確認是安裝 plugin 而非覆寫內建 asset。
-- **仍有英文**：可能是缺鍵 fallback、或 Orca protected strings（預期）。缺鍵需補 catalog；protected strings 不應硬改。
-- **`maintenance/` 腳本路徑失效**：這些腳本來自舊維護工作區，使用前先檢查腳本內的輸入/輸出路徑與工作目錄假設。
-
-## 發版檢查清單（精簡）
-
-- [ ] `locales/zh-Hant.json` 已更新且為完整 catalog
-- [ ] `src/renderer/src/i18n/locales/zh-Hant.json` 已同步
-- [ ] `orca-plugin.json` version 已更新（`X.Y.Z` 三段版）
-- [ ] JSON parse 通過
-- [ ] commit message / `vX.Y.Z` tag 正確
-- [ ] 已 push `main` + tag
-- [ ] Orca 安裝驗證通過
-- [ ] （社群目錄）確認 `orca-plugin` topic 仍在；等待 indexer 掃描後檢查 `https://orca.dev/plugins/ainlee/Orca_zh-Hant`
+- [ ] `zh-maintenance`：`rebase` + `check` 通過
+- [ ] 上游工作區：官方 localization 驗證通過
+- [ ] `locales/zh-Hant.json`、`src/.../zh-Hant.json`、`mobile/.../zh-Hant.json` 已同步
+- [ ] `orca-plugin.json` version 已更新（`X.Y.Z`）
+- [ ] PR 已合併到 `main`
+- [ ] `vX.Y.Z` tag 已 push（若要社群目錄更新）
+- [ ] 安裝驗證通過：`orca plugin install/update`、Settings > Language 可選、主要畫面無大量英文 fallback

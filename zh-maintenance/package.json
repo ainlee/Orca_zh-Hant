@@ -1,0 +1,15 @@
+{
+  "name": "orca-zh-hant-maintenance",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "status": "node scripts/status.mjs",
+    "rebase": "node scripts/rebase.mjs",
+    "check": "node scripts/check.mjs",
+    "apply": "node scripts/apply.mjs",
+    "refresh": "node scripts/refresh.mjs",
+    "publish:zh-hant": "node scripts/publish.mjs",
+    "publish:zh-hant:dry": "node scripts/publish.mjs --dry-run"
+  }
+}
