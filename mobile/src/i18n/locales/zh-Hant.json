@@ -592,7 +592,8 @@
       "activeLabel": "篩選與排序，{{count}} 個生效中",
       "reset": "重設",
       "done": "完成",
-      "sortBy": "排序方式"
+      "sortBy": "排序方式",
+      "scope": "工作階段來源"
     },
     "actions": {
       "resume": "繼續"
@@ -869,7 +870,8 @@
       "scheduled": "已排定",
       "toggleFailed": "無法更新 {{name}}",
       "pairComputer": "請先配對電腦，才能檢視及執行自動化。",
-      "needsNewerOrca": "自動化需要較新版本的 Orca。"
+      "needsNewerOrca": "自動化需要較新版本的 Orca。",
+      "loading": "正在載入自動化…"
     },
     "tabs": {
       "automations": "自動化",
@@ -903,17 +905,24 @@
       "offManyTitle": "電腦上的機器人已關閉",
       "offManyBody": "若要開啟，請在每部電腦上開啟 Orca，並前往「設定 › 機器人 › 啟用機器人」。",
       "waits": {
-        "questions_one": "問題",
+        "questions_one": "{{count}} 個問題",
         "questions_other": "{{count}} 個問題",
-        "access_one": "存取權請求",
+        "access_one": "{{count}} 個存取要求",
         "access_other": "{{count}} 個存取要求",
-        "workers_one": "工作者",
+        "workers_one": "{{count}} 個工作者",
         "workers_other": "{{count}} 個工作者",
-        "items_one": "項目",
+        "items_one": "{{count}} 個項目",
         "items_other": "{{count}} 個項目"
       },
       "pairComputer": "請先配對電腦，才能在這裡查看其機器人。",
-      "needsNewerOrca": "機器人需要較新版本的 Orca。"
+      "needsNewerOrca": "機器人需要較新版本的 Orca。",
+      "search": "搜尋機器人",
+      "filterNeedsYou": "僅顯示需要你處理",
+      "filterPaused": "已暫停",
+      "filterPausedLabel": "顯示已暫停的機器人",
+      "clearSearchAndFilters": "清除搜尋與篩選",
+      "newGroupOn": "新增群組於",
+      "new": "新增機器人或群組"
     },
     "computers": {
       "pairComputer": "配對電腦"
@@ -1059,11 +1068,10 @@
       "cardLayout": "卡片版面配置",
       "showProperties": "顯示屬性",
       "cardDisplay": "卡片顯示",
-      "hideSleeping": "隱藏休眠項",
+      "showSleeping": "休眠項",
       "exceptDefaultBranch": "預設分支除外",
-      "hideDefaultBranch": "隱藏預設分支",
+      "showDefaultBranch": "預設分支",
       "show": "顯示",
-      "filters": "篩選條件",
       "localMac": "本機 Mac",
       "localWindows": "本機 Windows",
       "localLinux": "本機 Linux",
@@ -1073,10 +1081,10 @@
       "done": "完成",
       "reset": "重設",
       "computers": "電腦",
-      "hideAutomationWorkspaces": "隱藏自動化工作區",
-      "hideCliWorkspaces": "隱藏 CLI 工作區",
-      "hideOtherDevicesWorkspaces": "隱藏其他裝置的工作區",
-      "hideNoBranch": "隱藏沒有分支的工作區",
+      "showAutomationWorkspaces": "自動化",
+      "showCliWorkspaces": "CLI",
+      "showOtherDevicesWorkspaces": "其他裝置",
+      "showNoBranch": "無分支",
       "saving": "儲存中…",
       "stillSaving": "仍在儲存…"
     },
@@ -1272,6 +1280,7 @@
       "clearFilters": "清除篩選",
       "noFilterMatches": "沒有符合篩選條件的工作區",
       "empty": "沒有工作區",
+      "tapPlusToStart": "點按 + 新增一個",
       "reopen": "重新開啟以更新",
       "reopenDetail": "此頁面尚不支援這台主機列出工作區的方式。",
       "loading": "正在載入工作區…"
@@ -1307,6 +1316,11 @@
     },
     "authFailedBannerActions": {
       "repair": "重新配對"
+    },
+    "desktopLinkPairing": {
+      "message": "這支手機是使用給另一個 Orca App 的連結配對的，因此其聊天已隱藏。請使用電腦上「設定」→「行動版」中的 QR Code 重新配對，或在伺服器上執行 orca pair --mobile。",
+      "repair": "重新配對",
+      "title": "這支手機上的聊天已隱藏"
     },
     "codexResetCreditAction": {
       "earnedReset": "已獲得的 Codex 速率限制重設額度",
@@ -1437,7 +1451,6 @@
       "editFileNote": "編輯檔案備註",
       "stale": "已過時",
       "untracked": "未追蹤",
-      "notStaged": "未暫存",
       "viewed": "已檢視",
       "renamedFrom": "重新命名自 {{oldPath}}",
       "threadsWhenInSync_one": "此分支與 PR 一致後，它的 GitHub 評論會顯示在這裡。",
@@ -1459,6 +1472,7 @@
       "jumpToFile": "{{fileName}}，跳至其他檔案"
     },
     "diffReviewLine": {
+      "fileLine": "第 {{number}} 行，{{text}}",
       "addedLineNumber": "新增的第 {{number}} 行",
       "addedLine": "新增行",
       "deletedLineNumber": "刪除的第 {{number}} 行",
@@ -1482,9 +1496,7 @@
     },
     "htmlPreview": {
       "previewRenderedHtml": "預覽 HTML 呈現結果",
-      "preview": "預覽",
       "viewHtmlSource": "檢視 HTML 原始碼",
-      "source": "原始碼",
       "title": "HTML 預覽"
     },
     "prSidebar": {
@@ -1782,7 +1794,6 @@
       "title": "檔案",
       "search": "跳至檔案",
       "noMatches": "沒有符合的檔案",
-      "current": "目前",
       "viewedFile": "{{path}} 已檢視"
     },
     "native-chat": {
@@ -2084,7 +2095,8 @@
       "willMergeWhenReady": "準備好後將自動合併",
       "mergeWhenReady": "準備好後合併",
       "viewedOf": "已檢視 {{viewed}}/{{total}}",
-      "commentsOnFiles": "{{files}} 個檔案上有 {{comments}} 則留言",
+      "fileComments_one": "{{count}} 則留言",
+      "fileComments_other": "{{count}} 則留言",
       "filesChanged_one": "更改了 {{count}} 個檔案",
       "filesChanged_other": "更改了 {{count}} 個檔案",
       "editDescription": "編輯描述",
@@ -2148,13 +2160,19 @@
       "namesAndMore": "{{names}} 及另外 {{count}} 個",
       "running": "{{count}} 個執行中",
       "filterComments": "篩選留言",
+      "unresolved": "未解決",
+      "all": "全部",
+      "resolved": "已解決",
+      "commentsSubtitleUnresolved": "#{{number}} · {{count}} 個未解決",
+      "commentsSubtitleAll": "#{{number}} · 共 {{count}} 則",
+      "comment": "留言",
+      "previewSuggestion": "建議的變更",
+      "previewNoText": "僅有程式碼或圖片",
+      "showAll": "顯示全部",
       "commentOnPr": "留言於 #{{number}}…",
-      "unresolvedCount": "未解決 {{count}}",
       "allCount": "全部 {{count}}",
       "noUnresolved": "沒有未解決的討論串。",
-      "resolvedCount": "已解決 {{count}}",
       "hideBots": "隱藏機器人",
-      "bot": "機器人",
       "commentActions": "此留言的更多操作",
       "replyAndMore": "{{body}}（另有 {{count}} 則）",
       "severityCritical": "嚴重",
@@ -2354,8 +2372,6 @@
     "fileMarkdownPreview": {
       "viewSource": "檢視 Markdown 原始碼",
       "viewPreview": "檢視排版後的 Markdown 預覽",
-      "copyLoadedSource": "複製已載入的 Markdown 原始碼",
-      "copySource": "複製 Markdown 原始碼",
       "previewMode": "預覽",
       "sourceMode": "原始碼"
     },
@@ -2372,7 +2388,12 @@
     "filePreviewEditableSource": {
       "editorLabel": "{{title}} 編輯器"
     },
+    "filePreviewActions": {
+      "openInSession": "在工作階段中開啟",
+      "saveFirst": "請先儲存變更"
+    },
     "filePreviewScreen": {
+      "fileActions": "更多檔案動作",
       "loading": "正在載入預覽…",
       "loadFailed": "無法載入預覽",
       "title": "預覽",
@@ -2401,8 +2422,9 @@
       "tooLargeToSave": "檔案過大，無法從手機儲存"
     },
     "filePreviewSourceText": {
-      "previewLabel": "檔案預覽",
-      "truncatedNote": "預覽內容已截斷。檔案大小：{{size}}。"
+      "truncatedNote": "預覽內容已截斷。檔案大小：{{size}}。",
+      "lineNotLoaded": "第 {{line}} 行不在已載入的部分。顯示結尾。",
+      "linePastEnd": "第 {{line}} 行超出檔案結尾。顯示結尾。"
     },
     "markdownPreviewImage": {
       "loadFailed": "無法載入圖片",
@@ -2511,7 +2533,6 @@
   },
   "session": {
     "browserTabActionSheet": {
-      "title": "瀏覽器",
       "hardReload": "強制重新載入"
     },
     "terminalLiveInputStatus": {
@@ -2529,9 +2550,6 @@
       "discard": "放棄",
       "copyLoaded": "複製已載入內容",
       "loading": "正在載入文件…"
-    },
-    "nativeChatCardHeaderAction": {
-      "collapse": "收合"
     },
     "nativeChatFloatingControls": {
       "scrollToLatest": "捲動至最新內容"
@@ -2625,8 +2643,7 @@
       "quickCommands": "快速命令",
       "sourceControl": "原始碼控制",
       "itemsNeedYou": "待處理項目，{{count}} 項需要你處理",
-      "items": "項目",
-      "textSize": "文字大小"
+      "items": "項目"
     },
     "headerMoreActionsSheet": {
       "agentHistory": "代理程式歷史紀錄",
@@ -2646,9 +2663,7 @@
       "copyNotes": "複製備註",
       "notesCopied": "已複製備註",
       "copyNotesFailed": "無法複製備註",
-      "markdown": "Markdown",
       "copyPath": "複製路徑",
-      "file": "檔案",
       "chat": "聊天",
       "cli": "CLI",
       "cliOnly": "僅 CLI",
@@ -2674,7 +2689,10 @@
       "terminalWithShell": "終端機: {{shell}}",
       "more": "更多",
       "linkCopied": "已複製連結",
-      "copyLinkFailed": "無法複製連結"
+      "copyLinkFailed": "無法複製連結",
+      "renameChatFailed": "無法重新命名聊天。{{reason}}",
+      "renameChat": "重新命名聊天",
+      "chatName": "聊天名稱"
     },
     "tabStrip": {
       "checkingCapabilities": "正在檢查桌面版支援的功能，請稍後再試"
@@ -2847,9 +2865,6 @@
       "branch": "分支",
       "staged": "已暫存",
       "unstaged": "未暫存",
-      "positionUncommitted": "未提交 {{position}}/{{count}}",
-      "positionInCommit": "此提交中 {{position}}/{{count}}",
-      "positionViewed": "{{position}}/{{count}} · 已檢視 {{viewedCount}}",
       "commitFiles_one": "{{count}} 個檔案",
       "commitFiles_other": "{{count}} 個檔案",
       "uncommittedFiles_one": "{{count}} 個未提交",
@@ -3019,7 +3034,8 @@
     },
     "useCloseActions": {
       "closeFailed": "無法關閉分頁。請再試一次。",
-      "closeFailedDesktopNotReady": "無法關閉分頁。電腦上的 Orca 仍在載入中，請稍後再試。"
+      "closeFailedDesktopNotReady": "無法關閉分頁。電腦上的 Orca 仍在載入中，請稍後再試。",
+      "chatNameEmpty": "聊天名稱不可空白"
     },
     "useContentCreateActions": {
       "noteCreateFailed": "建立 Markdown 筆記失敗",
@@ -3041,7 +3057,6 @@
     "useMarkdownActions": {
       "copyFailed": "無法複製",
       "pathCopied": "已複製路徑",
-      "copyPathFailed": "無法複製路徑",
       "markdownTitle": "Markdown",
       "saved": "已儲存",
       "saveFailed": "儲存失敗",
@@ -3129,6 +3144,7 @@
       "usageLimitResetsAt": "將於 {{when}} 重設。",
       "usageLimitSendAfterReset": "重設後傳送訊息即可繼續。",
       "previousExitUnverifiable": "無法停止之前的 {{agent}}。",
+      "sessionBackendChanged": "Antigravity 目前的登入狀態已不同，因此此對話會在包含先前訊息的新對話中繼續。",
       "sessionNotRestored": "{{agent}} 無法重新開啟之前的工作階段，因此此聊天將在新工作階段中繼續。{{agent}} 不記得之前的訊息。",
       "providerExitedRow": "{{agent}} 在產生此回覆時停止了。您可以在此對話中繼續。",
       "providerExitedRejection": "{{agent}} 在傳送此訊息前已停止。",
@@ -3437,11 +3453,6 @@
       "closeTab": "關閉分頁"
     },
     "tabRows": {
-      "browser": "瀏覽器",
-      "markdown": "Markdown 筆記",
-      "file": "檔案",
-      "chat": "聊天",
-      "terminal": "終端機",
       "asks": "提問",
       "allowTool": "要允許 {{tool}} 嗎？"
     },
@@ -3452,14 +3463,6 @@
       "hint": "顯示所有分頁",
       "needYou_one": "{{count}} 個需要你處理",
       "needYou_other": "{{count}} 個需要你"
-    },
-    "textSizeSheet": {
-      "chatTitle": "聊天文字",
-      "size": "大小",
-      "moreChat": "更多文字設定",
-      "terminalTitle": "終端機文字",
-      "pointsAndColumns": "{{points}} · {{count}} 欄",
-      "moreTerminal": "更多終端機設定"
     },
     "browserProfile": {
       "title": "設定檔",
@@ -3549,7 +3552,11 @@
     },
     "promptCard": {
       "terminalExplanation": "請在終端機中回答這個 OMP 問題。",
-      "answerInTerminal": "在終端機中回答"
+      "answerInTerminal": "在終端機中回答",
+      "asks": "{{name}} 詢問",
+      "queue": "{{position}} / {{total}}",
+      "queueLabel": "{{total}} 個等待中，第 {{position}} 個",
+      "stop": "停止"
     },
     "promptStrip": {
       "expand": "展開"
@@ -3680,6 +3687,7 @@
       "moreActions": "更多操作"
     },
     "messageActionsSheet": {
+      "title": "訊息",
       "copyMessage": "複製訊息",
       "copyFailed": "複製失敗",
       "clipboardRejected": "無法將文字複製到剪貼簿。",
@@ -3757,7 +3765,8 @@
       "awaiting": "等待使用者輸入：",
       "awaitingUnnamed": "等待使用者輸入",
       "asked": "已提問：",
-      "questionCount": "{{value0}} 個問題"
+      "questionCount": "{{value0}} 個問題",
+      "waitingForYou": "等待你的回覆"
     },
     "hostStatus": {
       "historyRepaired": "此聊天的部分歷史記錄無法載入。",
@@ -4483,7 +4492,8 @@
       }
     },
     "messageTime": {
-      "yesterday": "昨天 {{time}}"
+      "yesterday": "昨天 {{time}}",
+      "today": "今天 {{time}}"
     },
     "pairedServerAsk": {
       "title": "{{from}} 想傳訊息給這台電腦上的 {{to}}",
@@ -5677,15 +5687,25 @@
       "pairAction": "配對電腦",
       "openFailed": "無法開啟此連結",
       "ambiguous": "此機器人位於 {{names}}。請在你想用的電腦上透過 Orca 開啟聊天。",
+      "ambiguousUnnamed": "此 bot 位於多台電腦上。請在你想用的電腦上透過 Orca 開啟聊天。",
       "computer": "你的電腦",
       "updateNeeded": "請更新 {{names}} 上的 Orca 以開啟此連結。",
+      "updateNeededUnnamed": "請更新你電腦上的 Orca 以開啟此連結。",
       "unreachable": "無法連線至 {{names}}。請確認其中一台電腦正在執行 Orca，然後重試。",
+      "unreachableUnnamed": "無法連線至你的電腦。請確認該電腦正在執行 Orca，然後重試。",
+      "unreachableUnnamedMany": "無法連線至你的電腦。請確認其中一台電腦正在執行 Orca，然後重試。",
       "missing": "你配對的電腦上都沒有此機器人。",
       "offline": "{{name}} 已離線。請在它重新上線後再次開啟連結。",
+      "offlineUnnamed": "你的電腦已離線。請在它重新上線後再次開啟連結。",
       "chatOpenFailed": "{{name}} 無法開啟此聊天。請重試此連結。",
+      "chatOpenFailedUnnamed": "你的電腦無法開啟此聊天。請重試此連結。",
       "unreachableSingle": "無法連線至 {{name}}。請確認該電腦正在執行 Orca，然後重試。",
-      "workspaceDeleted": "此聊天的工作區已在 {{name}} 上被刪除。",
-      "needsNewerOrca": "開啟此連結需要更新的版本。"
+      "workspaceUnavailable": "此聊天的工作區在 {{name}} 上已無法使用。",
+      "workspaceUnavailableUnnamed": "此聊天的工作區在你的電腦上已無法使用。",
+      "needsNewerOrca": "開啟此連結需要更新的版本。",
+      "itemNotOpened": "無法開啟此項目",
+      "itemNotOwner": "這項工作由其擁有者的 Orca 追蹤。只有代理程式的擁有者可以開啟它。",
+      "itemMissing": "這個項目不在這台電腦上。"
     },
     "activity": {
       "loading": "正在載入活動…",
@@ -5837,18 +5857,15 @@
       "looked": "已查看 {{time}}",
       "yesterdayAt": "昨天 {{time}}",
       "looking": "正在四處查看…",
-      "start": "開始",
       "dismiss": "關閉",
       "dismissTitle": "關閉 {{title}}",
-      "showMore_one": "再顯示 {{count}} 個",
-      "showMore_other": "再顯示 {{count}} 個",
+      "openSource": "開啟 {{source}}",
       "empty": "上次查看沒有任何建議。",
       "notYet": "{{name}} 尚未四處查看。可在設定中立即查看，或讓它每天自動查看幾次。",
       "startFailed": "該建議已不在清單中。",
       "lookNowRunning": "正在四處查看。",
       "lookNowPaused": "開啟機器人即可四處查看。",
       "lookNowFailed": "無法開始查看，請再試一次。",
-      "showMore": "再顯示 {{count}} 個",
       "newInUpNext": "建議中有 {{count}} 則新的"
     },
     "lookAround": {
@@ -5992,6 +6009,8 @@
       "memberCount_one": "{{count}} 個機器人",
       "memberCount_other": "{{count}} 個機器人",
       "memberCount": "{{count}} 個機器人",
+      "memberAgents_one": "{{count}} 個代理程式",
+      "memberAgents_other": "{{count}} 個代理程式",
       "moreCount_one": "另外 {{count}} 個",
       "moreCount_other": "另外 {{count}} 個",
       "moreCount": "另外 {{count}} 個",
@@ -6438,11 +6457,15 @@
       "never": "尚未",
       "tidying": "整理中…",
       "now": "立即整理",
-      "merged": "合併了 {{count}} 行重複內容",
+      "merged_one": "已合併 {{count}} 行重複內容",
+      "merged_other": "已合併 {{count}} 行重複內容",
       "replaced": "標記為已取代：{{fact}}",
-      "filed": "將 {{count}} 行歸檔至 memory/{{topic}}.md",
-      "moved": "將 {{count}} 行舊內容移至封存",
-      "readChats": "讀取 {{count}} 則對話",
+      "filed_one": "已將 {{count}} 行歸檔至 memory/{{topic}}.md",
+      "filed_other": "已將 {{count}} 行歸入 memory/{{topic}}.md",
+      "moved_one": "已將 {{count}} 行舊內容移至封存",
+      "moved_other": "已將 {{count}} 行舊內容移至封存",
+      "readChats_one": "讀取 {{count}} 則對話",
+      "readChats_other": "讀取了 {{count}} 則聊天",
       "took": "花費 {{value}} 分鐘",
       "learned": "從對話中學習",
       "tidied": "已整理",
@@ -6511,7 +6534,6 @@
       "kindAutomation": "自動化執行",
       "kindSide": "側邊對話",
       "replyingState": "正在回覆",
-      "showEightMoreWorkers": "再顯示 8 個工作人員",
       "showMoreWorkers_one": "再顯示 {{count}} 個工作人員",
       "showMoreWorkers_other": "再顯示 {{count}} 個工作人員",
       "moreMatches_one": "還有 {{count}} 個符合。輸入更多名稱來縮小範圍。",
@@ -6785,7 +6807,6 @@
         "replaced": "代理程式提出了新問題。請先閱讀，再回覆。",
         "replacedByNewer": "已由較新的問題取代",
         "skipped": "已略過",
-        "notNow": "暫不",
         "heldImagesLimit": "你的回答會作為一則留言送出，一則留言最多包含 {{max}} 張照片。請移除一些後再試一次。",
         "heldSkillsLimit": "你的回答會作為一則留言送出，一則留言最多包含 {{max}} 個技能。請移除一些後再試一次。",
         "heldTextLimit": "你的回答會作為一則留言送出，一則留言最多 {{max}} 個字元。請縮短某則回答後再試一次。"
@@ -6799,7 +6820,6 @@
       "whereItRuns": "{{need}} · 在執行處開啟",
       "actionFor": "{{action}}：{{title}}",
       "open": "開啟",
-      "chat": "你與 {{name}} 的對話",
       "access": "{{person}} 申請了存取權限",
       "fixConnector": "開啟 {{name}}",
       "pairedAsk": "{{from}} 想傳訊息給 {{name}}",
@@ -7567,6 +7587,7 @@
     },
     "composio": {
       "viaComposio": "透過 Composio",
+      "viaComposioLine": "透過 Composio",
       "group": "更多 Composio 應用程式",
       "showMore": "顯示更多",
       "loading": "正在讀取 Composio 的應用程式…",
@@ -7789,6 +7810,7 @@
     "homeFile": {
       "offline": "{{host}} 回來後會開啟 {{file}}。",
       "retry": "重試",
+      "readFailed": "無法讀取{{name}}",
       "reading": "正在讀取 {{file}}…"
     },
     "soul": {
@@ -8053,6 +8075,7 @@
       }
     },
     "failures": {
+      "itemsReadOnly": "這個 Orca 版本比上次變更你項目的版本舊。請更新 Orca 後再編輯。",
       "lookUnfinished": "上次四處檢視沒有完成。",
       "lookTimedOut": "上次四處檢視在 {{minutes}} 分鐘後被停止。",
       "lookInterrupted": "上次四處檢視期間 Orca 停止了。",
@@ -8224,8 +8247,7 @@
       "trigger": "觸發",
       "output": "輸出",
       "noOutput": "沒有可用的輸出內容。",
-      "capturedTruncated": "擷取於 {{date}} · 輸出已由主機截斷",
-      "capturedDate": "擷取於 {{date}}",
+      "outputTruncated": "輸出已被主機截斷",
       "openAgent": "開啟代理程式",
       "retryHistory": "重試歷程記錄",
       "fullOutputUnavailable": "無法載入完整輸出。",
@@ -8382,7 +8404,8 @@
       "precheckDidNotExit": "預檢未在 {{seconds}} 秒內結束。",
       "newWorkspaceDidNotStart": "新工作區及其代理未在 {{seconds}} 秒內啟動。",
       "chatDidNotTakeRun": "代理的聊天未在 {{seconds}} 秒內接收此執行。",
-      "terminalDidNotStart": "代理的終端機未在 {{seconds}} 秒內啟動。"
+      "terminalDidNotStart": "代理的終端機未在 {{seconds}} 秒內啟動。",
+      "runCancelled": "在 Orca 確認其完成之前已取消。"
     },
     "botTarget": {
       "fieldLabel": "機器人或專案",
@@ -8620,6 +8643,7 @@
           "kimiCredentialsUnreadable": "無法讀取 Kimi 憑證",
           "kimiUsageRequestFailed": "Kimi 用量請求失敗",
           "grokUsageRequestFailed": "Grok 用量請求失敗",
+          "grokBuild2UsageUnsupported": "使用 Grok Build 2.0 登入時，目前尚無法查看 Grok 用量",
           "rpcTimeout": "RPC 逾時",
           "rpcFailed": "RPC 失敗",
           "signInWithChatgpt": "使用 ChatGPT 登入",
@@ -8669,7 +8693,8 @@
       "showWorkers": "顯示 {{workers}}",
       "pairComputer": "請先配對電腦，才能在這裡查看其代理程式。",
       "noComputerTitle": "沒有已連線的電腦",
-      "noComputerBody": "電腦連線後，代理程式就會顯示在這裡。"
+      "noComputerBody": "電腦連線後，代理程式就會顯示在這裡。",
+      "loading": "正在載入代理程式…"
     },
     "actions": {
       "offlineHint": "它所在的桌面已離線。",
@@ -8702,6 +8727,7 @@
     },
     "sections": {
       "needsYou": "需要你處理",
+      "failed": "失敗",
       "working": "工作中",
       "done": "已完成",
       "offline": "離線",
