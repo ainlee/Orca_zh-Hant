@@ -16595,6 +16595,7 @@
   "bots.failures.groupReplierNotMember": "請在「聊天室回覆」中選擇一位目前的聊天室成員。",
   "bots.failures.groupRequestUnverifiable": "無法驗證排隊中的原始群組請求。",
   "bots.failures.groupTurnInactive": "這個群組請求或成員已不再有效。",
+  "bots.failures.itemsReadOnly": "這個 Orca 版本比上次變更你項目的版本舊。請更新 Orca 後再編輯。",
   "bots.failures.lookAsleep": "這台電腦處於睡眠狀態，錯過了上次四處檢視。",
   "bots.failures.lookCouldNotStart": "上次四處檢視無法開始。",
   "bots.failures.lookInterrupted": "上次四處檢視期間 Orca 停止了。",
@@ -26466,6 +26467,5 @@
   "wslMove.step.switching": "正在切換",
   "wslMove.title": "將專案移至 {{distro}} 主機",
   "wslMove.unfinished.many": "已移至 {{distro}} 主機的 {{n}} 個自動化仍處於關閉狀態。Orca 會持續要求主機將其重新開啟。",
-  "wslMove.unfinished.one": "已移至 {{distro}} 主機的一個自動化仍處於關閉狀態。Orca 會持續要求主機將其重新開啟。",
-  "bots.failures.itemsReadOnly": "這個 Orca 版本比上次變更你項目的版本舊。請更新 Orca 後再編輯。"
+  "wslMove.unfinished.one": "已移至 {{distro}} 主機的一個自動化仍處於關閉狀態。Orca 會持續要求主機將其重新開啟。"
 }

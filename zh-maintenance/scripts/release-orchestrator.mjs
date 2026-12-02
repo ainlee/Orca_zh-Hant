@@ -59,6 +59,7 @@ function run(cmd, cmdArgs, cwd, opts = {}) {
       encoding: 'utf8',
       stdio: opts.capture ? 'pipe' : 'inherit',
       maxBuffer: 128 * 1024 * 1024,
+      shell: process.platform === 'win32' && (cmd === 'npm' || cmd === 'npx'),
     })
     return opts.capture ? String(out).trim() : ''
   } catch (err) {
