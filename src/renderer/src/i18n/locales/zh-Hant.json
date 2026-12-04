@@ -1,4 +1,18 @@
 {
+  "queueBatch": {
+    "changed": "佇列已變更。請檢查最新訊息後再試一次。",
+    "stopping": "請等待代理程式停止後，再傳送佇列。",
+    "working": "請等待代理程式完成後，再傳送佇列。",
+    "unavailable": "請等待對話準備就緒後，再傳送佇列。",
+    "prompt": "請先回覆待處理的要求，再傳送佇列。",
+    "editing": "請先完成排隊訊息的編輯，再傳送佇列。",
+    "held": "有一則排隊訊息被保留，必須單獨傳送。",
+    "command": "排隊的斜線命令必須單獨傳送。",
+    "separate": "有一則排隊訊息必須分開傳送。",
+    "settings": "排隊訊息使用不同的設定。",
+    "limits": "排隊訊息超過單則訊息的限制。",
+    "incomplete": "必須載入完整佇列才能傳送所有訊息。"
+  },
   "agentLaunch": {
     "connectSsh": "連線至此工作區的 SSH 主機，然後再試一次。",
     "sshUnavailable": "此 SSH 主機無法啟動終端工作階段。請在工作區中開啟終端，並在該處啟動代理程式。",
@@ -84,20 +98,38 @@
       "expand": "展開 {{title}}"
     },
     "worktreeCardsIntroNotice": {
-      "title": "試試新卡片",
+      "classicTitle": "試試精簡卡片",
+      "v1Title": "認識精簡卡片",
+      "minimalTitle": "自訂你的卡片",
       "dismiss": "暫不",
-      "body": "每張卡片都會顯示代理程式狀態、未讀圓點和子項摘要。",
+      "classicBody": "正在側邊欄即時預覽。可與經典樣式比較，或選擇每張卡片要顯示的內容。",
+      "v1Body": "以 PR 為主的更輕量版本，正在即時預覽。可比較樣式或自訂卡片詳細資訊。",
+      "minimalBodyGit": "選擇工作區卡片要顯示的詳細資訊，例如代理程式狀態、PR 或分支名稱。",
+      "minimalBodyFolder": "選擇工作區卡片要顯示的詳細資訊，例如代理程式狀態、資料夾路徑、連接埠或備註。",
+      "minimalBodyMixed": "選擇工作區卡片要顯示的詳細資訊，例如代理程式狀態、PR 或路徑。",
+      "showOnCards": "在卡片上顯示",
+      "elements": {
+        "agents": "代理程式狀態",
+        "pr": "PR / MR",
+        "branch": "分支",
+        "folderPath": "資料夾路徑",
+        "branchOrPath": "分支 / 路徑",
+        "issues": "議題",
+        "ports": "連接埠",
+        "notes": "備註"
+      },
       "switchLabel": "卡片樣式",
-      "classic": "經典",
-      "current": "目前",
-      "new": "新樣式",
-      "keep": "保留新樣式",
-      "keepCurrent": "保留目前樣式",
-      "useClassic": "使用經典",
+      "keepMinimal": "保留精簡",
+      "keepClassic": "保留經典",
+      "keepPrFocused": "保留 PR 為主",
+      "gotIt": "知道了",
       "laterToast": "可隨時在 工作區選項 › 卡片樣式 中試用新卡片",
+      "minimalLaterToast": "可隨時在「工作區選項 › 卡片顯示」中自訂卡片",
       "saveFailedToast": "無法儲存卡片樣式。請再試一次。",
-      "keptTitle": "已啟用新卡片",
-      "keptBody": "可在這裡的「卡片樣式」中變更。"
+      "keptTitleMinimal": "已啟用精簡卡片",
+      "keptTitleDisplay": "隨時自訂卡片",
+      "keptBodyWithStyle": "可隨時在此變更「卡片樣式」或「卡片顯示」。",
+      "keptBodyDisplayOnly": "可在此的「卡片顯示」下選擇要顯示的內容。"
     },
     "revealFiltered": {
       "title": "顯示隱藏的工作區？",
@@ -482,7 +514,8 @@
       "openSettings": "開啟設定"
     },
     "request": {
-      "pairedServerWorkspace": "此工作區在配對伺服器上執行。請使用該伺服器的瀏覽器分頁。"
+      "pairedServerWorkspace": "此工作區在配對伺服器上執行。請使用該伺服器的瀏覽器分頁。",
+      "floatingWorkspaceDisabled": "此桌面已停用浮動工作區。"
     },
     "newTab": {
       "emptyHint": "在上方搜尋或輸入網址。造訪過的網站、此工作區中執行的開發伺服器，以及工作區的 PR 和議題都會顯示在這裡。",
@@ -964,7 +997,9 @@
         "gitBlameKeywordAuthor": "作者",
         "gitBlameKeywordCommit": "提交",
         "gitBlameToggleDescription": "顯示游標所在列的作者與時間。點擊可開啟提交。",
-        "antigravityToggleDescription": "顯示目前工作區的 Antigravity 訂閱用量。"
+        "antigravityToggleDescription": "顯示目前工作區的 Antigravity 訂閱用量。",
+        "deepseekToggleDescription": "顯示 DeepSeek API 預付餘額。",
+        "copilotToggleDescription": "顯示你 GitHub Copilot CLI 帳號剩餘的 AI 點數。"
       },
       "menuBarIcon": {
         "description": "在 macOS 選單列中保留 Orca 捷徑和活動指示器。",
@@ -1058,6 +1093,10 @@
       "uiZoom": {
         "zoomOut": "縮小",
         "zoomIn": "放大"
+      },
+      "worktreeCardStyle": {
+        "prFocused": "以 PR 為主",
+        "minimal": "精簡"
       }
     },
     "browser": {
@@ -1203,6 +1242,7 @@
         "imported_other": "已匯入 {{count}} 個密碼",
         "deleteAllConfirmDescription": "{{profile}} 設定檔中所有已儲存的密碼、筆記與「絕不儲存」網站都會被永久刪除。此操作無法復原。",
         "deletedAll": "密碼資料已刪除",
+        "deleteAllFailed": "無法刪除密碼資料",
         "form": {
           "invalidSite": "請輸入網站地址，例如 example.com。",
           "invalidPassword": "請輸入密碼。",
@@ -2211,7 +2251,9 @@
       "teamDisabled": "你的團隊已關閉「保持電腦喚醒」。"
     },
     "artifacts": {
-      "teamDisabled": "你的團隊已關閉成品分享。"
+      "teamDisabled": "你的團隊已關閉成品分享。",
+      "hostReadFailed": "無法從 {{host}} 載入成品發佈設定。",
+      "hostUnsupported": "{{host}} 不支援成品發佈。"
     },
     "navigation": {
       "accounts": {
@@ -2509,10 +2551,8 @@
         "serverUrlPlaceholder": "https://git.company.com",
         "serverUrlLabel": "Gitea 伺服器 URL",
         "saveServerUrl": "儲存",
-        "tokenNeedsServerUrl": "已設定。請在下方輸入你的 Gitea 伺服器 URL（或設定",
-        "tokenNeedsServerUrlSuffix": "），讓 Orca 只將你的權杖傳送到你的 Gitea 主機。",
-        "configureServerUrlPrompt": "並在下方輸入你的 Gitea 伺服器 URL（或設定",
-        "configureServerUrlPromptSuffix": "）以存取私人存放庫。"
+        "tokenNeedsServerUrlMessage": "已設定 <tokenEnv>{{tokenEnv}}</tokenEnv>。請在下方輸入你的 Gitea 伺服器 URL（或設定 <baseUrlEnv>{{baseUrlEnv}}</baseUrlEnv>），讓 Orca 只將你的權杖傳送到你的 Gitea 主機。",
+        "configureServerUrlMessage": "公開儲存庫會從其 Git 遠端偵測。請設定 <tokenEnv>{{tokenEnv}}</tokenEnv>，並在下方輸入你的 Gitea 伺服器 URL（或設定 <baseUrlEnv>{{baseUrlEnv}}</baseUrlEnv>），以存取私人儲存庫。"
       }
     },
     "deleteAccount": {
@@ -3069,7 +3109,8 @@
           "opencode2_label": "OpenCode 2",
           "codebuddy_label": "CodeBuddy",
           "qoder_cn_label": "Qoder CLI China",
-          "jcode_label": "Jcode"
+          "jcode_label": "Jcode",
+          "reasonix_label": "Reasonix"
         },
         "skill": {
           "cli": {
@@ -6471,7 +6512,9 @@
             "staleCodexSessions_other": "{{count}} 個 Codex 工作階段仍在使用舊帳戶。",
             "windowWeeks": "{{value0}} 週",
             "museUsageMenu": "Muse 使用情況",
-            "antigravityUsageMenu": "Antigravity 用量"
+            "antigravityUsageMenu": "Antigravity 用量",
+            "deepseekUsageMenu": "DeepSeek 餘額",
+            "copilotUsageMenu": "Copilot 用量"
           },
           "StatusBarUsageEmptyCta": {
             "828c764a79": "連結帳戶",
@@ -6698,7 +6741,12 @@
             "notYetUpdated": "尚未更新",
             "rateLimitResetsAvailable_one": "{{count}} 個可用的速率限制重置",
             "rateLimitResetsAvailable_other": "可重設速率限制 {{count}} 次",
-            "unsupportedOwner": "{{server}} 的用量無法使用"
+            "unsupportedOwner": "{{server}} 的用量無法使用",
+            "deepseek": {
+              "expired": {
+                "apiKey": "DeepSeek API 金鑰遭到拒絕。請在設定中更換。"
+              }
+            }
           },
           "SshTargetStatusRow": {
             "sshHost": "SSH 主機"
@@ -6905,6 +6953,16 @@
           "UsageDisplayToggle": {
             "showRemaining": "顯示剩餘用量",
             "showUsed": "顯示已用用量"
+          },
+          "prepaidBalance": {
+            "balanceTitle": "餘額",
+            "noBalanceEntries": "未回報餘額",
+            "insufficientBalance": "餘額不足，無法進行 API 呼叫",
+            "currencyBalance": "餘額（{{currency}}）",
+            "toppedUp": "已儲值 {{amount}}",
+            "granted": "已贈送 {{amount}}",
+            "splitShort": "（儲值 {{toppedUp}} · 贈送 {{granted}}）",
+            "insufficientShort": "餘額不足"
           }
         }
       },
@@ -8272,6 +8330,7 @@
           "2d74665a56": "連接埠",
           "65a9820bd1": "代理程式狀態",
           "219ebf1961": "分支名稱",
+          "folderPathOnly": "資料夾路徑",
           "folderPathIdentity": "分支 / 資料夾路徑",
           "cli": "Orca CLI",
           "optionsActiveFilters_one": "工作區選項（{{count}} 個篩選器啟用中）",
@@ -8470,6 +8529,8 @@
           "b667b59632": "部分專案無法從 Orca 中移除",
           "groupDeleteFailed": "刪除群組失敗",
           "groupDeleteFailedDesc": "刪除群組時出現問題。沒有專案被移除。",
+          "groupCreateFailed": "無法建立群組",
+          "groupCreateFailedDesc": "Orca 無法向專案主機確認新群組。請在重新連線後重新檢查群組，再試一次。",
           "groupRenameFailed": "重新命名群組失敗",
           "groupRenameFailedDesc": "Orca 無法與該群組的主機確認新名稱。重新連線後重新檢查該群組。",
           "failedNestWorkspace": "無法將工作區設為子工作區",
@@ -9680,7 +9741,8 @@
           "c5a273a809": "從 {{value0}}",
           "80bffd32bf": "匯入 Cookie",
           "bd7d68f138": "從檔案...",
-          "removeProfile": "刪除設定檔"
+          "removeProfile": "刪除設定檔",
+          "removeFailed": "無法移除設定檔「{{value0}}」。"
         },
         "BrowserUseComputerUseNotice": {
           "79209b37b9": "如果 cookie 匯入不合適，「電腦使用」可以控制本機應用程式，並可視情況使用瀏覽器現有的已登入工作階段。安裝 Orca Computer Use 技能； macOS 還需要隱私權限。",
@@ -9927,11 +9989,7 @@
           },
           "worktreeCardStyle": {
             "title": "卡片樣式",
-            "copy": "選擇側邊欄中工作區卡片的顯示樣式。",
-            "ariaLabel": "卡片樣式",
-            "classic": "經典",
-            "experimentalV1": "實驗性 v1",
-            "experimentalV2": "實驗性 v2"
+            "classic": "經典"
           },
           "appRail": {
             "title": "應用程式欄",
@@ -11549,7 +11607,26 @@
             "54c541fc6e": "Codex 帳戶",
             "4518496456": "使用中的 Codex 帳戶",
             "be3a748ebb": "Claude 帳戶",
-            "9b6ce52c36": "MiniMax 用量"
+            "9b6ce52c36": "MiniMax 用量",
+            "deepseek": {
+              "title": "DeepSeek API",
+              "description": "在狀態列和行動裝置上追蹤你的 DeepSeek API 預付餘額。",
+              "kw": {
+                "deepseek": "deepseek",
+                "dsh": "dsh",
+                "balance": "餘額"
+              }
+            },
+            "copilot": {
+              "title": "GitHub Copilot 用量",
+              "description": "從這台電腦上的 Copilot CLI 登入讀取 AI 點數。",
+              "kw": {
+                "copilot": "copilot",
+                "github": "github",
+                "aic": "aic",
+                "credits": "ai 點數"
+              }
+            }
           }
         },
         "advanced": {
@@ -11830,7 +11907,20 @@
             "ba1f9d39a6": "Antigravity 用量",
             "antigravityUsageDescription": "在狀態列中顯示 Antigravity 訂閱用量。",
             "antigravityKeyword": "antigravity",
-            "51b0ccd6a2": "Google"
+            "51b0ccd6a2": "Google",
+            "deepseekTitle": "DeepSeek 餘額",
+            "deepseekDescription": "在狀態列顯示你的 DeepSeek API 預付餘額。",
+            "deepseek": "deepseek",
+            "balance": "餘額",
+            "copilot": {
+              "title": "GitHub Copilot 用量",
+              "description": "在狀態列顯示 GitHub Copilot CLI AI 點數。",
+              "kw": {
+                "copilot": "copilot",
+                "github": "github",
+                "aic": "ai 點數"
+              }
+            }
           }
         },
         "auto": {
@@ -13429,9 +13519,6 @@
                   "793a06e899": "重新檢查",
                   "1a9475dace": "瞭解更多",
                   "19fb419c12": "Gitea 憑證已設定但無法通過身分驗證。請檢查權杖、API 基礎 URL 和存放庫權限；如果環境變數已變更，請重新啟動 Orca。",
-                  "709057ad91": "ORCA_GITEA_API_BASE_URL",
-                  "6d5c2a3005": "ORCA_GITEA_TOKEN",
-                  "fcbe0469fd": "公開存放庫會從其 git remote 偵測。設定",
                   "0613928cb3": "此執行環境尚無法提供 Gitea 狀態。",
                   "05863d2599": "透過 Gitea REST API 取得 PR 和提交狀態。",
                   "52f75876be": "已偵測存放庫的 PR 和提交狀態",
@@ -14865,7 +14952,8 @@
           "confirm": "重新啟動",
           "terminalsUnknown": "Orca 無法確認此主機上是否有終端機正在執行，因此未重新啟動 Orca 伺服器。",
           "terminalsRunning_one": "此主機上仍有 {{count}} 個終端機在執行。請先關閉它，再重新啟動 Orca 的伺服器。",
-          "terminalsRunning_other": "此主機上仍有 {{count}} 個終端機正在執行。請先關閉，再重新啟動 Orca 伺服器。"
+          "terminalsRunning_other": "此主機上仍有 {{count}} 個終端機正在執行。請先關閉，再重新啟動 Orca 伺服器。",
+          "keptChatsRunning": "此主機仍有保留的聊天。請先關閉這些聊天和任何執行中的終端機，再重新啟動 Orca 的伺服器。"
         },
         "RuntimeRepairDialog": {
           "title": "重新配對 {{name}}",
@@ -15600,6 +15688,62 @@
           "cancel": "取消",
           "confirm": "移除",
           "unknownHost": "未知主機"
+        },
+        "DeepSeekAccountsSection": {
+          "title": "DeepSeek API",
+          "subtitle": "在狀態列和行動裝置上追蹤你的 DeepSeek API 預付餘額。",
+          "consoleLink": "取得 API 金鑰",
+          "detailsUnavailable": "只能在執行 Orca 的電腦上讀取 DeepSeek API 金鑰詳細資訊。",
+          "keyStored": "已儲存 API 金鑰",
+          "keyStoredHelp": "儲存在本機，且僅傳送至 api.deepseek.com 以檢查餘額。優先於 DEEPSEEK_API_KEY。",
+          "keyStoredOnHostHelp": "儲存在 {{host}}，且僅從該主機傳送至 api.deepseek.com 以檢查餘額。優先於 DEEPSEEK_API_KEY。",
+          "usingEnv": "正在使用環境中的 DEEPSEEK_API_KEY",
+          "usingEnvHelp": "Orca 會從這台電腦的環境讀取 DEEPSEEK_API_KEY。請在下方儲存金鑰以覆寫它。",
+          "usingEnvOnHostHelp": "Orca 會從 {{host}} 的環境讀取 DEEPSEEK_API_KEY。請在下方儲存金鑰以覆寫它。",
+          "notConfigured": "尚未連結 DeepSeek API 金鑰",
+          "notConfiguredHelp": "請在下方儲存 DeepSeek API 金鑰，或在環境中設定 DEEPSEEK_API_KEY。",
+          "notConfiguredOnHostHelp": "請在下方儲存 DeepSeek API 金鑰，或在 {{host}} 上設定 DEEPSEEK_API_KEY。",
+          "refreshBalance": "重新整理餘額",
+          "hostOnly": "請在執行 Orca 的電腦上的桌面應用程式中變更 DeepSeek API 金鑰。",
+          "keyTitle": "API 金鑰",
+          "saved": "已儲存",
+          "notSaved": "未儲存",
+          "keyPlaceholder": "貼上你的 DeepSeek API 金鑰（sk-...）",
+          "replace": "取代",
+          "save": "儲存",
+          "forgetKey": "移除金鑰",
+          "keyHelp": "僅以唯讀方式用於 GET api.deepseek.com/user/balance，以顯示你剩餘的美元或人民幣餘額。",
+          "balanceTitle": "帳戶餘額",
+          "balanceDescription": "已連結 DeepSeek API 帳戶的即時預付餘額。",
+          "keyDescription": "貼上來自 platform.deepseek.com 的 API 金鑰。金鑰會儲存在本機，在作業系統支援時會加密，且僅傳送至 api.deepseek.com 以檢查餘額。",
+          "keyOnHostDescription": "貼上來自 platform.deepseek.com 的 API 金鑰。金鑰會儲存在 {{host}}，且僅從該主機傳送至 api.deepseek.com 以檢查餘額。",
+          "keySaved": "已儲存 DeepSeek API 金鑰。",
+          "keySaveFailed": "DeepSeek API 金鑰更新失敗。"
+        },
+        "CopilotAccountsSection": {
+          "source": {
+            "ghCli": "GitHub CLI",
+            "cliCache": "Copilot CLI 快取"
+          },
+          "title": "GitHub Copilot",
+          "subtitle": "顯示這台電腦上 Copilot CLI 登入的 AI 點數用量。Orca 絕不會使用或儲存你的 GitHub 權杖。",
+          "settingsLink": "Copilot 設定",
+          "loading": "載入中…",
+          "signedIn": "已登入",
+          "signedInFrom": "已登入。Orca 會從 {{source}} 讀取 AI 點數。",
+          "signedInGeneric": "已透過這台電腦上的 Copilot CLI 登入。",
+          "ghMismatch": "GitHub CLI 已以 @{{ghLogin}} 身分登入；改為使用 @{{copilotLogin}} 的 Copilot CLI 快取。",
+          "signedOut": "在這台電腦上找不到 GitHub Copilot CLI 登入",
+          "signedOutHelp": "請在終端機執行 copilot login，然後在此點按「重新整理用量」。",
+          "statusLoadFailed": "無法讀取 Copilot CLI 登入狀態",
+          "refreshUsage": "重新整理用量",
+          "usageTitle": "AI 點數",
+          "usageDescription": "狀態列會顯示你剩餘的 AI 點數。聊天和程式碼補全會顯示在用量詳細資訊中。",
+          "aicRemaining": "剩餘 AI 點數",
+          "resets": "{{when}} 重設",
+          "staleUsage": "上次已知用量 — 最近一次重新整理失敗：{{reason}}",
+          "usageLabel": "用量",
+          "noAllowance": "Copilot 回報此帳號沒有 AI 點數配額。"
         }
       },
       "right": {
@@ -17729,6 +17873,33 @@
         },
         "relayClockSkewMessage": {
           "message": "你的電腦時鐘偏差約 {{seconds}} 秒。請開啟自動設定時間，然後重試。"
+        },
+        "DesktopPairingNotificationToast": {
+          "dismiss": "關閉",
+          "revokedTitle": "存取權已撤銷",
+          "revokedOfferBody": "此配對連結已無法使用。",
+          "revokedDeviceBody": "{{deviceName}} 已中斷連線，且無法再連線。",
+          "cliMobileTitle": "已建立行動裝置配對連結",
+          "cliRuntimeTitle": "已建立遠端存取連結",
+          "pairedMobileTitle": "手機已配對",
+          "pairedRuntimeTitle": "遠端用戶端已配對",
+          "cliBadge": "CLI",
+          "localBadge": "這台電腦",
+          "relayBadge": "Relay",
+          "cliBody": "從這台電腦的命令列建立。如果你未執行 <code>orca pair</code>，請撤銷它。",
+          "pairedLoopbackBody": "{{deviceName}} 從這台電腦連線。如果你未預期此連線，請撤銷存取權。",
+          "pairedPublicBody": "{{deviceName}} 從外部網路連線。如果你未預期此連線，請撤銷存取權。",
+          "pairedRelayBody": "{{deviceName}} 透過 Orca Relay 連線。",
+          "pairedLocalNetworkBody": "{{deviceName}} 在你的區域網路連線。",
+          "revokeError": "無法撤銷存取權。請開啟設定檢視已連線的裝置。",
+          "manage": "管理",
+          "revoking": "撤銷中…",
+          "revoke": "撤銷",
+          "publicBadge": "外部網路",
+          "defaultDeviceName": "裝置",
+          "tailnetBadge": "Tailnet",
+          "pairedTailnetBody": "{{deviceName}} 透過 Tailnet 連線。",
+          "okay": "好"
         }
       },
       "gitlab": {
@@ -21150,6 +21321,9 @@
           "accounts": {
             "signInHostOnly": "只有在執行 Orca 的電腦上的桌面應用程式中，才能新增或重新登入帳戶。",
             "claudeWslDefaultUnavailable": "將 WSL 帳戶切換回系統預設的功能僅可在桌面應用程式中使用。"
+          },
+          "copilotAccounts": {
+            "hostOnly": "只能在執行 Orca 的電腦上讀取 Copilot CLI 登入詳細資訊。"
           }
         }
       },
@@ -21711,6 +21885,7 @@
         "theAgent": "代理程式",
         "providerStartFailed": "{{agent}} 在完成啟動前已停止。",
         "savedConversationMissing": "{{agent}} 找不到此聊天已儲存的對話。",
+        "claudeBackgroundSessionOwned": "Claude 已在背景工作階段中執行此對話；若要在此繼續，請使用 `claude agents` 找到它並停止，這會中斷其工作。",
         "runCommandAgain": "請重新執行 /{{command}}。",
         "sendToTryAgain": "請傳送您的訊息以重試。",
         "sendAgainToTryOnceMore": "請重新傳送您的訊息，再試一次。",
@@ -22265,6 +22440,7 @@
         "responding": "代理程式正在回覆",
         "working": "處理中…",
         "stopping": "正在停止…",
+        "waitingFor": "正在等待 {{agent}}…",
         "queueAfterStop": "將訊息加入佇列，在停止後執行",
         "sendAfterStop": "傳送訊息，在停止後執行",
         "thinking": "思考",
@@ -22647,6 +22823,7 @@
       },
       "contextUsage": {
         "label": "上下文 {{used}}/{{window}} token，已用 {{percent}}%",
+        "percentLabel": "內容 {{percent}}% 已使用",
         "title": "上下文",
         "estimated": "根據上一次回應的估算值。",
         "deferredNote": "按需載入，不計入已用總量。"
@@ -22662,8 +22839,6 @@
       "editDeliveryNotice": "編輯",
       "addSelectionToChat": "新增到聊天",
       "messageNotSent": "訊息未傳送",
-      "messageSending": "正在傳送…",
-      "messageReceivedBy": "已收到 · {{agent}} 正在回應…",
       "userMessage": {
         "showFull": "顯示完整訊息",
         "showLess": "收合"
@@ -22671,9 +22846,13 @@
       "visualUnavailable": "視覺化不可用",
       "visualLoading": "正在載入視覺化",
       "visualOpenInNewTab": "在新分頁中開啟",
+      "promptSuggestion": {
+        "accept": "接受建議"
+      },
       "queuedMessages": {
         "steer": "引導",
         "send": "傳送",
+        "sendAll": "全部傳送",
         "steerHint": "在代理程式工作時立即傳送",
         "interrupt": "中斷並傳送",
         "interruptHint": "停止代理程式目前的回合，並立即傳送這則訊息",
@@ -22889,6 +23068,15 @@
         "renameSessionTerminal": "在終端機重新命名工作階段",
         "timelineTerminal": "在終端機瀏覽工作階段時間軸",
         "exportTerminal": "在終端機中匯出工作階段"
+      },
+      "modelDescriptions": {
+        "grok_4_7": "xAI 最新的尖端模型",
+        "grok_4_6": "xAI 上一代的尖端模型",
+        "grok_4_5": "xAI 較早期的尖端模型",
+        "fable": "能力最強，適合最困難、耗時最長的任務",
+        "opus": "最適合處理日常的複雜任務",
+        "sonnet": "高效處理例行任務",
+        "haiku": "速度最快，適合快速回答"
       },
       "transcript": {
         "imageFallback": "圖片"
@@ -23158,7 +23346,9 @@
         "runsOnLike": "在 {{agent}} 上執行，與 {{bot}} 相同",
         "asksFor": "需要 {{agent}}",
         "agentUnavailable": "需要 {{agent}} · {{reason}}。請編輯以選擇代理。",
-        "agentOff": "已在代理設定中關閉"
+        "agentOff": "已在代理設定中關閉",
+        "pairedComputer": "已配對的電腦",
+        "recover": "檢查建立狀態"
       },
       "usage": {
         "description": "顯示此聊天所用 Codex 帳戶的用量",
@@ -24727,6 +24917,7 @@
         }
       },
       "hostScope": {
+        "loadFailed": "無法載入此主機的設定。",
         "updateHostToChange": "請在 {{host}} 上更新 Orca 後，再變更那裡的此設定。",
         "updateFailed": "無法在 {{host}} 上更新此設定。"
       },
@@ -26090,6 +26281,10 @@
     "addTypedPathCode": "新增 <path/>"
   },
   "accounts": {
+    "experiment": {
+      "title": "帳號順序與自動切換",
+      "description": "重新排序已儲存的帳號，並選擇啟用自動切換。"
+    },
     "wslAccountNotApplied": {
       "title": "未在 {{distro}} 中套用帳戶選擇",
       "description": "在 WSL 中的 Orca 更新之前，那裡的代理程式將使用該發行版預設的 Claude 和 Codex 帳戶。"
@@ -26365,6 +26560,12 @@
       "unsupportedHost": "請更新 {{host}} 上的 Orca 才能在那裡變更此設定。"
     },
     "lastSignedInTooltip": "上次登入：{{value0}}",
+    "order": {
+      "handle": "重新排序 {{account}}",
+      "moveDown": "下移",
+      "moveUp": "上移",
+      "saveFailed": "無法儲存帳號順序"
+    },
     "search": {
       "placeholder": "搜尋帳戶…",
       "ariaLabel": "搜尋帳戶",
@@ -28540,7 +28741,9 @@
       "wslWaking": "正在喚醒 {{distro}}…",
       "hostWaking": "正在喚醒…",
       "agentAsked": "{{bot}} 請求使用 {{agent}}。",
-      "agentAskedUnavailable": "{{bot}} 請求使用 {{agent}}，但此電腦無法執行。"
+      "agentAskedUnavailable": "{{bot}} 請求使用 {{agent}}，但此電腦無法執行。",
+      "offerUnavailable": "無法在 {{host}} 上接受提議。請在該主機上檢查其名稱、代理程式和帳號。",
+      "staysBehind": "留在提出提議的主機上"
     },
     "section": {
       "scrollLeft": "向左捲動 · 隱藏 {{amount}} 個",
@@ -30672,7 +30875,8 @@
         "off": "關閉",
         "suggested": "建議 · {{when}}",
         "contact": "讓它連線到 {{host}}",
-        "files": "{{count}} 個檔案",
+        "files_one": "{{count}} 個檔案",
+        "files_other": "{{count}} 個檔案",
         "flagLine": "{{flag}}，第 {{line}} 行",
         "byline": "{{who}} · {{date}} · 尚未檢查",
         "someone": "某人",
@@ -32145,6 +32349,7 @@
       "free": "免費：不消耗權杖或用量。",
       "asks": "{{agent}} 仍會像現在一樣，在採取行動前徵求你的同意。",
       "turnOff": "你可以隨時在「設定 › 代理程式」中關閉。",
+      "remove": "若有「移除」選項，你可以隨時在「設定 › 代理程式」中移除掛鉤。",
       "writes": "會將 Orca 的掛鉤新增至"
     },
     "whatHooksDo": "掛鉤的功能",
