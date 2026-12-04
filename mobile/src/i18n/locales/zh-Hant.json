@@ -1,4 +1,18 @@
 {
+  "queueBatch": {
+    "changed": "佇列已變更。請檢查最新訊息後再試一次。",
+    "stopping": "請等待代理程式停止後，再傳送佇列。",
+    "working": "請等待代理程式完成後，再傳送佇列。",
+    "unavailable": "請等待對話準備就緒後，再傳送佇列。",
+    "prompt": "請先回覆待處理的要求，再傳送佇列。",
+    "editing": "請先完成排隊訊息的編輯，再傳送佇列。",
+    "held": "有一則排隊訊息被保留，必須單獨傳送。",
+    "command": "排隊的斜線命令必須單獨傳送。",
+    "separate": "有一則排隊訊息必須分開傳送。",
+    "settings": "排隊訊息使用不同的設定。",
+    "limits": "排隊訊息超過單則訊息的限制。",
+    "incomplete": "必須載入完整佇列才能傳送所有訊息。"
+  },
   "settings": {
     "appearance": {
       "theme": {
@@ -497,7 +511,12 @@
       "usageSignInLabel": "已登出"
     },
     "usage": {
-      "percentLeft": "剩餘 {{value}}%"
+      "percentLeft": "剩餘 {{value}}%",
+      "noBalanceReported": "未回報餘額",
+      "insufficientBalance": "餘額不足，無法進行 API 呼叫",
+      "currencyBalance": "餘額（{{currency}}）",
+      "balance": "餘額",
+      "balanceBreakdown": "儲值 {{toppedUp}} · 贈送 {{granted}}"
     },
     "hostSignIn": {
       "errors": {
@@ -3192,6 +3211,7 @@
       "theAgent": "代理程式",
       "providerStartFailed": "{{agent}} 在完成啟動前已停止。",
       "savedConversationMissing": "{{agent}} 找不到此聊天已儲存的對話。",
+      "claudeBackgroundSessionOwned": "Claude 已在背景工作階段中執行此對話；若要在此繼續，請使用 `claude agents` 找到它並停止，這會中斷其工作。",
       "runCommandAgain": "請重新執行 /{{command}}。",
       "sendToTryAgain": "請傳送您的訊息以重試。",
       "sendAgainToTryOnceMore": "請重新傳送您的訊息，再試一次。",
@@ -3570,6 +3590,7 @@
     },
     "queuedMessages": {
       "deleteAll": "刪除所有排隊的訊息",
+      "sendAll": "全部傳送",
       "resumeSending": "繼續傳送排隊的訊息",
       "resume": "繼續",
       "pausedState": "已暫停",
@@ -3578,9 +3599,7 @@
       "deleteMessage": "刪除訊息",
       "queuedCount_one": "{{count}} 則排隊訊息",
       "queuedCount_other": "{{count}} 則排隊訊息",
-      "foldNeedsAttention": "{{more}}，有一則訊息需要處理",
-      "foldedNextFrom": "{{summary}}，下一則來自 {{sender}}：{{message}}",
-      "foldedNext": "{{summary}}，下一則：{{message}}"
+      "foldNeedsAttention": "{{more}}，有一則訊息需要處理"
     },
     "offlineQueue": {
       "failed": "無法傳送 — 點按「傳送」重試",
@@ -3679,6 +3698,7 @@
       "thinking": "思考",
       "working": "處理中…",
       "stopping": "正在停止…",
+      "waitingFor": "正在等待 {{agent}}…",
       "queueAfterStop": "將訊息加入佇列，在停止後執行",
       "sendAfterStop": "傳送訊息，在停止後執行",
       "workingFor": "已執行 {{value0}}",
@@ -4196,7 +4216,9 @@
         "notOnComputer": "不在 {{computer}} 上",
         "checkFailed": "無法檢查 {{computer}}",
         "agentOff": "在 {{computer}} 的代理設定中已關閉",
-        "cantRunOn": "無法在 {{computer}} 上執行"
+        "cantRunOn": "無法在 {{computer}} 上執行",
+        "remoteDesktop": "在 {{host}} 上執行。請在桌面版開啟此聊天以回應。",
+        "remoteUpdate": "在 {{host}} 上執行。請更新提出提議的伺服器，並在桌面版開啟此聊天。"
       },
       "toolAdded": {
         "added": "已新增",
@@ -8589,7 +8611,12 @@
             "c06c1d215d": "由於網路請求失敗，無法重新整理 Claude 用量。",
             "cabdc2a9e0": "無法讀取 Claude 登入憑證。",
             "a7517cccb6": "Claude 用量目前不可用。",
-            "8418ec448d": "{{value0}} 用量無法重新整理。代理程式工作階段可能仍處於登入狀態。"
+            "8418ec448d": "{{value0}} 用量無法重新整理。代理程式工作階段可能仍處於登入狀態。",
+            "deepseek": {
+              "expired": {
+                "apiKey": "DeepSeek API 金鑰遭到拒絕。請在設定中更換。"
+              }
+            }
           },
           "StatusBar": {
             "c676918adc": "系統預設"
