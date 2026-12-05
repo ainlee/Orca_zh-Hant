@@ -275,7 +275,8 @@
       "clearSearch": "清除搜尋"
     },
     "waitingForHost": "正在等待主機…",
-    "connectingToHost": "正在連線至主機…"
+    "connectingToHost": "正在連線至主機…",
+    "loading": "載入中…"
   },
   "host": {
     "edit": {
@@ -378,7 +379,9 @@
       "backToHome": "返回首頁",
       "pairThisComputer": "要與這台電腦配對嗎？",
       "onlyYourOwn": "請只與你信任的電腦配對。",
-      "pairNamedServer": "要與 {{server}} 配對嗎？"
+      "pairNamedServer": "要與 {{server}} 配對嗎？",
+      "addressLabel": "位址",
+      "keyFingerprintLabel": "金鑰指紋"
     },
     "pairScan": {
       "invalidQrCode": "無效的 Orca QR Code",
@@ -1846,7 +1849,8 @@
         "permissionFullAccessCodexDescription": "從不詢問；可編輯任何檔案並使用網路",
         "permissionFullAccessDescription": "編輯或執行命令前從不詢問",
         "permissionAgentSettings": "{{agent}} 設定",
-        "permissionFromAgentSettings": "{{mode}}，來自 {{agent}} 設定"
+        "permissionFromAgentSettings": "{{mode}}，來自 {{agent}} 設定",
+        "clearDescription": "清除對話內容"
       },
       "goal": {
         "sentAsGoal": "作為目標傳送"
@@ -1910,6 +1914,14 @@
         "runningCount": "{{count}} 個執行中",
         "workersRegion": "工作者",
         "stopOnComputer": "請在工作者執行所在的電腦上停止或清除工作者"
+      },
+      "slashCommandDescriptions": {
+        "newChat": "開始新聊天",
+        "compactContext": "壓縮對話內容",
+        "mcpManage": "管理 MCP 伺服器",
+        "model": "選擇模型",
+        "effort": "選擇推理強度",
+        "planSwitch": "切換到計畫模式"
       }
     },
     "hostOfflineBanner": {
@@ -2458,7 +2470,17 @@
       "updateRequired": "請更新 Orca Mobile 以開啟 PDF",
       "opening": "正在開啟 PDF…",
       "open": "開啟 PDF",
-      "needsNewerOrca": "開啟 PDF 需要更新的版本。"
+      "needsNewerOrca": "開啟 PDF 需要更新的版本。",
+      "noViewer": "此手機上沒有可開啟 PDF 的 App"
+    },
+    "documentPreview": {
+      "openFailed": "無法開啟此文件",
+      "updateRequired": "請更新 Orca Mobile 以開啟 Office 文件",
+      "opening": "正在開啟文件…",
+      "open": "開啟文件",
+      "needsNewerOrca": "開啟 Office 文件需要更新的版本。",
+      "noViewer": "此手機上沒有可開啟此文件的 App",
+      "tooLarge": "大於 256 MB 的檔案無法在手機上開啟"
     },
     "fileExplorerRow": {
       "loading": "載入中…",
@@ -3021,6 +3043,7 @@
       "openFailed": "無法在工作階段中開啟"
     },
     "useDiffReviewSendActions": {
+      "sending": "正在傳送…",
       "copyFailed": "無法複製審查備註",
       "notesCopied": "已複製審查備註",
       "sendFailed": "傳送備註失敗",
@@ -3252,6 +3275,7 @@
       "historyInOtherAccount": "此聊天的歷史記錄位於另一個 Claude 帳戶中。請切換回該帳戶以繼續此聊天。",
       "claudeAccountFolderMissing": "所選 Claude 帳戶的資料夾不存在。請重新登入該帳戶或選擇其他帳戶。",
       "claudeAccountSetupFailed": "無法設定所選 Claude 帳戶。請重試或選擇其他帳戶。",
+      "codexSystemHomeMissing": "此聊天嘗試啟動時，找不到 Codex 的系統預設資料夾。請在執行此聊天的電腦上，使用與此聊天相同 HOME 的終端機，並以相同且受支援的 Codex 安裝執行 `cd \"$HOME\" && env -u CODEX_HOME -u CODEX_SQLITE_HOME codex app-server`。待 Codex 建立 ~/.codex 後，停止該指令並重試聊天。",
       "agentCommandNotRunnable": "{{agent}} 在「設定 → 代理程式」中的命令必須是 Orca 能找到的程式路徑或名稱，且不能包含引數或變數。請修改或重設。",
       "agentCommandFailed": "{{agent}} 在「設定 → 代理程式」中的命令未能啟動 {{agent}}：{{detail}}。請修改或重設。",
       "runtimeNotInstalled": "執行此聊天的電腦上未安裝 {{agent}}。請在新版 Orca 中從聊天裡安裝。",
@@ -3335,6 +3359,7 @@
       "messageTooLarge": "已超過每則訊息 256 KB 的上限。",
       "shortenMessage": "請縮短或分割內容後再重新傳送。",
       "optionRejected": "代理程式未接受此設定。",
+      "pickDropsApprovals": "該代理無法在執行前先詢問你，而此聊天需要核准，因此聊天會維持使用原本的代理。",
       "goalsUnsupported": "此代理程式不支援目標。",
       "goalsDisabled": "此代理程式的設定已關閉目標功能，因此未變更目標。",
       "agentRefused": "代理程式拒絕了此請求。",
@@ -3519,9 +3544,23 @@
       "unavailable": "此電腦上無法使用 {{agent}} 聊天。",
       "uncheckable": "Orca 無法檢查此終端機中正在執行的內容。請再試一次。",
       "unconfirmed": "Orca 無法確認聊天已開啟。再試一次前請檢查你的分頁。"
+    },
+    "textSizeSheet": {
+      "chatTitle": "聊天文字",
+      "size": "大小",
+      "moreChat": "更多文字設定"
     }
   },
   "chat": {
+    "botContext": {
+      "memory": "已在此聊天外編輯記憶",
+      "soul": "已套用更新後的靈魂設定"
+    },
+    "tidyUp": {
+      "tidiedMemory": "已整理記憶",
+      "changes_one": "{{count}} 項變更",
+      "changes_other": "{{count}} 項變更"
+    },
     "composer": {
       "addToMessage": "新增至訊息",
       "attachImage": "附加圖片",
@@ -3551,6 +3590,7 @@
       "uploadingImage": "正在上傳圖片"
     },
     "useImageUpload": {
+      "imageCountLimit": "每則訊息最多可加入 {{max}} 張圖片。請移除其他圖片，或將截圖分次傳送。",
       "disconnected": "附加失敗（連線已中斷）",
       "permissionDenied": "照片存取權限遭拒",
       "imageTooLarge": "圖片太大，無法附加",
@@ -3569,7 +3609,8 @@
       "previewPosition": "{{current}} / {{total}}",
       "chosen": "已選擇",
       "chooseThis": "選擇此項",
-      "viewPreview": "檢視"
+      "viewPreview": "檢視",
+      "attach": "附加檔案"
     },
     "permission": {
       "reason": "原因： ",
@@ -3675,6 +3716,7 @@
       "mediumShort": "中",
       "xhighShort": "極高",
       "fast": "快速",
+      "noEffortLevels": "沒有可用的推理強度等級",
       "toggleOption": "切換{{value0}}",
       "chooseInAgentPicker": "在代理程式選擇器中選擇…",
       "setWhenSessionStarts": "將於工作階段開始時設定。",
@@ -3740,7 +3782,13 @@
       "signInHint": "在執行此聊天的電腦上開啟終端機",
       "notSignedIn": "{{agent}} 尚未登入。",
       "signInAccountHint": "在執行此聊天的電腦上重新登入此帳號",
-      "signedInSendAgain": "已登入。請重新傳送。"
+      "signedInSendAgain": "已登入。請重新傳送。",
+      "verifyGoogleAccount": "驗證 Google 帳號",
+      "googleVerificationHelp": "Google 驗證說明"
+    },
+    "lookAroundOff": {
+      "turnedOff_one": "環顧功能已關閉：最近 {{count}} 次環顧失敗。請到「設定」中重新開啟。",
+      "turnedOff_other": "環顧功能已關閉：最近 {{count}} 次環顧失敗。請到「設定」中重新開啟。"
     },
     "ciResultLine": {
       "failingLead": "CI 失敗:",
@@ -3749,8 +3797,9 @@
     },
     "nativeChatProse": {
       "attachedImage": "附加的圖片",
-      "image": "圖片",
-      "openImageHint": "以原始大小開啟圖片"
+      "openImageHint": "以原始大小開啟圖片",
+      "pastedImage": "貼上的圖片",
+      "imageCount": "{{count}} 張圖片"
     },
     "nativeChatToolLine": {
       "durationSeconds": "{{seconds}} 秒",
@@ -3952,7 +4001,8 @@
       "youAnswered": "你已回答：<answer>{{answer}}</answer>",
       "answeredCount_one": "你已回答 <answer>{{count}} 個問題</answer>",
       "answeredCount_other": "你已回答 <answer>{{count}} 個問題</answer>",
-      "answeredCount": "你已回答 <answer>{{count}} 個問題</answer>"
+      "answeredCount": "你已回答 <answer>{{count}} 個問題</answer>",
+      "attachedFiles": "已附加：{{names}}"
     },
     "approvalRecord": {
       "cancelled": "<tool>{{tool}}</tool> 的請求已取消",
@@ -4089,7 +4139,23 @@
       "unavailable": "請等待聊天完成連線。",
       "outcomeUnknownReturned": "Orca 無法確認對話是否已返回到此訊息。您的訊息已回到輸入框中，Orca 會在傳送您的下一則訊息前檢查對話。",
       "timeout": "返回到此訊息後聊天未更新。請重新開啟以檢視最新內容。",
-      "pending": "請等待對話回溯到更早的訊息。"
+      "pending": "請等待對話回溯到更早的訊息。",
+      "checkpointUnavailable": "此訊息的檔案快照已無法使用。未進行任何變更。",
+      "workspaceBusy": "此工作區中有另一個聊天正在執行。請先停止它再回溯檔案，或保留檔案變更。",
+      "gitIndexLocked": "此工作區的 Git 正在忙碌（.git/index.lock 已被佔用）。請等待其他 Git 作業完成後再試一次。",
+      "fileRestoreFailed": "Orca 無法還原此訊息的工作區檔案。未進行任何變更。",
+      "unavailableNonGit": "此資料夾不是 Git 儲存庫。",
+      "unavailableWorkspaceBusy": "此工作區中有另一個聊天正在執行。請先停止它再回溯檔案。",
+      "unavailableCaptureFailed": "無法儲存此訊息的檔案快照。",
+      "unavailableNoCheckpoint": "此訊息未儲存檔案快照。",
+      "unavailableExpired": "此訊息的檔案快照已無法使用。",
+      "confirmationBase": "捨棄這則訊息及其後的所有內容。訊息會回到輸入框，方便你編輯後重新傳送。",
+      "confirmWithFiles": "回溯聊天與檔案",
+      "restoreFilesLabel": "同時回溯工作區檔案",
+      "restoreFilesDescription": "會復原自此回合以來由代理或手動所做的檔案變更。",
+      "checkingSnapshot": "正在檢查檔案快照...",
+      "filesRestoreFailedAfterRewind": "聊天已回溯，但無法還原工作區檔案。磁碟上的檔案變更已保留。",
+      "filesRestorePartialAfterRewind": "聊天已回溯，但工作區檔案還原與回復未能完整完成。你先前的檔案備份已保留在磁碟上。"
     },
     "urlRequest": {
       "title": "要求登入",
@@ -4529,7 +4595,22 @@
       "once": "允許一次",
       "always": "一律允許 {{server}}",
       "deny": "拒絕",
-      "thisServer": "此伺服器"
+      "thisServer": "此伺服器",
+      "onThisServer": "此伺服器",
+      "serverAccess": "允許 {{server}} 上的代理傳送訊息給這裡的機器人嗎？",
+      "allow": "允許",
+      "notNow": "稍後再說"
+    },
+    "sharedHeld": {
+      "waiting": "正在等待 {{owner}} 的電腦",
+      "notSent": "未送出",
+      "notHeld": "無法再次傳送",
+      "waitingShort": "等待中",
+      "sendAgain": "再次傳送"
+    },
+    "tidyUpOff": {
+      "turnedOff_one": "整理功能已關閉：最近 {{count}} 次整理失敗。{{error}}",
+      "turnedOff_other": "整理功能已關閉：最近 {{count}} 次整理失敗。{{error}}"
     }
   },
   "sourceControl": {
@@ -6571,7 +6652,8 @@
       "runningCount": "{{count}} 個執行中",
       "needsYouCount": "{{count}} 個需要你處理",
       "open": "開啟",
-      "delete": "刪除聊天"
+      "delete": "刪除聊天",
+      "noMessages": "尚無訊息"
     },
     "row": {
       "replyingIn": "在 {{place}} 中回覆",
@@ -6582,7 +6664,8 @@
       "waitingCount": "正在等待 {{count}} 個事件",
       "waitingFor": "正在等待 {{label}}",
       "waitingForUntil": "正在等待 {{label}} · 直到 {{time}}",
-      "idle": "閒置"
+      "idle": "閒置",
+      "permissionNeeded": "需要權限"
     },
     "panel": {
       "needYou_one": "{{count}} 個需要您處理",
@@ -6686,6 +6769,7 @@
         "setWait": "設定了等待 {{name}}",
         "onPr": "PR #{{number}}",
         "workerStarted": "工作者已啟動：",
+        "startedAfterActor": "開始了：",
         "workerFailed": "工作者已停止：",
         "workerFinished": "工作者已完成：",
         "noComments": "還沒有留言。",
@@ -7689,6 +7773,7 @@
       "previewChanged": "預覽已變更。請在發布前確認。",
       "movedHere": "此連結已在其他地方更新。",
       "shareBot": "分享機器人…",
+      "shareCopy": "傳送副本…",
       "countOf": "{{picked}} / {{all}}",
       "removeSecret": "移除機密以發布",
       "title": "分享機器人",
@@ -7700,7 +7785,6 @@
       "updatedAt": "更新於 {{date}}",
       "upToDate": "已是最新",
       "changedSince": "此後機器人有變更",
-      "copy": "複製",
       "copyLink": "複製連結",
       "secretFoundTitle": "發現機密",
       "secretWhere": "{{flag}} 位於 {{where}}，第 {{line}} 行",
@@ -7807,7 +7891,21 @@
       "original": {
         "sharedBy": "由 {{who}} 分享",
         "viewOriginal": "檢視原始版本",
-        "originalGone": "已不可用"
+        "originalGone": "已不可用",
+        "copiedFrom": "複製自 {{who}}"
+      },
+      "sharedBy": "由 {{name}} 共用",
+      "requestFailed": "無法回應請求。請再試一次。",
+      "accept": "接受",
+      "decline": "拒絕",
+      "invite": {
+        "invitedYou": "{{owner}} 邀請了你",
+        "view": "查看邀請",
+        "sharedWithYou": "{{owner}} 與你分享了它",
+        "ownWorkspace": "你會在 {{owner}} 的電腦上擁有自己的聊天、終端機和瀏覽器分頁，並使用 {{owner}} 的帳號。",
+        "everyoneSeesChats": "所有有權存取的人都能看到 {{name}} 的全部聊天。",
+        "pausesThere": "那台電腦關機時它會暫停。",
+        "uses": "使用"
       },
       "sameLinkShort": "已建立的副本保持不變。"
     },
@@ -8204,17 +8302,23 @@
       "composioKeyNeedsPermission": "此 Composio 金鑰缺少一項權限。它需要 {{permission}}。",
       "composioKeyMissingPermission": "此 Composio 金鑰缺少 Orca 需要的權限。"
     },
-    "pairedServers": {
-      "heading": "已配對的伺服器",
-      "remove": "移除",
-      "removeServer": "移除 {{server}}",
-      "unnamed": "已配對的伺服器",
-      "footer": "它們的代理程式不需你核准即可提問。"
-    },
     "usageLimit": {
       "continuesAt": "將於 {{time}} 繼續",
       "continues": "將於 {{time}} 繼續",
       "hitLimit": "已達上限 · {{time}} 重設"
+    },
+    "shared": {
+      "chatOf": "{{name}} · 由 {{owner}} 共用",
+      "offline": "{{owner}} 的電腦已離線。訊息會先等待，並在電腦恢復連線後傳送。",
+      "back": "返回 Bot 列表",
+      "removedTitle": "你已無法再存取 {{name}}",
+      "removedTitleUnnamed": "你已無法再存取這個 Bot",
+      "removedBody": "{{owner}} 已停止與你共用。",
+      "backToBots": "返回 Bot 列表",
+      "newChat": "新聊天",
+      "yourChats": "你的聊天",
+      "backLabel": "Bot",
+      "reconnecting": "正在重新連線到 {{owner}} 的電腦…"
     },
     "upcoming": {
       "needsSignIn": "需要登入"
@@ -8889,7 +8993,7 @@
     "workspacesAllBut": "{{names}} 以外的所有工作區",
     "workspacesNone": "無",
     "appliesToNew": "將套用至新的工作階段",
-    "restartSessions": "重新啟動 {{count}} 個工作階段",
+    "restartAction": "重新啟動",
     "restarted": "已重新啟動 {{count}} 個工作階段",
     "agentFileTitle": "要為 {{agent}} 開啟 {{server}} 嗎？",
     "agentFileMessage": "Orca 會將你的 MCP 伺服器保存在 {{agent}} 的設定檔（{{file}}）中。你自己的項目會維持原狀。",
@@ -8924,8 +9028,6 @@
     "appliesBusy_one": "套用於新工作階段 · {{count}} 個忙碌中工作階段",
     "appliesBusy_other": "套用於新工作階段 · {{count}} 個忙碌中工作階段",
     "appliesWithBusy": "套用於新工作階段 · {{count}} 個忙碌",
-    "restartSessions_one": "重新啟動 {{count}} 個工作階段",
-    "restartSessions_other": "重新啟動 {{count}} 個工作階段",
     "restartSkippedOnly_one": "無法重新啟動 {{count}} 個工作階段（忙碌或已關閉）",
     "restartSkippedOnly_other": "無法重新啟動 {{count}} 個工作階段（忙碌或已關閉）",
     "restartNoneLeft": "沒有需要重新啟動的工作階段",
