@@ -1934,6 +1934,9 @@
         "model": "選擇模型",
         "effort": "選擇推理強度",
         "planSwitch": "切換到計畫模式"
+      },
+      "steer": {
+        "unread": "引導 · 等待讀取"
       }
     },
     "hostOfflineBanner": {
@@ -2651,7 +2654,8 @@
       "interruptHint": "停止代理程式目前的回合，並立即傳送這則訊息",
       "moreActions": "更多操作",
       "you": "你",
-      "sendNow": "立即傳送"
+      "sendNow": "立即傳送",
+      "switchesTo": "切換至 {{agent}}"
     },
     "queuedMessageComposer": {
       "commandsNotAllowed": "無法將命令儲存在排隊中的訊息內。",
@@ -3228,6 +3232,10 @@
       "sessionBackendChanged": "Antigravity 目前的登入狀態已不同，因此此對話會在包含先前訊息的新對話中繼續。",
       "sessionRestoredWithHistory": "{{agent}} 無法重新開啟先前的工作階段，因此此對話會在包含先前訊息的新對話中繼續。",
       "sessionNotRestored": "{{agent}} 無法重新開啟之前的工作階段，因此此聊天將在新工作階段中繼續。{{agent}} 不記得之前的訊息。",
+      "agentSwitchUnavailable": "{{targetAgent}} 無法在執行此聊天的電腦上使用，因此此聊天仍會使用 {{agent}}。請在該電腦上安裝 {{targetAgent}}，或改選其他代理程式。",
+      "agentSwitchNoAccount": "無法切換到 {{targetAgent}}：它尚未在此處登入。請先登入 {{targetAgent}}，然後再傳送此訊息。此聊天目前仍使用 {{agent}}。",
+      "agentSwitchDropsApprovals": "{{targetAgent}} 無法在執行前先詢問您，因此在需要核准期間，此聊天仍會使用 {{agent}}。",
+      "agentSwitchFailed": "無法切換代理程式，因此此聊天仍會使用 {{agent}}。",
       "providerExitedRow": "{{agent}} 在產生此回覆時停止了。您可以在此對話中繼續。",
       "providerExitedRejection": "{{agent}} 在傳送此訊息前已停止。",
       "providerExitedAnswer": "{{agent}} 已停止，因此您的回答未傳送。傳送訊息以繼續。",
@@ -3396,6 +3404,7 @@
       "shortenMessage": "請縮短或分割內容後再重新傳送。",
       "optionRejected": "代理程式未接受此設定。",
       "pickDropsApprovals": "該代理無法在執行前先詢問你，而此聊天需要核准，因此聊天會維持使用原本的代理。",
+      "pickUnavailable": "該代理程式無法在執行此聊天的電腦上使用，因此此聊天仍會使用原本的代理程式。請在該電腦上安裝它，或改選其他代理程式。",
       "goalsUnsupported": "此代理程式不支援目標。",
       "goalsDisabled": "此代理程式的設定已關閉目標功能，因此未變更目標。",
       "agentRefused": "代理程式拒絕了此請求。",
