@@ -25,7 +25,8 @@
     "opencode": {
       "updateRequired": "此版本的 OpenCode 無法使用所選模型安全啟動。請將 OpenCode 更新至受支援的版本，或不要指定模型。",
       "invalidConfig": "OpenCode 無法將所選模型套用至啟動設定。請檢查 OpenCode 的啟動設定後重試，或不要指定模型。",
-      "unsupportedLaunch": "OpenCode 無法將所選模型套用至此次啟動。請使用受支援的啟動引數開啟新的本機終端機，或不要指定模型。"
+      "unsupportedLaunch": "OpenCode 無法將所選模型套用至此次啟動。請使用受支援的啟動引數開啟新的本機終端機，或不要指定模型。",
+      "notFound": "找不到 OpenCode。請安裝 OpenCode，或在設定中將其完整路徑設為 OpenCode 指令，或不要指定模型。"
     }
   },
   "csv": {
@@ -652,6 +653,7 @@
       "clearNotes": "清除註解",
       "resetZoom": "重置縮放",
       "resetViewport": "重置視埠尺寸",
+      "stopFitWidth": "停止符合寬度",
       "findOnPage": "在頁面中尋找",
       "profile": "設定檔",
       "annotateModeWithShortcut": "標註、擷取或繪圖（{{value0}}）",
@@ -815,8 +817,6 @@
       "title": "從您的瀏覽器匯入",
       "subtitle": "選擇要帶到內建瀏覽器的資料",
       "fromLabel": "來源",
-      "closeBrowserHint": "匯入前請先完全關閉 {{browser}}",
-      "sshDestinationHint": "Cookie 會匯入到 {{host}}；密碼、瀏覽紀錄與擴充功能會儲存在此裝置上。",
       "noBrowsers": "在此裝置上找不到支援的瀏覽器。",
       "detectingBrowsers": "正在尋找已安裝的瀏覽器…",
       "chromiumOnly": "僅限 Chromium 瀏覽器",
@@ -839,8 +839,8 @@
       "actionShort": "匯入",
       "completeSubtitle": "{{browser}} 的匯入摘要",
       "completeSubtitleGeneric": "請檢視下方的匯入結果",
-      "remoteCookiesOnlyHint": "Cookie 會匯入到 {{host}}。密碼、瀏覽紀錄與擴充功能僅適用於本機設定檔。",
       "localProfilesOnly": "僅限本機設定檔",
+      "cookiesHost": "匯入至 {{host}}",
       "status": {
         "success": "已匯入",
         "warning": "已匯入但有警告",
@@ -1757,7 +1757,18 @@
       "inlineBlameKeywordBlame": "blame",
       "inlineBlameKeywordGit": "git",
       "inlineBlameKeywordAuthor": "作者",
-      "inlineBlameKeywordAnnotation": "註解"
+      "inlineBlameKeywordAnnotation": "註解",
+      "defaultWorktreeHost": {
+        "title": "新 worktree 的預設主機",
+        "description": "建立 worktree 時，若專案已在該處設定，則在「執行於」中預先選取。",
+        "automatic": "自動",
+        "automaticDetail": "跟隨使用中的工作區",
+        "keywordHost": "預設主機",
+        "keywordRemote": "遠端主機",
+        "keywordRunOn": "執行於",
+        "keywordSsh": "ssh",
+        "keywordServer": "伺服器"
+      }
     },
     "openInApp": {
       "preset": {
@@ -1862,7 +1873,6 @@
       "title": "機器人",
       "description": "你的 AI 隊友，擁有名字、記憶與自動化。",
       "slackConnected": "已連線",
-      "permissionSameAsChats": "與聊天相同",
       "permissionDefaultShort": "預設",
       "permissionDefaultTooltip": "沿用「設定 → 代理程式」",
       "permissionDefaultTooltipOnHost": "沿用 {{host}} 上的「設定 → 代理程式」",
@@ -3680,6 +3690,7 @@
         "ports": {
           "serverPortForward": {
             "updateServer": "無法轉送來自 {{host}} 的連接埠 {{port}}。請更新 {{host}} 上的 Orca，然後再試一次。",
+            "unavailableInWeb": "無法從 {{host}} 轉送連接埠 {{port}}。網頁版用戶端不支援連接埠轉送。",
             "failed": "無法轉送來自 {{host}} 的連接埠 {{port}}。請檢查連線，然後再試一次。",
             "forwarded": "已轉送來自 {{host}} 的連接埠 {{port}}",
             "opened": "已在你的預設瀏覽器中開啟 {{address}}。",
@@ -20208,6 +20219,7 @@
             "appearanceMatchOrca": "與 Orca 一致",
             "appearanceLight": "淺色",
             "appearanceDark": "深色",
+            "fitWidth": "符合寬度",
             "zoomPercent": "縮放 {{value0}}%"
           },
           "GrabConfirmationSheet": {
@@ -22264,6 +22276,7 @@
         "sendAgainToTryOnceMore": "請重新傳送您的訊息，再試一次。",
         "couldNotStart": "{{agent}} 無法啟動。",
         "couldNotRestart": "{{agent}} 無法重新啟動。",
+        "mcpServerFailed": "{{server}} MCP 伺服器連線失敗。請重新連線或移除它。",
         "cliTooOld": "{{host}} 上的 {{agent}} {{installedVersion}} 版本過舊，無法用於聊天。請更新至 {{minimumVersion}} 或較新版本。",
         "startTimedOut": "{{agent}} 啟動時間過長（{{seconds}} 秒後仍未回應 {{method}}）。",
         "startTimedOutKeepsHappening": "如果此問題持續發生，執行此聊天的電腦可能負載過高。",
@@ -22274,6 +22287,10 @@
         "codexManagedNotSignedIn": "此 Codex 帳戶尚未登入。請在 Codex 帳戶設定中重新登入。",
         "antigravityNotSignedIn": "Antigravity 尚未登入。請前往「設定 → 帳戶 → Antigravity」登入，再重新傳送訊息。",
         "antigravitySystemNotSignedIn": "Antigravity 尚未登入。請在執行此聊天的電腦上執行 `agy` 進行登入，然後重新傳送訊息。",
+        "antigravityAccountTypeUnsupported": "Antigravity 不支援所選的帳戶類型。請更新 Antigravity，或在「設定」中變更帳戶類型。",
+        "antigravityCloudProjectMissing": "Google Agent Platform 需要 Google Cloud 專案。請執行 `gcloud config set project <id>`，或在「設定」中輸入專案。",
+        "antigravityApiKeyUnreadable": "無法在這台電腦上讀取為 Antigravity 儲存的 Gemini API 金鑰。請在「設定 → 帳戶 → Antigravity」中重新儲存。",
+        "antigravityApiKeyMissing": "尚未為 Antigravity 儲存 Gemini API 金鑰，也未設定 GEMINI_API_KEY。請在「設定 → 帳戶 → Antigravity」中新增金鑰。",
         "cliMissing": "在執行此聊天的電腦上找不到 {{agent}}。請安裝它，或檢查「設定 → 代理程式」中的命令。",
         "cliMissingInWslDistro": "WSL 發行版 {{distro}} 中未安裝 {{agent}}。請在 {{distro}} 中安裝它，或檢查「設定 → 代理程式」中的命令。",
         "signInFirst": "請先登入。",
@@ -25244,8 +25261,23 @@
         "localOnlyNotice": "用於故障排除的低階相容性設定。這些設定儲存在這台電腦上，而非 {{host}}。"
       },
       "mobile": {
-        "localOnlyNotice": "從手機控制終端機與代理。這些設定只套用到這台電腦，不會套用到 {{host}}。",
-        "pairingLocalOnlyNotice": "這個 QR code 只適用於這台電腦，不適用於 {{host}}。"
+        "remoteHostDescription": "從手機控制 {{host}} 上的終端機與代理。",
+        "remote": {
+          "title": "將手機配對到 {{host}}",
+          "overview": "手機將直接連線到 {{host}}。",
+          "offline": "{{host}} 已離線。重新連線到 {{host}} 以配對手機。",
+          "updateRequired": "更新 {{host}} 上的 Orca 以在此配對手機。",
+          "terminalFallback": "在此之前，請在 {{host}} 的終端機中執行：",
+          "pathGroup": "手機如何連線到 {{host}}",
+          "relayDescription": "手機可使用行動網路或任何 Wi‑Fi。使用 {{host}} 的 Orca 帳戶。",
+          "localDescription": "手機必須與 {{host}} 位於相同網路或 Tailscale。",
+          "relaySignedOutTitle": "{{host}} 需要登入 Orca 才能使用 Relay。",
+          "signInWaiting": "請在瀏覽器中核准登入。確認碼：{{code}}",
+          "signInHost": "將 {{host}} 登入 Orca",
+          "relayNotEntitled": "Orca Relay 不包含在 {{host}} 所登入的 Orca 帳戶中。",
+          "useRelay": "使用 Relay",
+          "relayOnlyNote": "僅 Relay：{{host}} 僅監聽自身，因此手機透過 Orca Relay 連線。"
+        }
       },
       "repositoryHooks": {
         "availableEnvVars": "可用的環境變數"
@@ -25844,6 +25876,7 @@
       "fileDuplicateFailed": "複製「{{name}}」失敗。",
       "fileCreateFailed": "建立「{{name}}」失敗。",
       "undoCreateKeptContent": "「{{name}}」在建立後已有新增內容，因此復原操作已將其保留。",
+      "redoDeleteKeptChanges": "「{{name}}」在復原還原後發生變更，因此重做保留了它。",
       "fileMoveFailed": "移動「{{name}}」失敗。",
       "fileRenameFailed": "重新命名「{{name}}」失敗。",
       "worktreeCreateFailed": "無法建立工作樹。",
@@ -26986,6 +27019,7 @@
       "full": "存放庫根目錄",
       "back": "返回 {{path}}",
       "retry": "重試",
+      "startingDistro": "正在啟動 {{distro}}…",
       "sparseStatus": "稀疏檢出",
       "scopeDetails": "關於稀疏檢出範圍",
       "scopeExplanation": "資料夾選擇器只改變顯示範圍，不會改變檢出的檔案。存放庫根目錄檢視也會顯示根目錄和上層資料夾中已檢出的檔案。",
@@ -28052,7 +28086,10 @@
   "wslMove": {
     "entry": {
       "hostRow": "從此發行版移動專案…",
-      "projectMenu": "移至 {{distro}} 主機…"
+      "projectMenu": "移至 {{distro}} 主機…",
+      "hostRowOffer_one": "{{count}} 個專案從 Windows 開啟此發行版的檔案。",
+      "hostRowOffer_other": "{{count}} 個專案從 Windows 開啟此發行版的檔案。",
+      "hostRowOfferMove": "移動專案…"
     },
     "blockers": {
       "title": "這些專案移動前需要處理",
@@ -28070,6 +28107,7 @@
       "windowsGitTooOld": "請將適用於 Windows 的 Git 更新到 2.31 或更新版本（目前為 {{version}}），然後再次選擇「修復」。",
       "blockedTitle": "修復未做任何變更",
       "blockedMissing": "{{path}}（其資料夾已不存在）",
+      "blockedUnreadable": "{{path}}（Orca 無法存取其資料夾）",
       "blockedOutOfReach": "{{path}}（此 Git 無法存取它）",
       "blockedOtherRepo": "{{path}}（其資料夾現在包含另一個儲存庫的工作樹）",
       "blockedWindowsGit": "每個工作樹都必須可修復，但以下項目無法修復：{{list}}。若資料夾已不存在，請在專案中使用適用於 Windows 的 Git 執行 git worktree remove --force 並接上其路徑；若是其他情況，請在該處檢查 git worktree list。然後再次選擇「修復」。",
@@ -29179,6 +29217,7 @@
       "agent": "代理程式",
       "agentInChat": "此聊天的代理程式",
       "agentInChatHelp": "在聊天中執行的動作會沿用該聊天的代理程式。",
+      "sessionInChat": "繼續對話",
       "agentSameAsBot": "與 {{name}} 相同"
     },
     "botEvents": {
@@ -32624,7 +32663,32 @@
         "cancel": "取消",
         "done": "完成",
         "more": "更多的",
-        "select": "選取 {{title}}"
+        "select": "選取 {{title}}",
+        "waitingOn": {
+          "ciChecks": "CI 檢查",
+          "githubActionsBuild": "GitHub Actions 建置",
+          "deploy": "部署",
+          "prMerge": "PR 合併",
+          "prClose": "PR 關閉",
+          "prReview": "PR 審查",
+          "githubReply": "GitHub 回覆",
+          "prUpdate": "PR 更新",
+          "githubIssue": "GitHub issue",
+          "securityAlert": "安全性警示",
+          "githubEvent": "GitHub 事件",
+          "slackReply": "Slack 回覆",
+          "slackReaction": "Slack 反應",
+          "linearIssue": "Linear issue",
+          "email": "電子郵件",
+          "calendarEvent": "行事曆事件",
+          "webhook": "webhook",
+          "event": "事件",
+          "automation": "自動化"
+        },
+        "waitingOnReminder": "等待提醒",
+        "waitingOnUntil": "等待 {{what}} · 直到 {{when}}",
+        "waitingOnReminderAt": "等待提醒 · {{when}}",
+        "waitingOnEvent": "等待 {{what}}"
       },
       "selected": "已選取 {{count}} 項",
       "stale": {
@@ -32698,6 +32762,9 @@
         "sendOther": "傳送答案",
         "answered": "已回答",
         "answeredCount": "已回答 {{count}}/{{total}}",
+        "answeredSkippedCount": "已回答 {{count}} 項，已跳過 {{skipped}} 項",
+        "skip": "跳過",
+        "skipQuestion": "跳過此問題",
         "change": "變更",
         "replaced": "代理程式提出了新問題。請先閱讀，再回覆。",
         "replacedByNewer": "已由較新的問題取代",
@@ -33048,6 +33115,12 @@
         "close": "關閉",
         "retry": "再試一次",
         "tryIt": "在 Orca 看得到的任何頻道中試試",
+        "preview": {
+          "label": "在 Discord 頻道中提及 {{command}} 以詢問 {{name}}。例如：「{{example}}」。",
+          "now": "現在",
+          "you": "你",
+          "ask": "摘要今天的部署"
+        },
         "doneNote": "目前只有你可以詢問 {{name}}。你隨時可以在「連接器」中新增成員或 Discord 角色。",
         "finish": "完成",
         "copyInvite": "複製邀請連結",
@@ -33639,6 +33712,9 @@
       "needAttention_other": "{{count}} 個需要處理",
       "busy": "忙碌",
       "busyOn": "忙碌：{{names}}"
+    },
+    "plugins": {
+      "unavailableOnPage": "在此頁面無法使用"
     }
   },
   "files": {

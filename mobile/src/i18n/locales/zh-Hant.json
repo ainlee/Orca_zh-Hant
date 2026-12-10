@@ -3283,6 +3283,7 @@
       "sendAgainToTryOnceMore": "請重新傳送您的訊息，再試一次。",
       "couldNotStart": "{{agent}} 無法啟動。",
       "couldNotRestart": "{{agent}} 無法重新啟動。",
+      "mcpServerFailed": "{{server}} MCP 伺服器連線失敗。請重新連線或移除它。",
       "cliTooOld": "{{agent}} {{installedVersion}} 版本過舊，無法用於聊天。請更新至 {{minimumVersion}} 或較新版本。",
       "startTimedOut": "{{agent}} 啟動時間過長（{{seconds}} 秒後仍未回應 {{method}}）。",
       "startTimedOutKeepsHappening": "如果此問題持續發生，執行此聊天的電腦可能負載過高。",
@@ -3301,6 +3302,8 @@
       "codexManagedNotSignedIn": "此 Codex 帳戶尚未登入。請在 Codex 帳戶設定中重新登入。",
       "antigravityNotSignedIn": "Antigravity 尚未登入。請前往「設定 → 帳戶 → Antigravity」登入，再重新傳送訊息。",
       "antigravitySystemNotSignedIn": "Antigravity 尚未登入，請在執行此聊天的電腦上執行 `agy` 登入，然後重新傳送訊息。",
+      "antigravityAccountTypeUnsupported": "Antigravity 不支援所選的帳戶類型。請更新 Antigravity，或在「設定」中變更帳戶類型。",
+      "antigravityCloudProjectMissing": "Google Agent Platform 需要 Google Cloud 專案。請執行 `gcloud config set project <id>`，或在「設定」中輸入專案。",
       "agentCommandNotSignedIn": "請在執行此聊天的電腦上使用 `{{loginCommand}}` 登入 {{agent}}。",
       "interactiveAgentNotSignedIn": "請在執行此聊天的電腦上啟動 `{{loginCommand}}` 並使用 `{{slashCommand}}` 登入 {{agent}}。",
       "agentNotSignedIn": "請登入 {{agent}}。",
@@ -3752,6 +3755,7 @@
       "notReportedMarker": "未回報",
       "moreModels": "更多模型",
       "fewerModels": "較少模型",
+      "legacyTag": "舊版",
       "permissionModesNeedNewerOrca": "這裡的所有聊天使用相同的權限。按聊天選擇模式需要更新的版本。"
     },
     "stopButton": {
@@ -4405,8 +4409,8 @@
         "checkFailed": "無法檢查 {{computer}}",
         "agentOff": "在 {{computer}} 的代理設定中已關閉",
         "cantRunOn": "無法在 {{computer}} 上執行",
-        "remoteDesktop": "在 {{host}} 上執行。請在桌面版開啟此聊天以回應。",
-        "remoteUpdate": "在 {{host}} 上執行。請更新提出提議的伺服器，並在桌面版開啟此聊天。"
+        "respondOnDesktop": "在桌面版開啟此對話以回覆。",
+        "updateAndRespondOnDesktop": "更新提出伺服器，並在桌面版開啟此對話以回覆。"
       },
       "toolAdded": {
         "added": "已新增",
@@ -6166,10 +6170,6 @@
       "github": "透過 @提及 給機器人派活，並在 GitHub 事件發生時啟動自動化。",
       "heading": "連線服務",
       "connect": "連線 {{service}}"
-    },
-    "workspaces": {
-      "show": "顯示 {{name}} 的工作區",
-      "hide": "隱藏 {{name}} 的工作區"
     },
     "section": {
       "title": "機器人",
