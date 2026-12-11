@@ -444,7 +444,20 @@
       "noComputers": "尚未配對任何電腦。",
       "pinchFooter": "在終端機中用雙指縮放即可變更大小。",
       "reorderKeys": "調整按鍵順序",
-      "doneReordering": "完成調整順序"
+      "doneReordering": "完成調整順序",
+      "predictiveEchoOff": "關閉",
+      "predictiveEchoOffDetail": "等待主機回應每個按鍵。",
+      "predictiveEchoAuto": "自動",
+      "predictiveEchoAutoDetail": "在高延遲連結上自動預測輸入。",
+      "predictiveEchoAlways": "一律",
+      "predictiveEchoAlwaysDetail": "一旦提示確認回應，即預測輸入。",
+      "predictiveEchoStyleUnderline": "底線",
+      "predictiveEchoStyleDim": "淡化",
+      "predictiveEchoStyleNone": "無",
+      "typingHeading": "輸入",
+      "predictiveEchoFooter": "預測本地回應在慢速連線上立即顯示輸入字元。密碼與隱藏游標畫面會保持隱藏。",
+      "predictiveEcho": "預測本地回應",
+      "predictiveEchoStyle": "預測文字樣式"
     },
     "pairing": {
       "connectTimedOut": "你的電腦在 {{seconds}} 秒內沒有回應。",
@@ -1112,7 +1125,8 @@
       "showOtherDevicesWorkspaces": "其他裝置",
       "showNoBranch": "無分支",
       "saving": "儲存中…",
-      "stillSaving": "仍在儲存…"
+      "stillSaving": "仍在儲存…",
+      "clearProjectFilter": "清除專案篩選"
     },
     "hostBottomBar": {
       "workspaceOptions": "工作區選項",
@@ -1477,7 +1491,8 @@
       "sendTo": "傳送至",
       "agentInWorkspace": "此工作區中的 {{agent}}",
       "anAgentInWorkspace": "此工作區中的代理程式",
-      "gitHubOnPr": "GitHub 的 PR #{{number}}"
+      "gitHubOnPr": "GitHub 的 PR #{{number}}",
+      "mergeRequest": "合併請求"
     },
     "diffReviewFileSummary": {
       "changed": "已變更",
@@ -1525,7 +1540,8 @@
       "needsYou_one": "{{count}} 個需要您處理",
       "needsYou_other": "{{count}} 個需要您處理",
       "offlineSameWifiOnly": "離線 · 僅限同一 Wi-Fi",
-      "tapToPairAgain": "點一下重新配對"
+      "tapToPairAgain": "點一下重新配對",
+      "serverTooLarge": "{{name}}：工作區過多，無法列出"
     },
     "htmlPreview": {
       "previewRenderedHtml": "預覽 HTML 呈現結果",
@@ -1535,7 +1551,10 @@
     "prSidebar": {
       "loading": "正在載入 PR…",
       "notPermitted": "無存取權限：尚未連結 GitHub 帳戶。",
-      "retryLoading": "重新嘗試載入 PR"
+      "retryLoading": "重新嘗試載入 PR",
+      "notPermittedGitLab": "未允許 — 您的 GitLab 帳戶未連線。",
+      "loadingMr": "正在載入合併請求…",
+      "retryLoadingMr": "重試載入合併請求"
     },
     "richMarkdownEditor": {
       "linkUrl": "連結網址",
@@ -1981,8 +2000,9 @@
       "linkButton": "連結 PR"
     },
     "prViewPanel": {
-      "githubRemoteRequired": "此分頁需要 GitHub 遠端儲存庫才能顯示提取要求詳情。對於其他支援的平台，請在「變更」中建立審查，然後在瀏覽器中開啟。",
-      "branchUnavailable": "無法取得目前分支。"
+      "branchUnavailable": "無法取得目前分支。",
+      "hostUnsupportedPanel": "應用程式內審查詳細資訊目前僅支援 GitHub 與 GitLab 遠端。請從「變更」建立審查並在瀏覽器中開啟。",
+      "supportedRemoteRequired": "此分頁需要 GitHub 或 GitLab 遠端才能顯示審查詳細資訊。對於其他支援的主機，請從「變更」建立審查並在瀏覽器中開啟。"
     },
     "prActionsSection": {
       "unlinkFailed": "取消 PR 關聯失敗。",
@@ -1995,7 +2015,12 @@
       "reopenButton": "重新開啟",
       "markReadyButton": "標示為可供審查",
       "reopenAccessibilityLabel": "重新開啟 PR",
-      "unlinkButton": "取消連結"
+      "unlinkButton": "取消連結",
+      "mergeMrConfirmTitle": "合併合併請求？",
+      "closeMrConfirmTitle": "關閉合併請求？",
+      "closeMrConfirmMessage": "!{{number}} 將在不合併的情況下關閉。",
+      "reopenMrConfirmTitle": "重新開啟合併請求？",
+      "reopenMrConfirmMessage": "!{{number}} 將被重新開啟。"
     },
     "prCheckDetail": {
       "noDetails": "無詳細資訊。",
@@ -2008,7 +2033,8 @@
       "failing": "{{count}} 項失敗",
       "passed": "{{count}} 項通過",
       "title": "檢查項目",
-      "openOnWeb": "在網頁上開啟 {{name}}"
+      "openOnWeb": "在網頁上開啟 {{name}}",
+      "emptyJobLog": "尚無工作記錄。"
     },
     "commentCard": {
       "justNow": "剛剛",
@@ -2059,7 +2085,12 @@
       "refreshOrCreate": "請重新整理以再次檢查，或為此分支建立新的 PR。",
       "branchNotLinked": "{{branch}} 未連結至開啟中的 PR。",
       "currentBranchNotLinked": "目前分支未連結至開啟中的 PR。",
-      "linkExistingPullRequest": "連結現有 PR"
+      "linkExistingPullRequest": "連結現有 PR",
+      "refreshOrCreateMr": "重新整理以再次檢查，或為此分支建立新的 MR。",
+      "branchNotLinkedMr": "{{branch}} 未連結至開啟的 MR。",
+      "currentBranchNotLinkedMr": "目前分支未連結至開啟的 MR。",
+      "linkedMrUnavailable": "連結的 MR !{{number}} 無法使用",
+      "linkExistingMergeRequest": "連結合併請求"
     },
     "reviewerPickerDrawer": {
       "loadFailed": "載入人員失敗",
@@ -2162,7 +2193,11 @@
       "editDescription": "編輯描述",
       "edit": "編輯",
       "showLess": "收合",
-      "showMore": "顯示更多"
+      "showMore": "顯示更多",
+      "moreActionsMr": "更多合併請求動作",
+      "unlinkMrConfirmTitle": "取消連結合併請求？",
+      "unlinkMrConfirmMessage": "!{{number}} 仍會在 GitLab 上保持開啟；此工作區將停止追蹤它。",
+      "createMergeRequest": "建立合併請求"
     },
     "menu": {
       "refresh": "重新整理",
@@ -2173,14 +2208,18 @@
       "autoMerge": "自動合併",
       "markDraft": "標記為草稿",
       "unlink": "取消與工作區的關聯",
-      "close": "關閉 PR"
+      "close": "關閉 PR",
+      "openOnGitLab": "在 GitLab 中開啟",
+      "closeMr": "關閉合併請求",
+      "reopenMr": "重新開啟合併請求"
     },
     "mergeSheet": {
       "squashDetail": "在 {{base}} 上合為一個提交",
       "mergeDetail": "保留所有提交",
       "rebaseDetail": "將每個提交依次重放到 {{base}} 上",
       "title": "合併 #{{number}}",
-      "subtitle": "合併到 {{base}}"
+      "subtitle": "合併到 {{base}}",
+      "titleMr": "合併 !{{number}}"
     },
     "editSheet": {
       "title": "編輯標題",
@@ -2251,7 +2290,10 @@
       "live": "即時",
       "askToFix": "讓 {{agent}} 修復",
       "askAiToFix": "讓 AI 修復",
-      "rerunFailed": "重新執行失敗的檢查"
+      "rerunFailed": "重新執行失敗的檢查",
+      "commentsSubtitleUnresolvedMr": "!{{number}} · {{count}} 未解決",
+      "commentsSubtitleAllMr": "!{{number}} · 全部 {{count}}",
+      "commentOnMr": "對 !{{number}} 發表評論…"
     },
     "reviewersSheet": {
       "approvals_one": "{{count}} 個核准",
@@ -2261,7 +2303,8 @@
     "emptyState": {
       "commitsReady_one": "{{branch}} 上有 {{count}} 個提交可以合併到 {{base}}。",
       "commitsReady_other": "{{branch}} 上有 {{count}} 個提交可以合併到 {{base}}。",
-      "title": "尚無 PR"
+      "title": "尚無 PR",
+      "titleMr": "尚無合併請求"
     },
     "gates": {
       "checksUnavailable": "檢查不可用",
@@ -2302,6 +2345,40 @@
     },
     "checkStatus": {
       "cancelled": "已取消"
+    },
+    "gitlabMergeState": {
+      "mergedHint": "此合併請求已合併",
+      "closedHint": "此合併請求已關閉",
+      "draftHint": "此合併請求仍為草稿",
+      "conflictsHint": "GitLab 回報合併衝突",
+      "approvalRequiredHint": "GitLab 要求核准後此 MR 才能合併",
+      "changesRequestedHint": "審查者要求修改此合併請求",
+      "unresolvedThreadsLabel": "未解決的討論串",
+      "unresolvedThreadsHint": "GitLab 要求在合併前解決未解決的討論",
+      "checksMustPassLabel": "檢查必須通過",
+      "checksMustPassHint": "GitLab 要求管線成功後此 MR 才能合併",
+      "checksRunningHint": "管線仍在執行中",
+      "checkingHint": "GitLab 仍在計算此合併請求的狀態",
+      "blockedHint": "GitLab 回報此合併請求已封鎖",
+      "unreportedHint": "GitLab 尚未回報最終合併狀態",
+      "mergeableChecksFailedHint": "GitLab 表示此 MR 可合併，但部分管線工作失敗",
+      "mergeableChecksPendingHint": "GitLab 表示此 MR 可合併，但管線仍在等待中",
+      "mergeableHint": "GitLab 表示此 MR 可合併",
+      "mergeConfirmMessage": "這將把 !{{number}} 合併至其基礎分支。"
+    },
+    "gitlabActions": {
+      "reviewerIdMissing": "無法解析 GitLab 審查者使用者 ID。",
+      "autoMergeUnsupported": "GitLab 合併請求不支援自動合併。",
+      "markDraftUnsupported": "GitLab 合併請求不支援標記為草稿。",
+      "noRetryableJobs": "找不到可重試的失敗 GitLab 工作。",
+      "commentActionUnsupported": "GitLab 合併請求不支援此評論動作。"
+    },
+    "linkMrForm": {
+      "title": "連結現有合併請求",
+      "referencePlaceholder": "!123 或 https://gitlab.com/group/project/-/merge_requests/123",
+      "referenceLabel": "MR 編號或 GitLab URL",
+      "linkNumber": "連結 !{{number}}",
+      "linkButton": "連結合併請求"
     }
   },
   "workspace": {
@@ -3049,7 +3126,8 @@
     },
     "prActionsEngine": {
       "mergeFailed": "合併 PR 失敗。",
-      "refreshFailed": "無法重新整理提取要求。"
+      "refreshFailed": "無法重新整理提取要求。",
+      "refreshFailedMr": "重新整理合併請求失敗。"
     },
     "prAiTriageLaunch": {
       "promptNotSent": "代理程式已啟動，但提示詞未傳送。",
@@ -3304,6 +3382,8 @@
       "antigravitySystemNotSignedIn": "Antigravity 尚未登入，請在執行此聊天的電腦上執行 `agy` 登入，然後重新傳送訊息。",
       "antigravityAccountTypeUnsupported": "Antigravity 不支援所選的帳戶類型。請更新 Antigravity，或在「設定」中變更帳戶類型。",
       "antigravityCloudProjectMissing": "Google Agent Platform 需要 Google Cloud 專案。請執行 `gcloud config set project <id>`，或在「設定」中輸入專案。",
+      "antigravityApiKeyUnreadable": "無法在這台電腦上讀取為 Antigravity 儲存的 Gemini API 金鑰。請在「設定 → 帳戶 → Antigravity」中重新儲存。",
+      "antigravityApiKeyMissing": "尚未為 Antigravity 儲存 Gemini API 金鑰，也未設定 GEMINI_API_KEY。請在「設定 → 帳戶 → Antigravity」中新增金鑰。",
       "agentCommandNotSignedIn": "請在執行此聊天的電腦上使用 `{{loginCommand}}` 登入 {{agent}}。",
       "interactiveAgentNotSignedIn": "請在執行此聊天的電腦上啟動 `{{loginCommand}}` 並使用 `{{slashCommand}}` 登入 {{agent}}。",
       "agentNotSignedIn": "請登入 {{agent}}。",
@@ -3708,6 +3788,7 @@
       "terminalExplanation": "請在終端機中回答這個 OMP 問題。",
       "answerInTerminal": "在終端機中回答",
       "asks": "{{name}} 詢問",
+      "collapse": "收合",
       "queue": "{{position}} / {{total}}",
       "queueLabel": "{{total}} 個等待中，第 {{position}} 個",
       "stop": "停止"
@@ -3870,6 +3951,8 @@
       "compaction": "已壓縮上下文",
       "idleCompaction": "閒置時已壓縮上下文",
       "contextCleared": "上下文已清除",
+      "automaticSwitchMoved": "已切換至 {{account}}",
+      "automaticSwitchOnwardMoved": "{{from}} 未登入。已切換至 {{to}}",
       "plan": "計畫",
       "botCreated": "機器人已建立",
       "permissionDenied": "{{agent}} 拒絕了權限。查看詳細資訊。",
@@ -5102,7 +5185,8 @@
     },
     "hubTab": {
       "changes": "變更",
-      "pullRequest": "拉取請求"
+      "pullRequest": "拉取請求",
+      "mergeRequest": "合併請求"
     },
     "screenState": {
       "noBranch": "無分支"
@@ -6737,7 +6821,9 @@
       "updateToSee": "更新 {{host}} 上的 Orca 以查看其機器人。",
       "showMore": "再顯示 {{count}} 個",
       "showMoreBots_one": "再顯示 {{count}} 個機器人",
-      "showMoreBots_other": "再顯示 {{count}} 個機器人"
+      "showMoreBots_other": "再顯示 {{count}} 個機器人",
+      "paused": "已暫停",
+      "pausedSummary": "{{title}}，{{count}} 個機器人，{{attention}} 個需要您注意"
     },
     "chats": {
       "replying": "回覆中…",
@@ -6908,6 +6994,9 @@
         "workerFailed": "工作者已停止：",
         "workerFinished": "工作者已完成：",
         "noComments": "還沒有留言。",
+        "answeredSummary": "{{summary}} · {{count}} 個問題",
+        "expandAnsweredAsk": "顯示已回答的問題：{{summary}}",
+        "expandPreviousAsk": "顯示先前的問題：{{summary}}",
         "snoozed": "已延後此項目至 {{when}}",
         "snoozedBare": "已延後此項目",
         "unsnoozed": "已取消延後此項目",
@@ -6963,6 +7052,7 @@
         "links": "連結",
         "activity": "活動",
         "showEarlier": "顯示更早的內容",
+        "showEarlierCount": "顯示先前 {{count}} 個",
         "showLess": "收合",
         "showMore": "顯示更多",
         "placeOf": "第 {{index}} 個，共 {{total}} 個",
@@ -7057,7 +7147,8 @@
         "skipped": "已略過",
         "heldImagesLimit": "你的回答會作為一則留言送出，一則留言最多包含 {{max}} 張照片。請移除一些後再試一次。",
         "heldSkillsLimit": "你的回答會作為一則留言送出，一則留言最多包含 {{max}} 個技能。請移除一些後再試一次。",
-        "heldTextLimit": "你的回答會作為一則留言送出，一則留言最多 {{max}} 個字元。請縮短某則回答後再試一次。"
+        "heldTextLimit": "你的回答會作為一則留言送出，一則留言最多 {{max}} 個字元。請縮短某則回答後再試一次。",
+        "sending": "正在傳送…"
       },
       "readFailedClosedPage": "無法讀取更多已關閉的事項。",
       "skillLimit": "訊息未傳送。請最多選擇 {{limit}} 個技能檔案後再試一次。",
@@ -7074,6 +7165,7 @@
       "pairedAsk": "{{from}} 想傳訊息給 {{name}}",
       "connectorFix": "登入或修正",
       "questions": "{{count}} 個問題",
+      "questionWithCount": "{{question}} · {{count}} 個問題",
       "signInApps": "登入 {{count}} 個應用程式",
       "listSeparator": "、",
       "sent": "已傳送「{{answer}}」",
@@ -8231,7 +8323,8 @@
         "notInstalled": "你的任何存放庫中都尚未安裝 Orca 應用程式。",
         "handoffPick": "登入並選擇存放庫。",
         "signIn": "登入 GitHub",
-        "pickSubtitle": "選擇它可以使用的存放庫"
+        "pickSubtitle": "選擇它可以使用的存放庫",
+        "ipAllowList": "您的組織 IP 允許清單封鎖了 Orca。請在 GitHub 組織設定的 IP 允許清單中，開啟「為已安裝的 GitHub Apps 啟用 IP 允許清單設定」。"
       },
       "allRepositoriesShort": "所有存放庫",
       "ghSignedOut": {
@@ -8579,6 +8672,7 @@
       "keepEditing": "繼續編輯",
       "on": "開啟",
       "repeats": "重複",
+      "once": "一次",
       "moreActions": "更多動作",
       "noRunsYet": "尚無執行紀錄",
       "nextRunToday": "下次執行：今天 {{time}}",
@@ -8671,6 +8765,7 @@
         "unsupported": "所選自動化主機不支援此專案。"
       },
       "wslDistroStopped": "WSL 發行版 {{distro}} 已停止，因此這次排程執行沒有啟動它。請啟動該發行版或使用「立即執行」；它執行期間，之後的排程會照常進行。",
+      "wslBridgeOffline": "從 Windows 開啟的 {{distro}} 專案已離線。請將它們移到 {{distro}} 主機，或從 Orca 中移除。",
       "botsOff": "設定中已關閉機器人，因此 Orca 略過了這次執行。",
       "botsOffByTeam": "你的團隊已關閉機器人，因此 Orca 略過了此次執行。",
       "botMissing": "執行這個自動化的機器人已不存在。",
@@ -8721,7 +8816,8 @@
       "label": "事件",
       "editInChat": "在聊天中編輯",
       "editDraft": "變更自動化「{{name}}」：",
-      "addDraft": "變更自動化「{{name}}」，使其也在下列情況執行："
+      "addDraft": "變更自動化「{{name}}」，使其也在下列情況執行：",
+      "nextRun": "依事件執行"
     },
     "eventsWontFire": "只會依排程執行：需要 {{connectors}} 連接器",
     "wontFire": "不會執行：需要 {{connectors}} 連接器"
