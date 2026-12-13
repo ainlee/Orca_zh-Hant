@@ -805,6 +805,7 @@
       "deleteFailed": "無法刪除模型",
       "updateFailed": "無法更新聽寫設定",
       "cloudModelNeedsKey": "需要 OpenAI 金鑰",
+      "openAiCompatibleLabel": "OpenAI 相容",
       "inUseNeedsUpdate": "聽寫功能已在另一部裝置使用。{{update}}即可在兩部裝置上使用聽寫。",
       "connectionTooSlow": "連線速度過慢，無法進行語音聽寫。請在連線改善後重試。"
     },
@@ -1868,6 +1869,23 @@
       "viewedFile": "{{path}} 已檢視"
     },
     "native-chat": {
+      "botFold": {
+        "count": "{{count}} 則更新",
+        "memoryUpdated": "記憶已更新",
+        "toolAdded": "已新增工具",
+        "importDone": "匯入完成",
+        "ran": "已執行",
+        "automationCreated": "已建立自動化",
+        "automationUpdated": "已更新自動化",
+        "waitOver": "等待結束"
+      },
+      "botRequest": {
+        "asked": "已詢問",
+        "handedTo": "已交給"
+      },
+      "clientAsk": {
+        "pairedComputer": "已配對的電腦"
+      },
       "turnDiff": {
         "partial": "部分差異",
         "changed_one": "{{count}} 個已變更的檔案",
@@ -2762,6 +2780,7 @@
       "showMoreHint": "顯示完整訊息"
     },
     "queuedMessageCardRow": {
+      "automation": "自動化",
       "images_one": "{{count}} 張圖片",
       "images_other": "{{count}} 張圖片",
       "sendAgainHint": "再次傳送此訊息",
@@ -6542,7 +6561,12 @@
         "workingCount_other": "{{count}} 個執行中",
         "filterBot": "機器人",
         "needsYouCount": "{{count}} 個需要您處理",
-        "workingCount": "{{count}} 個執行中"
+        "workingCount": "{{count}} 個執行中",
+        "filterShow": "顯示來自以下位置的項目",
+        "filterEverywhere": "所有位置",
+        "allClearInGroup": "{{group}} 中暫無需要你的項目",
+        "showEverywhere": "顯示所有位置",
+        "sourceBotSettings": "機器人設定"
       },
       "closeThread": "關閉討論串",
       "closedThreads": "已關閉的討論串",
@@ -8296,6 +8320,8 @@
         "createBot": "建立機器人…",
         "contact": "讓它連線到 {{host}}",
         "files": "{{count}} 個檔案",
+        "files_one": "{{count}} 個檔案",
+        "files_other": "{{count}} 個檔案",
         "flagLine": "{{flag}}，第 {{line}} 行",
         "off": "關閉",
         "suggested": "建議 · {{when}}",
@@ -9138,7 +9164,7 @@
         "bar": {
           "tooltip": {
             "claudeNoUsageFromHost": "沒有來自 {{server}} 的用量資料",
-            "remoteOwnerNotConfigured": "{{server}} 上尚未設定",
+            "remoteOwnerNotConfigured": "尚未設定",
             "claudeUnknownOnHost": "無法從 {{server}} 取得 Claude 用量。可能尚未在該主機登入，或使用 API 金鑰計費。",
             "remoteOwnerSignInSavedHere": "登入資訊僅儲存在這台電腦上。",
             "f8b8dbed85": "用量不可用",
