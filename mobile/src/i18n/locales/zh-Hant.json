@@ -2025,13 +2025,21 @@
       "usage": {
         "description": "顯示這則對話的 Codex 帳號用量",
         "sharedAccount": "目前共用的帳號",
-        "failed": "無法載入 Codex 用量。請再試一次。",
+        "failed": "無法載入 {{provider}} 用量。請再試一次。",
         "codexVersion": "這個 Codex 版本不支援回報用量。請更新 Codex。",
         "apiKeyAuth": "使用 API 金鑰時無法取得 Codex 用量。請用 ChatGPT 帳號登入 Codex 以查看用量。",
-        "title": "Codex 用量",
-        "loading": "正在載入 Codex 用量…",
+        "title": "{{provider}} 用量",
+        "loading": "正在載入 {{provider}} 用量…",
         "account": "這則對話使用的帳號",
-        "retry": "重試"
+        "retry": "重試",
+        "noQuota": "無法取得此帳戶的配額。",
+        "claudeAccount": "Claude 帳戶",
+        "googleAccount": "已儲存的 Google 帳戶",
+        "customAuth": "API 金鑰或自訂端點",
+        "geminiKey": "Gemini API 金鑰",
+        "signedOut": "未登入",
+        "unknown": "帳戶無法使用",
+        "payPerUse": "按用量付費"
       },
       "workerDock": {
         "coordinator": "等待協調者",
@@ -2086,6 +2094,15 @@
         "role": {
           "generalPurpose": "一般用途"
         }
+      },
+      "botContext": {
+        "soul": "已套用更新後的靈魂",
+        "memory": "記憶已在此聊天之外被編輯"
+      },
+      "tidyUp": {
+        "changes_one": "{{count}} 項變更",
+        "changes_other": "{{count}} 項變更",
+        "tidiedMemory": "已整理記憶"
       }
     },
     "hostOfflineBanner": {
@@ -2974,6 +2991,7 @@
       "chat": "聊天",
       "cli": "CLI",
       "cliOnly": "僅 CLI",
+      "chatOnly": "僅限聊天",
       "saveChangesTo": "要儲存對 {{name}} 的變更嗎？",
       "saveChangesToNotes": "要儲存對 {{count}} 則筆記的變更嗎？",
       "editsOnPhone": "你的編輯內容只存在這支手機上。",
@@ -4025,7 +4043,9 @@
       "onAttach": "聊天附加時生效",
       "heldPickRefused": "{{picked}} 在此聊天中無法使用，已保留 {{kept}}。",
       "searchModels": "搜尋模型",
-      "noModelsMatch": "沒有符合「{{query}}」的模型"
+      "noModelsMatch": "沒有符合「{{query}}」的模型",
+      "agent": "代理",
+      "agentLabel": "代理，{{value}}"
     },
     "sessionOptionRows": {
       "defaultMarker": "預設",
@@ -4173,7 +4193,8 @@
       "googleVerificationHelp": "Google 驗證說明",
       "compactionTokens": "{{before}} → {{after}} 個 token",
       "compactionTokensBefore": "原 {{before}} 個 token",
-      "compactionTokensAfter": "現 {{after}} 個 token"
+      "compactionTokensAfter": "現 {{after}} 個 token",
+      "harnessSwitched": "已從 {{from}} 切換為 {{to}}"
     },
     "lookAroundOff": {
       "turnedOff_one": "環顧功能已關閉：最近 {{count}} 次環顧失敗。請到「設定」中重新開啟。",
@@ -5074,6 +5095,17 @@
       "runCommandTitle": "要執行命令嗎？",
       "approveActionTitle": "要核准此動作嗎？",
       "allowToolCallTitle": "要允許此工具呼叫嗎？"
+    },
+    "harnessSwitch": {
+      "pendingNextTurn": "下一則訊息將使用 {{agent}}",
+      "queuedMessageSwitchesTo": "佇列中的訊息會切換至 {{agent}}",
+      "currentAgent": "目前",
+      "pillLabelWithModel": "下一則訊息將切換至 {{agent}}，{{model}}",
+      "hostOutdated": "需要更新 {{host}} 上的 Orca 才能切換",
+      "hostUnsupported": "{{host}} 目前尚無法切換代理程式",
+      "serverUnsupported": "此伺服器目前尚無法切換代理程式",
+      "hostUnreachable": "無法連線至 {{host}}",
+      "loadFailed": "無法載入代理"
     }
   },
   "sourceControl": {
@@ -6615,6 +6647,7 @@
     "chatStartFailed": "無法開始聊天",
     "newHomeChat": {
       "action": "新的主聊天",
+      "sheetLabel": "主聊天",
       "hint": "重新開始",
       "title": "要開始新的主聊天嗎？",
       "description": "{{name}} 會保留靈魂和記憶，但不會保留這段對話。"
@@ -6698,6 +6731,8 @@
     "section": {
       "title": "機器人",
       "summary": "{{title}}，{{total}} 個機器人，{{attention}} 個需要你處理，{{unread}} 則未讀，{{working}} 個執行中",
+      "loadingStatus": "正在載入 bot…",
+      "loadingShort": "載入中…",
       "newBot": "新增機器人",
       "reorderTitle": "重新排序機器人",
       "reorder": "重新排序…"
@@ -6795,7 +6830,8 @@
       "stopValue": "停止 {{value0}}",
       "peerNeedsNewerOrca": "將其機器人加入群組需要更新的版本。",
       "stoppedBeforeReply": "在回覆前已停止",
-      "noReply": "結束時未回覆"
+      "noReply": "結束時未回覆",
+      "continuedInNextMessage": "已在你的下一則訊息中繼續"
     },
     "templates": {
       "title": "機器人範本",
@@ -7263,6 +7299,12 @@
     "list": {
       "updateOrcaOn": "更新 {{host}} 上的 Orca",
       "cantReach": "無法連線至 {{host}}。它上線後就會顯示機器人。",
+      "waitingFor": "正在等待 {{host}}…",
+      "notConnected": "{{host}} 未連線。請在您的電腦上檢查。",
+      "checkOnComputer": "在您的電腦上檢查 {{host}}。",
+      "wslStopped": "{{host}} 已停止。請在您的電腦上啟動。",
+      "wslUnavailable": "{{host}} 未連線。請在您的電腦上開啟。",
+      "discoveryFailed": "無法檢查伺服器。下拉以重試。",
       "noBotsYet": "尚無機器人。",
       "offline": "離線",
       "offEnd": "{{host}} 上的機器人已關閉。",
@@ -7998,8 +8040,12 @@
     "agentSwitch": {
       "title": "要將 {{name}} 切換到 {{agent}} 嗎？",
       "action": "切換到 {{agent}}",
-      "continueDescription": "{{name}} 的首頁對話將繼續使用 {{agent}}。{{agent}} 也會成為自動化、新的 Slack 執行緒、Look around、記憶維護與新的側邊對話的預設設定。",
-      "staysSame": "維持不變：此對話、記憶、技能、工具與項目。其他對話與 Slack 執行緒會保留其代理程式。"
+      "changesHeading": "變更內容",
+      "homeChatContinuesOn": "主聊天將繼續使用 {{agent}}",
+      "newChatsUse": "新聊天和自動化將使用 {{agent}}",
+      "staysSameHeading": "保持不變",
+      "keptItems": "主聊天紀錄、記憶、技能和工具",
+      "otherChatsKeep": "其他聊天保留各自原有的代理程式"
     },
     "tools": {
       "add": "新增工具",
@@ -9915,5 +9961,27 @@
     "claudeUnrenderableContent": "Claude 傳送了 Orca 目前還無法顯示的內容",
     "commandNotStarted": "命令尚未開始執行。",
     "piDialogTooLarge": "Pi 要求的對話方塊過大，或超過可同時開啟的對話方塊上限，因此 Orca 已將其取消。"
+  },
+  "workspaceRepos": {
+    "defaults": "專案預設值",
+    "load": "無法載入存放庫。建立時將使用專案預設值。",
+    "retry": "重試",
+    "title": "存放庫",
+    "baseLabel": "基底",
+    "base": "{{repo}} 的基底分支",
+    "default": "預設分支"
+  },
+  "taskReview": {
+    "repos": "存放庫",
+    "conflict": "衝突",
+    "new": "未追蹤",
+    "both": "已暫存 + 未暫存",
+    "staged": "已暫存",
+    "modified": "未暫存",
+    "noDiff": "無法預覽文字差異",
+    "retry": "重試",
+    "summary": "存放庫 {{repos}} · 變更 {{files}}",
+    "unavailable": "沒有可用的簽出",
+    "clean": "乾淨"
   }
 }
