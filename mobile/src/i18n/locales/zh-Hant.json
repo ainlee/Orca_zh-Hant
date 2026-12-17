@@ -33,6 +33,11 @@
         "remaining": "剩餘",
         "heading": "用量百分比",
         "description": "首頁與帳號中的用量列會顯示各項上限已使用或剩多少。儲存在這支手機上。"
+      },
+      "files": {
+        "compactFolders": "合併顯示資料夾",
+        "heading": "檔案",
+        "compactFoldersDescription": "將巢狀資料夾顯示在同一列，例如 src/main/kotlin。"
       }
     },
     "aboutScreen": {
@@ -219,7 +224,26 @@
         "yesterday": "昨天",
         "undoAction": "復原",
         "nothingToUndo": "沒有可復原的項目：那些行之後已變更。",
-        "empty": "尚無變更。"
+        "empty": "尚無變更。",
+        "tidied_one": "已整理 {{count}} 行",
+        "tidied_other": "已整理 {{count}} 行",
+        "keptOne": "保留了另一個聊天覆寫的一行",
+        "keptMany": "保留了其他聊天覆寫的 {{count}} 行",
+        "added": "已新增：{{fact}}",
+        "edited": "已編輯：{{fact}}",
+        "forgot": "已忘記：{{fact}}",
+        "addedMany": "已新增 {{count}} 行",
+        "forgotMany": "已忘記 {{count}} 行",
+        "changedMany": "已變更 {{count}} 行",
+        "secret": "{{author}} · 無法復原：其中包含機密",
+        "chat": "聊天「{{title}}」",
+        "aChat": "一則聊天",
+        "chatFrom": "{{chat}} · 來自 {{source}}",
+        "kept": "Orca · {{chat}} 已覆寫",
+        "owner": "你，在設定中",
+        "bot": "忘記 · 來自 {{chat}}",
+        "undo": "復原",
+        "tidyUp": "整理 · 復原會還原它對 MEMORY.md 的所有變更"
       },
       "githubStatus": {
         "notInstalled": "未安裝 Orca",
@@ -1001,6 +1025,7 @@
     },
     "activeAgents": {
       "heading": "使用中",
+      "nothingRunning": "沒有正在執行的項目",
       "seeAll": "檢視所有代理程式"
     },
     "bots": {
@@ -1267,6 +1292,10 @@
       "update": "Orca 需要 iOS {{version}} 以上版本。請在「設定」>「一般」>「軟體更新」中更新。",
       "cannotUpdate": "Orca 需要 iOS {{version}} 以上版本，但此裝置無法安裝。",
       "noUpdateOffered": "如果沒有顯示可用的更新，Orca 將無法在此裝置上執行。"
+    },
+    "shellTooOld": {
+      "title": "更新 Orca 以開啟此工作區",
+      "body": "此版本的應用程式無法開啟它下載的工作區。"
     }
   },
   "navigation": {
@@ -1437,7 +1466,8 @@
     },
     "agentSpinner": {
       "monitoring": "監控背景任務",
-      "unconfirmed": "無法確認"
+      "unconfirmed": "無法確認",
+      "sleeping": "休眠中"
     },
     "agentStateDot": {
       "monitoring": "監控背景任務",
@@ -2007,7 +2037,36 @@
       "slackMirror": {
         "retry": "重試",
         "switch": "將這則對話張貼到 Slack",
-        "delete": "從 Slack 刪除"
+        "delete": "從 Slack 刪除",
+        "channel": "同時張貼到 {{channel}} 討論串",
+        "detailChannel": "你的訊息與 {{bot}} 的回覆。{{channel}} 中的所有人都看得到。工具呼叫與工作者會留在 Orca 中。",
+        "detailExternal": "你的訊息與 {{bot}} 的回覆。{{channel}} 中的所有人都看得到，包括你工作區以外的人。工具呼叫與工作者會留在 Orca 中。",
+        "detailFallback": "以 {{bot}} 的身分並附上你的名字張貼。請在 Slack 中更新，才能以你的名字張貼。",
+        "detailOwnDm": "你的訊息與 {{bot}} 的回覆。只有你看得到此私訊。工具呼叫與工作者會留在 Orca 中。",
+        "detailRemoved": "{{bot}} 已從頻道中移除。",
+        "detailRemovedFrom": "{{bot}} 已從 {{channel}} 中移除。",
+        "detailSomeonesDm": "你的訊息與 {{bot}} 的回覆。此私訊中的對方會看到。工具呼叫與工作者會留在 Orca 中。",
+        "detailTheirDm": "你的訊息與 {{bot}} 的回覆。{{name}} 會在自己的私訊中看到。工具呼叫與工作者會留在 Orca 中。",
+        "detailThread": "你的訊息與 {{bot}} 的回覆。頻道中的所有人都看得到。工具呼叫與工作者會留在 Orca 中。",
+        "detailUnavailable": "此 Slack 討論串已被刪除，或其頻道已封存。",
+        "failed": "未張貼到 Slack",
+        "failedEmpty": "未張貼到 Slack · 沒有可張貼的內容",
+        "failedFile": "未張貼到 Slack · 檔案過大",
+        "failedTooLong": "未張貼到 Slack · 訊息過長",
+        "headingChannel": "{{channel}} 中的 Slack 討論串",
+        "headingDm": "Slack 私訊",
+        "headingThread": "Slack 討論串",
+        "off": "僅限 Orca",
+        "offNotInChannel": "僅限 Orca · 不在頻道中",
+        "offUnavailable": "僅限 Orca · 討論串無法使用",
+        "ownDm": "同時張貼到你與 {{bot}} 的私訊",
+        "posting": "正在張貼到 Slack…",
+        "shortChannel": "{{channel}} 討論串",
+        "shortDm": "Slack 私訊",
+        "shortThread": "Slack 討論串",
+        "someonesDm": "同時張貼到與 {{bot}} 的私訊",
+        "theirDm": "同時張貼到 {{name}} 與 {{bot}} 的私訊",
+        "thread": "同時張貼到 Slack 討論串"
       },
       "dismissDeliveryNotice": "關閉",
       "typedBy": {
@@ -2066,7 +2125,17 @@
         "model": "選擇模型",
         "effort": "選擇推理強度",
         "planSwitch": "切換到計畫模式",
-        "buildSwitch": "切換至建置模式"
+        "buildSwitch": "切換至建置模式",
+        "antigravityBoost": "呼叫 Boost 多代理程式編排器處理複雜任務",
+        "antigravityBrowser": "呼叫瀏覽器代理程式執行網頁任務",
+        "antigravityCompact": "立即壓縮對話（摘要歷史記錄以釋放上下文視窗）",
+        "antigravityGoal": "持續執行直至指定目標完全達成",
+        "antigravityGrillMe": "透過提問與我確認計畫",
+        "antigravityLearn": "回顧近期的成功或修正以整理成可重複使用的技能或規則",
+        "antigravityPlan": "執行任務前先仔細規劃",
+        "antigravitySchedule": "依定期排程或一次性計時器執行指令",
+        "antigravityTeamwork": "呼叫多代理程式團隊自主處理大型專案",
+        "antigravityUsage": "顯示工作階段 token 用量與帳戶配額"
       },
       "steer": {
         "notAnswered": "尚未回覆",
@@ -2678,7 +2747,8 @@
       "loading": "正在載入媒體…",
       "needsNewerOrca": "預覽媒體需要更新的版本。",
       "updateRequired": "請更新 Orca Mobile，以在此工作區播放媒體",
-      "unsupportedCodec": "無法播放此媒體檔案。此裝置可能不支援其編解碼器。"
+      "unsupportedCodec": "無法播放此媒體檔案。此裝置可能不支援其編解碼器。",
+      "changed": "檔案在下載期間已變更。請重試預覽"
     },
     "filePreviewBody": {
       "emptyFile": "空檔案",
@@ -4216,7 +4286,6 @@
       "durationMinutes": "{{minutes}} 分 {{seconds}} 秒",
       "durationHours": "{{hours}} 小時 {{minutes}} 分 {{seconds}} 秒",
       "result": "結果",
-      "exitCode": "結束碼 {{exitCode}}",
       "running": "執行中",
       "ran": "執行了",
       "reading": "正在讀取",
@@ -4243,7 +4312,8 @@
       "triedSearchWeb": "嘗試搜尋網頁",
       "task": "任務",
       "scheduling": "正在排程",
-      "scheduled": "已排程"
+      "scheduled": "已排程",
+      "opensDetails": "開啟詳情"
     },
     "nativeChatUserMessageFold": {
       "showLess": "收合",
@@ -4391,7 +4461,9 @@
       "photosAccessDenied": "請在「設定」中允許 Orca 加入照片",
       "imageTooLarge": "影像過大",
       "previousImage": "上一張圖片",
-      "nextImage": "下一張圖片"
+      "nextImage": "下一張圖片",
+      "imageLoading": "正在載入圖片",
+      "imageLoadFailed": "無法載入圖片"
     },
     "nativeChatVisual": {
       "defaultTitle": "視覺化",
@@ -4989,7 +5061,9 @@
     },
     "eventRow": {
       "running": "執行中",
-      "failed": "失敗"
+      "failed": "失敗",
+      "failedValue": "失敗",
+      "doneValue": "完成"
     },
     "workerApproval": {
       "allowFor": "要允許 {{worker}} 使用 {{tool}} 嗎？",
@@ -5047,7 +5121,8 @@
       "openOnComputer": "此檔案類型無法在手機上預覽。請在電腦上開啟 {{name}}。",
       "hostUpdateFeature": "附件預覽需要較新版本。",
       "loading": "正在載入附件…",
-      "markdownTruncated": "目前顯示前 {{loaded}}，共 {{total}}。點一下「原始內容」可查看其餘部分。"
+      "markdownTruncated": "目前顯示前 {{loaded}}，共 {{total}}。點一下「原始內容」可查看其餘部分。",
+      "changed": "附件在載入期間已變更。"
     },
     "agentSession": {
       "launchFailed": "無法開啟 {{agent}} 聊天。",
@@ -5106,6 +5181,46 @@
       "serverUnsupported": "此伺服器目前尚無法切換代理程式",
       "hostUnreachable": "無法連線至 {{host}}",
       "loadFailed": "無法載入代理"
+    },
+    "turnSummary": {
+      "fileEdited": "已編輯 1 個檔案",
+      "filesEdited": "已編輯 {{value0}} 個檔案",
+      "fileRead": "已讀取 1 個檔案",
+      "filesRead": "已讀取 {{value0}} 個檔案",
+      "search": "1 次搜尋",
+      "searches": "{{value0}} 次搜尋",
+      "folderListed": "已列出 1 個資料夾",
+      "foldersListed": "已列出 {{value0}} 個資料夾",
+      "command": "1 個命令",
+      "commands": "{{value0}} 個命令",
+      "webSearch": "1 次網路搜尋",
+      "webSearches": "{{value0}} 次網路搜尋",
+      "browserStep": "1 步瀏覽器操作",
+      "browserSteps": "{{value0}} 步瀏覽器操作",
+      "integrationCall": "1 次整合呼叫",
+      "integrationCalls": "{{value0}} 次整合呼叫",
+      "agent": "1 個代理程式",
+      "agents": "{{value0}} 個代理程式",
+      "planUpdated": "已更新計畫",
+      "tool": "1 個工具",
+      "tools": "{{value0}} 個工具",
+      "failed": "{{value0}} 項失敗"
+    },
+    "toolSheet": {
+      "failed": "失敗",
+      "done": "已完成",
+      "stopped": "已停止",
+      "exitCode": "結束碼 {{value0}}",
+      "copyFailed": "複製失敗",
+      "copyCommand": "複製命令",
+      "copyOutput": "複製輸出",
+      "command": "命令",
+      "output": "輸出",
+      "openFile": "開啟檔案",
+      "copyAnswer": "複製回答",
+      "headOnly": "僅顯示開頭部分。重新開啟以載入其餘內容。",
+      "asked": "要求",
+      "answer": "回答"
     }
   },
   "sourceControl": {
@@ -6831,7 +6946,11 @@
       "peerNeedsNewerOrca": "將其機器人加入群組需要更新的版本。",
       "stoppedBeforeReply": "在回覆前已停止",
       "noReply": "結束時未回覆",
-      "continuedInNextMessage": "已在你的下一則訊息中繼續"
+      "continuedInNextMessage": "已在你的下一則訊息中繼續",
+      "correctMention": "更正提及對象",
+      "unavailableBot": "無法使用的機器人",
+      "allBotsCount": "所有機器人 · {{count}}",
+      "mentionedCount": "已提及 {{count}} 個"
     },
     "templates": {
       "title": "機器人範本",
@@ -7365,7 +7484,8 @@
       "needsYouCount": "{{count}} 個需要你處理",
       "open": "開啟",
       "delete": "刪除聊天",
-      "noMessages": "尚無訊息"
+      "noMessages": "尚無訊息",
+      "kindConnector": "{{source}} 聊天"
     },
     "row": {
       "replyingIn": "在 {{place}} 中回覆",
@@ -7451,7 +7571,8 @@
         "needsYou": "僅需你處理",
         "label": "篩選項目",
         "clear": "清除篩選",
-        "clearAll": "清除篩選"
+        "clearAll": "清除篩選",
+        "owner": "擁有者"
       },
       "tab": "項目",
       "field": {
@@ -7496,7 +7617,9 @@
         "retry": "重試",
         "discard": "放棄",
         "mayHaveArrived": "可能已送達。",
-        "replyingTo": "回覆：{{question}}。前往該問題"
+        "replyingTo": "回覆：{{question}}。前往該問題",
+        "you": "你",
+        "anotherAgent": "另一個代理程式"
       },
       "comment": {
         "offline": "{{host}} 目前離線。你的留言已保留；待其重新上線後，即可再次留言。",
@@ -7629,7 +7752,11 @@
         "until": "已延後至 {{when}}",
         "pickTitle": "延後至",
         "pickDay": "要延後到哪一天？",
-        "pickHour": "在幾點？"
+        "pickHour": "在幾點？",
+        "later": "今天稍後",
+        "monday": "週一",
+        "week": "一週後",
+        "inHours": "{{count}} 小時後"
       },
       "readFailedTitle": "無法載入項目",
       "ask": {
@@ -8587,7 +8714,10 @@
         "moved": "此連結已在其他地方更新。請重新開啟分享機器人以查看。",
         "unavailable": "Orca Cloud 尚未接受機器人分享。",
         "avatarRefused": "Orca Cloud 拒絕了機器人的圖片。請選擇其他圖片後再試一次。",
-        "tooLarge": "這個機器人太大，無法分享。請排除部分記憶或技能後再試一次。"
+        "tooLarge": "這個機器人太大，無法分享。請排除部分記憶或技能後再試一次。",
+        "unreachable": "無法連線到 Orca Cloud。請檢查網路連線，然後重試。",
+        "newerSchema": "請更新 Orca 以開啟這個分享的機器人。",
+        "packageInvalid": "無法開啟這個分享的機器人。請向分享者索取新連結。"
       },
       "reconnect": "再次登入 Orca 以分享。",
       "flag": {
@@ -9001,6 +9131,7 @@
       "groupNameTaken": "{{name}} 已在這個群組中。成員需要不同的名稱，提及才不會混淆。",
       "groupPostFromHost": "要在包含其他電腦上機器人的群組中發文，請使用 {{host}}。",
       "groupPeerTooOld": "請更新 {{host}} 上的 Orca，才能把它的機器人加入群組。",
+      "groupRelayedWslHost": "另一台電腦的 WSL 主機上的機器人只能與同一主機上的機器人組成群組。",
       "attachmentUnreadable": "無法讀取 {{name}}。",
       "attachmentTooLarge": "{{name}} 超過 {{maxMb}} MB。",
       "attachmentUploading": "{{name}} 仍在上傳。",
