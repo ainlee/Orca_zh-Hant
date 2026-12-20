@@ -3180,7 +3180,9 @@
         "notSetUp": "尚未設定",
         "manage": "管理",
         "setUp": "設定",
-        "cloudSandboxesConnect": "雲端沙箱："
+        "cloudSandboxesConnect": "雲端沙箱：",
+        "saveFailed": "無法儲存提供者設定。請再試一次。",
+        "disconnectFailed": "無法中斷提供者連線。請再試一次。"
       },
       "env": {
         "keyPlaceholder": "ENV_NAME",
@@ -11422,7 +11424,6 @@
           "pairingQrError": "無法將此配對碼呈現為 QR Code。請改為將其複製到 Orca Mobile。",
           "pairingCodeReady": "配對碼已準備就緒",
           "copyPairingCode": "複製配對碼",
-          "diagnosticsCopied": "已複製診斷訊息",
           "diagnosticsCopyFailed": "無法複製診斷訊息",
           "5e2c7a1f84": "當您在手機上使用終端機時，Orca 會將其縮小以適合您的手機螢幕。當您關閉應用程式或切換離開時，此設定可控制終端機要保持手機尺寸（讓互動式 CLI 工具不會重新排版），還是調整回桌面尺寸。您隨時可以使用橫幅上的「還原」或「全部還原」來手動調整大小。",
           "codeRefreshesAutomatically": "配對碼會自動重新整理。複製的配對碼最多可使用 10 分鐘。",
@@ -17278,7 +17279,6 @@
             "c03d7c952f": "對方新增",
             "5b176fa431": "雙方都刪除",
             "31f6d46278": "未解決",
-            "2c417432b7": "已在本機解決",
             "f3a8b2c1d0e5": "請輸入 {{value0}} 標題。",
             "e2b7a1c0d9f4": "建立 {{value0}} 失敗",
             "hugeRepoIgnorePrompt": "此存放庫目前的變更過多。是否將「{{value0}}」新增到 .gitignore？",
@@ -18918,7 +18918,6 @@
           "4c8bd11c1a": "產生配對碼失敗",
           "4e1eb5d55c": "撤銷裝置失敗",
           "255372e6e8": "裝置已撤銷",
-          "diagnosticsCopied": "已複製診斷資訊",
           "diagnosticsCopyFailed": "無法複製診斷資訊"
         },
         "MobilePageToolbar": {
@@ -26932,10 +26931,11 @@
       "pane": {
         "CloseTerminalDialog": {
           "stopChatAgentTitle": "要停止此聊天中的代理程式嗎？",
+          "stopNamedChatAgentTitle": "要停止此聊天中的 {{agent}} 嗎？",
           "stopAgentInWorkspaceTitle": "要停止「{{name}}」中的代理程式嗎？",
+          "stopNamedAgentInWorkspaceTitle": "要停止「{{name}}」中的 {{agent}} 嗎？",
           "stopRunningCommandTitle": "要停止執行中的指令嗎？",
-          "agentWorkStops": "目前的工作會停止，且不會繼續。",
-          "stopAgentSentence": "停止代理程式",
+          "stop": "停止",
           "stopAndClose": "停止並關閉"
         }
       }
@@ -28096,7 +28096,6 @@
     "inputAriaLabel": "終端機輸入",
     "close": {
       "queuedTitle": "要停止這些分頁中的工作嗎？",
-      "queuedWarning": "關閉確認提示後，所有待處理的關閉要求都會一併生效。",
       "stopAll": "停止全部 {{total}} 個分頁",
       "chat": "聊天"
     },
@@ -29530,24 +29529,30 @@
     },
     "offline": {
       "title": "離線：在 {{distro}} 中從 Windows 開啟",
+      "driveTitle": "離線：透過 {{distro}} 開啟",
       "why": "Orca 不再從 Windows 開啟 WSL 專案。若要繼續使用，請將此專案移到 {{distro}} 主機，或將其從 Orca 中移除。你的檔案會保留在原處。",
+      "driveWhy": "Orca 不再透過 WSL 開啟 Windows 磁碟機上的專案。若要繼續使用，請在 {{drivePath}} 開啟此專案，或將其從 Orca 中移除。你的檔案會保留在原處。",
       "folderWhy": "Orca 不再從 Windows 開啟 WSL 資料夾。若要繼續使用這些資料夾工作區，請將它們移到 {{distro}} 主機，或從 Orca 中移除。你的檔案會留在原處。",
+      "folderDriveWhy": "Orca 不再透過 WSL 開啟 Windows 磁碟機上的資料夾。若要繼續使用，請在 {{drivePath}} 開啟這些資料夾工作區，或將其從 Orca 中移除。你的檔案會保留在原處。",
       "wsl1": "{{distro}} 使用 WSL 1，無法執行 Orca 主機。請先用 {{command}} 轉換，然後將此專案移到其主機，或將其從 Orca 中移除。",
       "copyCommand": "複製 {{command}}",
       "move": "移到 {{distro}} 主機…",
+      "openOnDrive": "在 {{drivePath}} 開啟…",
       "remove": "從 Orca 中移除…",
       "refusal": "從 Windows 開啟的 {{distro}} 專案已離線。請將它們移到 {{distro}} 主機，或從 Orca 中移除。",
+      "driveRefusal": "透過 {{distro}} 開啟的 Windows 磁碟機專案已離線。請在其 Windows 磁碟機路徑開啟，或從 Orca 中移除。",
       "folderRestartWhy": "WSL 主機已關閉。重新啟動 Orca 即可再次從 Windows 開啟這些資料夾工作區，或將其從 Orca 中移除。你的檔案會保留在原處。",
       "restartWhy": "WSL 主機已關閉。重新啟動 Orca 即可再次從 Windows 開啟此專案，或將其從 Orca 中移除。你的檔案會保留在原處。",
       "folderWsl1": "{{distro}} 使用 WSL 1，無法執行 Orca 主機。請先用 {{command}} 轉換，然後將這些資料夾工作區移到其主機，或將其從 Orca 中移除。",
       "folderPausedWhy": "Orca 不再從 Windows 開啟 WSL 資料夾，且移至 WSL 主機目前處於暫停狀態。你可以從 Orca 中移除這些資料夾工作區。你的檔案會保留在原處。",
+      "folderDrivePausedWhy": "Orca 不再透過 WSL 開啟 Windows 磁碟機上的資料夾，且在磁碟機路徑開啟目前處於暫停狀態。你可以從 Orca 中移除這些資料夾工作區。你的檔案會保留在原處。",
       "pausedWhy": "Orca 不再從 Windows 開啟 WSL 專案，且移至 WSL 主機目前處於暫停狀態。你可以從 Orca 中移除此專案。你的檔案會保留在原處。",
+      "drivePausedWhy": "Orca 不再透過 WSL 開啟 Windows 磁碟機上的專案，且在磁碟機路徑開啟目前處於暫停狀態。你可以從 Orca 中移除此專案。你的檔案會保留在原處。",
       "wayBack": "若要暫時從 Windows 開啟 WSL 專案，請在設定中關閉 WSL 主機，然後重新啟動 Orca。",
       "restart": "重新啟動 Orca",
-      "openSettings": "開啟 WSL 主機設定"
-    },
-    "undo": {
-      "spawnFenced": "此專案正在移回這部電腦；其終端機將在此處啟動。"
+      "openSettings": "開啟 WSL 主機設定",
+      "driveNoPathWhy": "Orca 不再透過 WSL 開啟 Windows 磁碟機上的專案，而此專案沒有 Orca 可以開啟的 Windows 磁碟機路徑。你可以將其從 Orca 中移除。你的檔案會保留在原處。",
+      "folderDriveNoPathWhy": "Orca 不再透過 WSL 開啟 Windows 磁碟機上的資料夾，而這些資料夾沒有 Orca 可以開啟的 Windows 磁碟機路徑。你可以從 Orca 中移除這些資料夾工作區。你的檔案會保留在原處。"
     }
   },
   "onboarding": {
@@ -30124,8 +30129,21 @@
       "notConvertible": "此專案不在此電腦的 Windows 驅動器上。",
       "differingState": "Orca 在此資料夾的 WSL 路徑與 {{drivePath}} 下分別儲存了不同的詳細資訊，因此未做任何變更。",
       "projectSplit": "此專案還包含一個不參與轉換的存放庫，因此未做任何變更。",
-      "wslWorktrees": "WSL Git 建立了這些工作區，且 Git for Windows 無法讀取：{{paths}}。請移除它們，或繼續透過 WSL 開啟此專案。"
-    }
+      "wslWorktrees": "WSL Git 建立了這些工作區，且 Git for Windows 無法讀取：{{paths}}。請移除它們，或繼續透過 WSL 開啟此專案。",
+      "mountsUnreadable": "Orca 無法讀取 {{distro}} 掛載的磁碟機，因此未做任何變更。請再試一次。"
+    },
+    "offline": {
+      "wslWorktrees": "WSL Git 在 Windows 磁碟機之外建立了這些工作區，Git for Windows 無法使用它們：{{paths}}。你可以從 Orca 中移除此專案。你的檔案會保留在原處。",
+      "projectSplit": "此專案還包含不在 Windows 磁碟機上的儲存庫，因此 Orca 無法在 {{drivePath}} 開啟它。你可以將其從 Orca 中移除。你的檔案會保留在原處。",
+      "mixed": "此專案的部分資料夾位於 WSL 內，而不在 Windows 磁碟機上，因此 Orca 無法在 {{drivePath}} 開啟它。你可以將其從 Orca 中移除。你的檔案會保留在原處。",
+      "notDriveMount": "在 {{distro}} 中，此資料夾不是從 {{drivePath}} 掛載的，因此 Orca 無法在那裡開啟它。你可以將其從 Orca 中移除。你的檔案會保留在原處。"
+    },
+    "worktreeLinks": "這些工作區由 WSL Git 建立：{{paths}}。轉換會讓它們指向 Windows 路徑，因此與 Git for Windows 建立的工作區一樣，WSL 終端機中的 git 將無法使用它們，並可能將其清除。",
+    "worktrees": {
+      "unreadable": "Orca 無法讀取這些工作區資料夾：{{paths}}。請確認其所在磁碟機可用，然後再試一次。",
+      "otherRepo": "這些工作區資料夾現在屬於另一個儲存庫：{{paths}}。請在 WSL 終端機中用 git 修正或移除它們，然後再試一次。"
+    },
+    "reviewWorktreeLinks": "Orca 會暫停此專案的終端機、重新啟動，並在 {{drivePath}} 重新開啟它。分頁、含歷史記錄的終端機、聊天和設定都會保留。"
   },
   "runtime": {
     "health": {
@@ -30372,15 +30390,13 @@
     "fewerModels": "較少模型",
     "moreModelsWithCount": "更多模型 ({{total}})",
     "select": "選擇代理程式",
-    "promptPlaceholder": "新增提示詞（選填）：/ 選擇技能，@ 選擇檔案",
-    "promptPlaceholderFilesOnly": "新增提示詞（選填）：@ 選擇檔案",
+    "launchPromptPlaceholder": "想讓 {{agent}} 做什麼？/ 選擇技能，@ 選擇檔案",
+    "launchPromptPlaceholderFilesOnly": "想讓 {{agent}} 做什麼？@ 選擇檔案",
     "agentNotInstalled": "{{agent}} 未安裝在這台電腦上。",
     "agentNotInstalledOnHost": "{{agent}} 未安裝在此主機上。",
     "installAgent": "安裝 {{agent}}",
     "chatTag": "（聊天）",
     "agents": "代理程式",
-    "openAsChat": "以聊天開啟",
-    "openAsTerminal": "以終端機開啟",
     "openIn": "開啟於",
     "surfaceChat": "聊天",
     "surfaceTerminal": "終端機"
@@ -30420,6 +30436,7 @@
       "watchTimedOut": "6 小時內未收到完成訊號，Orca 已停止監看此次執行。",
       "wslDistroStopped": "WSL 發行版 {{distro}} 已停止，因此這次排程執行沒有啟動它。請啟動該發行版或使用「立即執行」；它執行期間，之後的排程會照常進行。",
       "wslBridgeOffline": "從 Windows 開啟的 {{distro}} 專案已離線。請將它們移到 {{distro}} 主機，或從 Orca 中移除。",
+      "wslBridgeOfflineDrive": "透過 {{distro}} 開啟的 Windows 磁碟機專案已離線。請在其 Windows 磁碟機路徑開啟，或從 Orca 中移除。",
       "projectSetupState": {
         "notSetUp": "專案尚未在所選自動化主機上完成設定。",
         "settingUp": "專案仍在所選自動化主機上進行設定。",
@@ -34975,6 +34992,7 @@
       "add": "加入 bots 或群組聊天",
       "delete": "刪除資料夾",
       "keep": "要刪除「{{name}}」嗎？bots 和群組聊天會移回最上層，所有對話都會保留。",
+      "destination": "移至",
       "moveInto": "將所選項目移至「{{name}}」。",
       "moveCount": "將所選項目移至新資料夾（{{count}}）。",
       "explain": "資料夾只會整理這台裝置上的側邊欄。",
@@ -34982,6 +35000,7 @@
       "conflict": "此名稱已被使用。",
       "stale": "無法套用變更。請重新開啟資料夾後再試一次。",
       "moveSelected": "移動（{{count}}）",
+      "moveEmpty": "移動",
       "create": "建立資料夾",
       "noColor": "無顏色",
       "missing": "目標資料夾已不存在。",
@@ -34994,13 +35013,16 @@
       "formats": "PNG、JPEG 或 WebP，上限 10 MB",
       "local": "這台電腦",
       "find": "搜尋 bots 和群組聊天",
-      "noMatches": "沒有符合項目",
       "noMore": "沒有其他可用的 bots 或群組聊天。",
       "move": "移至資料夾",
       "up": "上移",
       "down": "下移",
       "one": "1 個需要你",
       "many": "{{count}} 個需要你",
+      "size_one": "{{count}} 個機器人",
+      "items_one": "{{count}} 項",
+      "items_other": "{{count}} 項",
+      "size_other": "{{count}} 個機器人",
       "options": "{{name}} 的選項",
       "newChat": "新增群組聊天",
       "createMenu": "新增 bot、群組聊天或資料夾",
