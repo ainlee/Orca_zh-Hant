@@ -400,6 +400,9 @@
       "botRemoved": "機器人已刪除",
       "botUnavailable": "無法載入機器人",
       "workspaceRemoved": "來源工作區已移除"
+    },
+    "threadsSplit": {
+      "resize": "調整討論串區域的高度"
     }
   },
   "app": {
@@ -1287,7 +1290,8 @@
         "gitBlameToggleDescription": "顯示游標所在列的作者與時間。點擊可開啟提交。",
         "antigravityToggleDescription": "顯示目前工作區的 Antigravity 訂閱用量。",
         "deepseekToggleDescription": "顯示 DeepSeek API 預付餘額。",
-        "copilotToggleDescription": "顯示你 GitHub Copilot CLI 帳號剩餘的 AI 點數。"
+        "copilotToggleDescription": "顯示你 GitHub Copilot CLI 帳號剩餘的 AI 點數。",
+        "mistralVibeToggleDescription": "來自 Vibe CLI 的每月預算。"
       },
       "menuBarIcon": {
         "description": "在 macOS 選單列中保留 Orca 捷徑和活動指示器。",
@@ -1923,8 +1927,7 @@
         "automation": "刪除自動化",
         "title": "確認",
         "running": "關閉執行中的聊天或終端機",
-        "chat": "刪除聊天",
-        "forcePush": "強制推送分支"
+        "chat": "刪除聊天"
       },
       "pages": {
         "folder": "工作區資料夾",
@@ -1969,8 +1972,7 @@
           "orcaUpdates": "Orca 更新",
           "aboutTitle": "關於",
           "nest": "巢狀",
-          "nonOrca": "非 Orca",
-          "force_push": "強制推送"
+          "nonOrca": "非 Orca"
         }
       },
       "cli": {
@@ -3359,7 +3361,8 @@
           "downloadTitle": "正在下載 Bun AOT 執行階段",
           "disableDesc": "Orca 將在重新啟動後切換回標準 Electron 輔助執行階段。",
           "readyDesc": "重新啟動 Orca 以使用編譯後的 Bun AOT 執行階段啟動背景輔助程式。",
-          "downloadDesc": "正在為您的機器擷取原生 Bun AOT 輔助二進位檔。可隨時取消以繼續使用標準執行階段。"
+          "downloadDesc": "正在為您的機器擷取原生 Bun AOT 輔助二進位檔。可隨時取消以繼續使用標準執行階段。",
+          "pausedTitle": "Bun AOT 執行環境已暫停"
         },
         "verifying": "正在驗證檢查碼…",
         "stalled": "下載停滯 — 已 {{seconds}} 秒未收到資料。",
@@ -3376,7 +3379,11 @@
           "memory": "memory",
           "performance": "performance",
           "startup": "startup"
-        }
+        },
+        "bundledCopy": "使用內建的原生 Bun AOT 執行環境執行背景輔助程式，加快啟動並減少記憶體用量。重新啟動後生效。關閉可切回 Electron。",
+        "killSwitched": "依遠端安全政策，已暫時停止使用 Bun AOT。Orca 會改用標準 Electron 執行環境。",
+        "disabledAfterFailure": "背景輔助程式啟動失敗，已在此版本中自動暫停使用 Bun AOT。請重新開啟此設定再試一次。",
+        "stayOnStandard": "繼續使用標準執行環境"
       },
       "slackQuestionCards": {
         "title": "Bots 的 Slack 提問卡片",
@@ -3388,6 +3395,10 @@
           "bots": "機器人",
           "items": "項目"
         }
+      },
+      "threadsView": {
+        "title": "討論串檢視",
+        "description": "在側邊欄顯示各工作區的代理程式對話。"
       }
     },
     "recoverServer": {
@@ -5118,7 +5129,6 @@
         "ba8e329d92": "取消標記已檢視",
         "3f79ffc8b7": "開啟 PR 詳情以檢視目前審查人。",
         "5c1c973855": "移除審查人",
-        "commentTooLarge": "評論過長，無法安全提交。",
         "timeline": {
           "someone": "某人",
           "activity": "活動",
@@ -5227,7 +5237,6 @@
         "3a051b8ade": "工作項目",
         "32f8bef818": "無日誌輸出。",
         "4168eb2c51": "解決",
-        "commentTooLarge": "評論過長，無法安全提交。",
         "gitlabActionFailed": "GitLab 操作失敗。",
         "approvalsRemainingOfRequired_one": "尚需 {{count}} 個核准，共需 {{required}} 個",
         "approvalsRemainingOfRequired_other": "共需 {{required}} 次核准，還差 {{count}} 次",
@@ -5258,8 +5267,7 @@
         "fa132c8aed": "新增評論失敗。",
         "ea21952aa3": "無法更新 Jira 議題。",
         "666cfdd835": "未知",
-        "ef21405c6d": "Jira 議題",
-        "commentTooLarge": "評論過長，無法安全提交。"
+        "ef21405c6d": "Jira 議題"
       },
       "Landing": {
         "f9eaa9e12d": "新增專案",
@@ -5381,7 +5389,6 @@
         "39883467f4": "Linear 議題",
         "fda549766e": "{{value0}} 發表評論",
         "d71cd3003e": "+ 負責人",
-        "commentTooLarge": "評論過長，無法安全提交。",
         "openAttachedWorkspace": "開啟關聯到議題的工作區",
         "openWorkspace": "開啟工作區",
         "moreWorkspaceActions": "更多議題工作區操作",
@@ -5607,7 +5614,6 @@
         "19628e058d": "無法新增審查評論。",
         "56ec6eafb7": "開啟 PR 詳情以檢視目前審查人。",
         "7f964a365a": "移除審查人",
-        "commentTooLarge": "評論過長，無法安全提交。",
         "checkActionRequiredHint": "需要在 GitHub 上手動操作（例如核准工作流程執行），才能進行合併。",
         "6b1d5ee3e4": "此檢查沒有可用的行內詳細資訊。",
         "e04c027d98": "載入檢查詳細資訊失敗。",
@@ -6319,8 +6325,7 @@
                 "c3e829b4d9": "儲存",
                 "463d030ae4": "刪除",
                 "8564f58542": "編輯",
-                "5f104bf855": "還沒有評論。",
-                "commentTooLarge": "評論過長，無法安全提交。"
+                "5f104bf855": "還沒有評論。"
               },
               "LabelsEditor": {
                 "34dd57d6c8": "載入中…",
@@ -7567,7 +7572,8 @@
             "claudeUseMultiKindTooltip_one": "會使用 {{count}} 次限制重設中的 1 次",
             "claudeUseMultiKindTooltip_other": "會使用 {{count}} 次限制重設中的 1 次",
             "claudeLimitResetsAvailable_one": "可使用 {{count}} 次限制重設",
-            "claudeLimitResetsAvailable_other": "可使用 {{count}} 次限制重設"
+            "claudeLimitResetsAvailable_other": "可使用 {{count}} 次限制重設",
+            "mistralVibeUsageMenu": "Mistral Vibe 用量"
           },
           "StatusBarUsageEmptyCta": {
             "828c764a79": "連結帳戶",
@@ -7801,7 +7807,13 @@
             },
             "rateLimitResetsAvailable_one": "{{count}} 個可用的速率限制重置",
             "rateLimitResetsAvailable_other": "可重設速率限制 {{count}} 次",
-            "remoteOwnerManagedByDesktop": "{{server}} 的帳戶由其主機桌面管理。"
+            "remoteOwnerManagedByDesktop": "{{server}} 的帳戶由其主機桌面管理。",
+            "mistralVibe": {
+              "refresh": {
+                "label": "執行 Vibe 以重新整理",
+                "message": "在執行 Orca 的電腦上於終端機執行 vibe，等待其啟動後再重試取得用量。"
+              }
+            }
           },
           "SshTargetStatusRow": {
             "sshHost": "SSH 主機"
@@ -12966,7 +12978,11 @@
                 "github": "github",
                 "aic": "ai 點數"
               }
-            }
+            },
+            "mistralVibeUsage": "Mistral Vibe 用量",
+            "mistralVibeUsageDescription": "在狀態列顯示 Mistral Vibe 的每月預算。",
+            "mistral": "mistral",
+            "vibe": "vibe"
           }
         },
         "auto": {
@@ -15084,7 +15100,11 @@
           "middleClickAriaLabel": "中鍵點選",
           "actionsLabelV2": "顯示操作",
           "openLinkLabel": "開啟連結",
-          "defaultBehaviorLabel": "使用預設行為"
+          "defaultBehaviorLabel": "使用預設行為",
+          "requireCmdClickForFilesLabel": "檔案需按住 ⌘ 點選",
+          "requireCtrlClickForFilesLabel": "檔案需按住 Ctrl 點選",
+          "plainClickNoneWebLinkHintMac": "終端機中的網頁連結也需要按住 ⌘ 點選。聊天中的網頁連結仍可直接點選開啟。",
+          "plainClickNoneWebLinkHintNonMac": "終端機中的網頁連結也需要按住 Ctrl 點選。聊天中的網頁連結仍可直接點選開啟。"
         },
         "PluginConsentDialog": {
           "reconsent": "權限、工作行程信任層級或指令內容自您上次審查此外掛以來已變更。在執行之前請再次審查。",
@@ -19641,7 +19661,6 @@
                 "agent": {
                   "setup": {
                     "state": {
-                      "35dea1ae12": "代理程式控制已就緒。",
                       "skillNotInstalled": "Orca CLI 技能尚未安裝。",
                       "c94ff11e91": "無法重新檢查設定狀態。"
                     }
@@ -20586,7 +20605,6 @@
             "2b3ce6d394": "取消",
             "e05063cfc1": "行 {{value0}}",
             "c845170b3b": "行 {{value0}}-{{value1}}",
-            "commentTooLarge": "評論過長，無法安全提交。",
             "f6c449191e": "為 AI 新增備註",
             "5fa4bfebaa": "新增備註",
             "5e9b3d0c2e": "新增..."
@@ -23871,7 +23889,8 @@
         "notSavedYet": "{{agent}} 尚未儲存此對話。請在它回覆後重試。",
         "terminalChanged": "執行 {{agent}} 的終端機在關閉前發生了變化，因此 Orca 沒有關閉它，請重試。",
         "terminalExitUnproven": "Orca 已關閉 {{agent}} 的終端機，但無法確認它已停止，因此沒有開啟聊天，請檢查主機連線，然後從工作階段歷史開啟此對話。",
-        "resumeFailed": "{{agent}} 無法在聊天中繼續，請檢查此終端機和主機連線，然後重試。"
+        "resumeFailed": "{{agent}} 無法在聊天中繼續，請檢查此終端機和主機連線，然後重試。",
+        "workerTaskOpen": "此終端機仍有進行中的背景任務。該任務結束後再試一次。"
       },
       "state": {
         "loading": {
@@ -25598,7 +25617,8 @@
           "botWorkActiveBlocker": "機器人工作進行中",
           "botWorkspaceSharedBlocker": "機器人仍需要",
           "botStorageUnverifiedBlocker": "無法驗證機器人狀態",
-          "openPrBlocker": "有開啟的 Pull Request"
+          "openPrBlocker": "有開啟的 Pull Request",
+          "wslStoppedBlocker": "WSL 發行版無法使用"
         },
         "confirm": {
           "title_one": "要刪除 {{count}} 個工作區嗎？",
@@ -25632,7 +25652,8 @@
           "mainCheckout": "無法刪除專案的主要簽出。",
           "uncommittedFiles_one": "{{count}} 個未提交的檔案",
           "uncommittedFiles_other": "{{count}} 個未提交的檔案",
-          "couldntCheck": "無法檢查變更"
+          "couldntCheck": "無法檢查變更",
+          "wslStopped": "WSL 發行版無法使用時，無法檢查其 Git 狀態。"
         },
         "group": {
           "nothingLocal": "無本機內容"
@@ -26130,6 +26151,8 @@
           },
           "saveFailed": "無法儲存 AI 整理設定。",
           "noAgent": "沒有可執行 AI 整理的代理程式，請在下方選擇一個。",
+          "defaultUnavailable": "預設代理程式無法使用，已保留目前的選擇。",
+          "missingCommand": "請輸入自訂命令或選擇其他代理程式。",
           "title": "整理",
           "label": "AI 整理",
           "description": "在文字插入前修正標點、數字與口頭更正，僅將文字傳送給 {{agent}}，絕不傳送音訊。",
@@ -27532,6 +27555,8 @@
       },
       "enableSourceControlAi": "請在「設定 -> Git」中啟用原始碼控制 AI。",
       "chooseBaseBranch": "產生前請先選擇基礎分支。",
+      "savedDraftRepo": "已為此存放庫儲存先前的草稿。",
+      "savedDraftGlobal": "已將先前的草稿儲存為全域預設值。",
       "savedCommitRecipeRepo": "已為此存放庫儲存提交訊息動作範本。",
       "savedCommitRecipeGlobal": "已將提交訊息動作範本儲存為全域預設值。",
       "savedReviewRecipeRepo": "已為此存放庫儲存託管審查動作範本。",
@@ -27701,11 +27726,6 @@
       "failedTitle": "有 {{count}} 個必要密鑰無法解析",
       "attentionTitle": "有 {{count}} 個必要密鑰需要處理",
       "configure": "設定"
-    },
-    "forcePushConfirm": {
-      "title": "強制推送",
-      "description": "這可能會覆寫 {{upstream}} 上其他人的提交。",
-      "descriptionRemote": "這可能會覆寫遠端上其他人的提交。"
     }
   },
   "agentsSidebarIntro": {
@@ -28584,6 +28604,27 @@
       "unsupportedSignIn": "僅 Google 登入會顯示用量",
       "oldAgy": "請更新 agy 以讀取此帳號的用量",
       "notReadInactive": "此帳號處於使用中狀態時更新"
+    },
+    "mistralVibe": {
+      "title": "Mistral Vibe",
+      "description": "使用與 vibe CLI 相同的登入方式，顯示您的每月 Vibe Code 預算。",
+      "docs": "Vibe CLI 文件",
+      "loading": "載入中…",
+      "signedIn": "已登入",
+      "disabled": "用量追蹤已關閉。啟用 Mistral Vibe 與其狀態列項目以查看用量。",
+      "notSignedIn": "尚未登入 Mistral Vibe",
+      "signInHint": "在主機上執行 vibe 並登入，或設定 MISTRAL_API_KEY，然後重新整理用量。",
+      "refresh": "重新整理用量",
+      "monthlyTitle": "每月預算已使用",
+      "resets": "重設時間：{{when}}",
+      "searchTitle": "Mistral Vibe 用量",
+      "searchDescription": "來自 vibe CLI 登入或 MISTRAL_API_KEY 的每月 Vibe Code 預算。",
+      "source": {
+        "env": "來自 MISTRAL_API_KEY 的 API 金鑰",
+        "dotenv": "來自 Vibe .env 檔案的 API 金鑰",
+        "keyring": "Vibe 儲存於系統金鑰圈的 API 金鑰",
+        "oidc": "Vibe 瀏覽器登入"
+      }
     }
   },
   "fileSearch": {
@@ -30049,6 +30090,7 @@
   "wslDriveProject": {
     "label": "Git",
     "converted": "Orca 會在 Windows 上為此專案執行 Git，終端機與代理程式仍在 {{distro}} 中執行。",
+    "convertedWslWorktrees": "這些工作區由 WSL Git 連結，Git for Windows 無法讀取：{{paths}}。選擇「修復」可讓它們改為指向 Windows 路徑：與專案位於同一磁碟機的工作區仍可在 WSL 終端機中用 git 使用，位於其他磁碟機的則之後只能用 Git for Windows。之後 WSL Git 自身的 worktree 清理可能會將它們刪除。或在 WSL 終端機中用 git worktree remove 移除其中一個。",
     "checkFailed": "Orca 無法檢查此專案。",
     "convertFailed": "Orca 無法切換 Git。",
     "description": "此專案位於 Windows 驅動器上，WSL 中的 Git 在此速度很慢，且會漏掉在 Windows 中所做的變更，請改用 Git for Windows；終端機與代理程式仍留在 {{distro}} 中。",
@@ -30135,6 +30177,7 @@
     "offline": {
       "wslWorktrees": "WSL Git 在 Windows 磁碟機之外建立了這些工作區，Git for Windows 無法使用它們：{{paths}}。你可以從 Orca 中移除此專案。你的檔案會保留在原處。",
       "projectSplit": "此專案還包含不在 Windows 磁碟機上的儲存庫，因此 Orca 無法在 {{drivePath}} 開啟它。你可以將其從 Orca 中移除。你的檔案會保留在原處。",
+      "projectSplitNamed": "Orca 無法在 {{drivePath}} 開啟整個專案。此專案還包含 {{paths}}，Orca 不會透過 {{distro}} 開啟它們。請先從 Orca 中移除列出的項目，即可在 {{drivePath}} 開啟其餘部分；或移除此專案。你的檔案會保留在原處。",
       "mixed": "此專案的部分資料夾位於 WSL 內，而不在 Windows 磁碟機上，因此 Orca 無法在 {{drivePath}} 開啟它。你可以將其從 Orca 中移除。你的檔案會保留在原處。",
       "notDriveMount": "在 {{distro}} 中，此資料夾不是從 {{drivePath}} 掛載的，因此 Orca 無法在那裡開啟它。你可以將其從 Orca 中移除。你的檔案會保留在原處。"
     },
@@ -32291,7 +32334,7 @@
       "continuedInNextMessage": "已在你的下一則訊息中繼續",
       "renameThreadNeedsHostUpdate": "請更新 {{host}} 上的 Orca，才能重新命名討論串。",
       "claimWindowFailed": "無法將此群組加入此視窗。",
-      "needsTwo": "請先建立至少兩個機器人，才能建立群組。"
+      "needsTwoBots": "群組至少需要兩個 bot。"
     },
     "google": {
       "turnOn": {
@@ -34135,7 +34178,6 @@
         "links": "連結",
         "showLess": "顯示較少",
         "showMore": "顯示更多",
-        "subWhere": "事項 {{number}} · {{chat}}",
         "showEarlier": "顯示更早",
         "next": "下一個項目",
         "previous": "上一個項目",
@@ -35995,7 +36037,59 @@
     "folderLinkUpdateRequired": "請先更新這台主機上的 Orca，才能連結資料夾專案。"
   },
   "forms": {
+    "commentLeadingWhitespace": "請移除留言開頭多餘的空格或空白行。",
+    "positiveInteger": "請輸入大於零的整數。",
     "required": "此欄位為必填。",
     "port": "請輸入 1 到 65535 之間的連接埠號碼。"
+  },
+  "threads": {
+    "untitled": "新討論串",
+    "error": "無法建立討論串",
+    "reopenError": "無法重新開啟討論串",
+    "new": "新討論串",
+    "title": "討論串",
+    "expand": "展開討論串",
+    "collapse": "收合討論串",
+    "reopen": "重新開啟討論串",
+    "markDone": "標示為已完成",
+    "delete": "刪除討論串",
+    "deleteTitle": "要刪除討論串「{{title}}」嗎？",
+    "deleteClosed": "這會從側邊欄移除討論串。已儲存的工作階段和工作區檔案會保留。",
+    "deleteOpen": "這會關閉窗格、停止執行中的代理程式，並從側邊欄移除討論串。已儲存的工作階段和工作區檔案會保留。",
+    "changed": "討論串已變更，請再試一次。",
+    "stopUnconfirmed": "無法確認代理程式是否已停止。請再次選擇「刪除對話」。",
+    "closeError": "無法關閉討論串。",
+    "deleteError": "無法刪除討論串。",
+    "doneError": "無法儲存討論串狀態。",
+    "closed": "已關閉",
+    "open": "已開啟",
+    "done": "已完成",
+    "location": "選擇新討論串的位置…",
+    "search": "搜尋工作區…",
+    "noMatch": "找不到相符的工作區",
+    "home": "首頁",
+    "currentLabel": "目前",
+    "noResume": "此終端機代理程式未提供可繼續的對話。",
+    "findOlder": "搜尋所有工作階段記錄？",
+    "findOlderDescription": "最近的結果中沒有這個對話。搜尋所在主機上的所有工作階段可能需要一些時間。",
+    "findAll": "搜尋所有工作階段",
+    "missing": "工作階段歷史中找不到此對話。",
+    "unavailable": "此工作區無法使用。請選擇其他工作區。",
+    "loading": "請等設定載入完成後再試一次。",
+    "host": "此主機無法使用首頁。請在已開啟的工作區中建立討論串。",
+    "homeError": "無法開啟首頁。",
+    "noAgent": "請在設定中選擇可用的預設代理程式，再建立討論串。",
+    "moved": "工作區的主機已變更，請再試一次。",
+    "display": "討論串顯示選項",
+    "projectBadge": "專案徽章",
+    "workspaceName": "工作區名稱",
+    "projectName": "專案名稱",
+    "agentIcon": "代理程式圖示",
+    "timestamp": "上次活動時間",
+    "status": "狀態指示器"
+  },
+  "repoBaseRefPicker": {
+    "wslDistroStopped": "WSL 發行版「{{distro}}」未在執行。",
+    "startAndRetry": "啟動並重試"
   }
 }

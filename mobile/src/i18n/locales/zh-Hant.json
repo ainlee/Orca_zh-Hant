@@ -1478,6 +1478,10 @@
       "reopenDetail": "此頁面尚不支援這台主機列出工作區的方式。",
       "loading": "正在載入工作區…"
     },
+    "serverHostHealth": {
+      "startOnComputer": "在電腦上啟動",
+      "openOnComputer": "在電腦上開啟"
+    },
     "desktopWslHostNotice": {
       "yourComputer": "你的電腦",
       "distroHost": "WSL 發行版 {{distro}}",
@@ -2863,7 +2867,6 @@
       "loadFolderFailed": "無法載入資料夾",
       "retryLoading": "重新嘗試載入 {{path}}",
       "openFolder": "開啟資料夾 {{name}}",
-      "fileUnavailable": "{{name}} 無法在行動版使用",
       "previewFile": "預覽檔案 {{name}}",
       "openAtLine": "開啟 {{name}} 的第 {{line}} 行",
       "showMore": "再顯示 {{rows}} 項",
@@ -3953,7 +3956,8 @@
       "tryAgain": "請再試一次。",
       "unavailable": "此電腦上無法使用 {{agent}} 聊天。",
       "uncheckable": "Orca 無法檢查此終端機中正在執行的內容。請再試一次。",
-      "unconfirmed": "Orca 無法確認聊天已開啟。再試一次前請檢查你的分頁。"
+      "unconfirmed": "Orca 無法確認聊天已開啟。再試一次前請檢查你的分頁。",
+      "workerTaskOpen": "此終端機仍有進行中的背景任務。該任務結束後再試一次。"
     },
     "textSizeSheet": {
       "chatTitle": "聊天文字",
@@ -9725,6 +9729,12 @@
             "deepseek": {
               "expired": {
                 "apiKey": "DeepSeek API 金鑰遭到拒絕。請在設定中更換。"
+              }
+            },
+            "mistralVibe": {
+              "refresh": {
+                "label": "執行 Vibe 以重新整理",
+                "message": "在執行 Orca 的電腦上於終端機執行 vibe，等待其啟動後再重試取得用量。"
               }
             }
           },
