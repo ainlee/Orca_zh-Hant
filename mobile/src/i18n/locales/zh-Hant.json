@@ -300,7 +300,10 @@
     },
     "waitingForHost": "正在等待主機…",
     "connectingToHost": "正在連線至主機…",
-    "loading": "載入中…"
+    "loading": "載入中…",
+    "listSeparator": "、",
+    "listAnd": "{{head}}和{{last}}",
+    "listOr": "{{head}}或{{last}}"
   },
   "host": {
     "edit": {
@@ -3852,7 +3855,8 @@
     },
     "nativeChatView": {
       "loading": "正在載入對話…",
-      "linkedMessageMissing": "找不到該訊息。"
+      "linkedMessageMissing": "找不到該訊息。",
+      "sendInRoom": "在群組聊天中傳送訊息。"
     },
     "contentState": {
       "connectingTo": "正在連線到 {{host}}…",
@@ -4058,7 +4062,8 @@
       "removeImage": "移除圖片",
       "uploadingFile": "正在上傳 {{name}}",
       "removeFile": "移除 {{name}}",
-      "uploadingImage": "正在上傳圖片"
+      "uploadingImage": "正在上傳圖片",
+      "imageNumber": "圖片 #{{number}}"
     },
     "useImageUpload": {
       "imageCountLimit": "每則訊息最多可加入 {{max}} 張圖片。請移除其他圖片，或將截圖分次傳送。",
@@ -4144,7 +4149,9 @@
       "waitingFor": "{{host}} 恢復連線後傳送",
       "waiting": "桌面端恢復連線後傳送",
       "behind": "等待中 — 前面的訊息需要處理",
-      "closed": "Orca 關閉前未傳送"
+      "closed": "Orca 關閉前未傳送",
+      "member": "在群組聊天中傳送此訊息。",
+      "unsent": "未傳送"
     },
     "sessionOptionPickers": {
       "workingAnnouncement": "代理程式正在執行。本回合結束後即可變更模型設定。",
@@ -4563,7 +4570,9 @@
     "diffCard": {
       "diffTruncated": "差異已截斷",
       "diffGap": "部分行未顯示",
-      "copyDiff": "複製差異"
+      "copyDiff": "複製差異",
+      "linesAdded": "新增行數",
+      "linesRemoved": "刪除行數"
     },
     "receipt": {
       "emptyAnswer": "回答內容為空",
@@ -6365,6 +6374,7 @@
       "creating": "建立中…",
       "runSetupAndCreate": "執行設定並建立",
       "skipSetupAndCreate": "略過設定並建立",
+      "loadApprovalsFailed": "無法載入目前的 orca.yaml 核准狀態。",
       "trustFailed": "無法將設定指令碼設為信任。"
     },
     "sparsePresetDraft": {
@@ -9944,7 +9954,7 @@
       "offlineSeenJustNow": "離線 · 剛剛在線",
       "seenAgo": "{{ago}}前在線",
       "seenJustNow": "剛剛在線",
-      "clear": "清除",
+      "clearAll": "全部清除",
       "idle": "閒置",
       "results": "結果",
       "needYouCount_one": "{{count}} 個需要你",
@@ -10324,7 +10334,14 @@
     "filteredTitle": "沒有符合這些篩選條件的工作區",
     "clearFilters": "清除篩選",
     "emptyBody": "建立工作區後會顯示在這裡。",
-    "search": "搜尋工作區"
+    "search": "搜尋工作區",
+    "simple": {
+      "children_one": "{{count}} 個子工作區",
+      "children_other": "{{count}} 個子工作區",
+      "more": "還有 {{count}} 個",
+      "pullRequest": "拉取請求 {{state}}",
+      "showFewer": "收合"
+    }
   },
   "crashReport": {
     "sent": "已傳送當機報告。",
@@ -10344,6 +10361,63 @@
       "screen": "破壞此畫面",
       "app": "讓應用程式崩潰",
       "native": "讓原生程式碼崩潰"
+    }
+  },
+  "account": {
+    "title": "帳戶",
+    "signIn": {
+      "title": "登入 Orca",
+      "apple": "使用 Apple 繼續",
+      "google": "使用 Google 繼續",
+      "github": "使用 GitHub 繼續",
+      "email": "使用電子郵件繼續",
+      "company": "使用公司 SSO 登入",
+      "companyRequired": "您的公司僅允許使用 SSO 登入。",
+      "unreachable": "無法連線到 Orca。請檢查您的網路連線。",
+      "failed": "無法登入。請再試一次。"
+    },
+    "delete": {
+      "confirmEmail": "輸入您的電子郵件以確認",
+      "title": "要刪除您的 Orca 帳戶嗎？",
+      "message": "這會永久刪除 {{email}} 及其雲端資料。您電腦上的專案與檔案會保留。",
+      "action": "刪除帳戶",
+      "manualTitle": "我們無法自動刪除此帳戶",
+      "manualMessage": "請寄信至 help@stably.ai，我們會協助刪除。",
+      "unnamedTeam": "一個團隊",
+      "ownerTitle": "您是 {{name}} 的擁有者",
+      "ownerMessage": "請將其他人設為擁有者並請對方移除您，或刪除團隊。",
+      "memberTitle": "您屬於 {{name}}",
+      "memberMessage": "請團隊管理員將您從團隊移除，然後再刪除您的帳戶。",
+      "startedTitle": "刪除已開始，但發生問題",
+      "startedMessage": "如需協助，請寄信至 help@stably.ai。",
+      "unsureTitle": "無法確認刪除結果",
+      "unsureMessage": "再試一次前，請先寄信至 help@stably.ai。",
+      "failedTitle": "無法刪除您的帳戶",
+      "failedMessage": "沒有任何變更。請再試一次，或寄信至 help@stably.ai。",
+      "failed": "無法刪除您的帳戶。沒有任何變更。請再試一次，或寄信至 help@stably.ai。"
+    },
+    "noComputer": {
+      "message": "在那裡以 {{email}} 登入，就會顯示在這裡。",
+      "title": "在您的電腦上\n開啟 Orca",
+      "scan": "改為掃描 QR 碼",
+      "waiting": "正在等待您的電腦"
+    },
+    "signOut": {
+      "title": "要登出 Orca 嗎？",
+      "message": "以 QR 碼配對的電腦仍會保留在這支手機上。",
+      "action": "登出"
+    },
+    "signedInAs": "已登入為",
+    "start": {
+      "scan": "掃描 QR 碼",
+      "or": "或",
+      "title": "您的代理程式，\n就在手機上",
+      "message": "在電腦上的 Orca 掃描代碼，或直接登入。"
+    },
+    "workEmail": {
+      "placeholder": "電子郵件",
+      "title": "輸入您的工作電子郵件",
+      "unknownCompany": "此電子郵件尚未設定公司登入。"
     }
   }
 }
