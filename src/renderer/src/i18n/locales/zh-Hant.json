@@ -148,6 +148,7 @@
       "fullPageView": "此頁面在側邊欄中沒有對應的列",
       "archived": "封存的工作區不會列在側邊欄中",
       "botsOff": "機器人已關閉，因此不會列出此機器人",
+      "projectsHidden": "請先顯示「專案」區塊，才能找到此工作區",
       "botHidden": "此機器人已暫停，並被機器人選項隱藏",
       "renameBotPage": "機器人或群組的頁面不是工作樹。若要重新命名，請使用其列選單中的「重新命名」。",
       "renameUnlisted": "此工作區目前未列在側邊欄中，因此無法在那裡重新命名。"
@@ -1132,6 +1133,27 @@
     "refreshingDetails": "正在重新整理檢查詳情…"
   },
   "settings": {
+    "sidebarSections": {
+      "title": "側邊欄區塊",
+      "hide": "隱藏此區塊",
+      "customize": "自訂側邊欄",
+      "open": "側邊欄設定",
+      "intro": {
+        "title": "打造你專屬的側邊欄",
+        "body": "只顯示你會用到的區塊：專案、Bots，或全新的討論串檢視。",
+        "notNow": "稍後再說",
+        "preview": "試試看",
+        "previewTitle": "選擇要顯示的區塊",
+        "previewBody": "切換開關時，側邊欄會立即更新。按「返回」即可復原變更。",
+        "failed": "無法儲存側邊欄設定。請再試一次。",
+        "laterTitle": "側邊欄維持原樣",
+        "laterDescription": "你可以隨時到「設定 › 外觀」顯示或隱藏區塊。",
+        "keptTitle": "側邊欄區塊設定已儲存",
+        "keptDescription": "你可以隨時到「設定 › 外觀」變更。"
+      },
+      "description": "至少要顯示一個區塊。",
+      "botsUnavailable": "Bots 已關閉。"
+    },
     "chat": {
       "permissionsAgentsLink": "設定 → 代理程式",
       "permissionsTitle": "新聊天的權限",
@@ -1928,7 +1950,8 @@
         "automation": "刪除自動化",
         "title": "確認",
         "running": "關閉執行中的聊天或終端機",
-        "chat": "刪除聊天"
+        "chat": "刪除聊天",
+        "phone": "移除手機"
       },
       "pages": {
         "folder": "工作區資料夾",
@@ -3407,10 +3430,6 @@
           "bots": "機器人",
           "items": "項目"
         }
-      },
-      "threadsView": {
-        "title": "討論串檢視",
-        "description": "在側邊欄顯示各工作區的代理程式對話。"
       }
     },
     "recoverServer": {
@@ -4702,6 +4721,11 @@
           "copilotNoWslSignIn": "在 WSL（{{distro}}）中找不到 GitHub Copilot CLI 的登入資訊：請在該環境中執行 `copilot login`。",
           "copilotUnexpectedUsageResponse": "GitHub Copilot 用量 API 傳回了非預期的回應。",
           "copilotCreditsNotReadYet": "已找到 Copilot CLI 登入資訊，但目前還無法讀取 AI 額度。請執行任一 Copilot CLI 指令，或使用 `gh auth login` 登入同一個帳戶。",
+          "copilotCachedGhSignedOut": "目前顯示 Copilot CLI 快取的用量。請使用 `gh auth login` 登入以重新整理。",
+          "copilotCachedGhMissing": "目前顯示 Copilot CLI 快取的用量。請安裝 GitHub CLI 並登入以重新整理。",
+          "copilotCachedGhMismatch": "目前顯示 @{{copilotLogin}} 的 Copilot CLI 快取用量。GitHub CLI 目前以 @{{ghLogin}} 身分登入。",
+          "copilotCachedRefreshFailed": "GitHub CLI 無法重新整理 Copilot CLI 快取的用量。",
+          "copilotCachedWslGhSetup": "目前顯示來自 WSL（{{distro}}）的 Copilot CLI 快取用量。請在 Windows 的 GitHub CLI 以 @{{login}} 身分登入以重新整理。",
           "grokRefreshCancelled": "已取消重新整理 Grok 用量。",
           "grokCapabilityCheckFailed": "Grok CLI 功能檢查失敗",
           "grokUsageTimedOut": "Grok 用量請求逾時",
@@ -6598,6 +6622,9 @@
       "worktree": {
         "creation": {
           "WorktreeCreationPanel": {
+            "openInTerminal": "正在終端機中開啟 {{agent}}",
+            "queueInChat": "等待時，可以先在聊天中排入訊息。",
+            "switchToChat": "切換到聊天",
             "dabd226118": "關閉",
             "34dd5ee38b": "重試",
             "ed2a664f8b": "無法建立工作樹",
@@ -7820,6 +7847,11 @@
             "rateLimitResetsAvailable_one": "{{count}} 個可用的速率限制重置",
             "rateLimitResetsAvailable_other": "可重設速率限制 {{count}} 次",
             "remoteOwnerManagedByDesktop": "{{server}} 的帳戶由其主機桌面管理。",
+            "copilot": {
+              "cached": {
+                "label": "快取的用量"
+              }
+            },
             "mistralVibe": {
               "refresh": {
                 "label": "執行 Vibe 以重新整理",
@@ -11433,8 +11465,6 @@
           "254a6d09e4": "已配對",
           "e778ecb209": "或將此配對碼貼上至手機應用程式中：",
           "310924ad2c": "使用 Orca 手機應用程式掃描此配對碼。每個配對碼都會建立一個唯一的裝置權杖。",
-          "870e1b5ca5": "撤銷裝置失敗",
-          "2e3dd0bc29": "裝置已撤銷",
           "711231348f": "複製配對碼失敗",
           "e3c427e020": "產生 QR Code 失敗",
           "d714614dbf": "重新整理網路介面失敗",
@@ -11464,7 +11494,9 @@
           "174f4a3c6d": "透過手機控制終端機和代理程式。",
           "682293cadf": "在左側邊欄頂部顯示 Orca Mobile 按鈕。",
           "d4f2b65f30": "在側邊欄中顯示 Orca Mobile 按鈕。",
-          "49089c92b3": "顯示 Orca Mobile 按鈕"
+          "49089c92b3": "顯示 Orca Mobile 按鈕",
+          "signInOutro": "，然後在下方登入或配對。",
+          "accountAccessNote": "已登入你帳戶的手機可以開啟這台電腦。"
         },
         "NotificationsPane": {
           "2772d2f257": "當觸發工作樹已經可見時跳過通知。",
@@ -18948,8 +18980,6 @@
           "6a66e38943": "複製配對碼失敗",
           "3c1f7168bb": "配對碼已複製",
           "4c8bd11c1a": "產生配對碼失敗",
-          "4e1eb5d55c": "撤銷裝置失敗",
-          "255372e6e8": "裝置已撤銷",
           "diagnosticsCopyFailed": "無法複製診斷資訊"
         },
         "MobilePageToolbar": {
@@ -19082,28 +19112,34 @@
           "dismiss": "關閉",
           "revokedTitle": "存取權已撤銷",
           "revokedOfferBody": "此配對連結已無法使用。",
-          "revokedDeviceBody": "{{deviceName}} 已中斷連線，且無法再連線。",
           "cliMobileTitle": "已建立行動裝置配對連結",
           "cliRuntimeTitle": "已建立遠端存取連結",
           "pairedMobileTitle": "手機已配對",
           "pairedRuntimeTitle": "遠端用戶端已配對",
-          "cliBadge": "CLI",
-          "localBadge": "這台電腦",
-          "relayBadge": "Relay",
           "cliBody": "從這台電腦的命令列建立。如果你未執行 <code>orca pair</code>，請撤銷它。",
-          "pairedLoopbackBody": "{{deviceName}} 從這台電腦連線。如果你未預期此連線，請撤銷存取權。",
-          "pairedPublicBody": "{{deviceName}} 從外部網路連線。如果你未預期此連線，請撤銷存取權。",
           "pairedRelayBody": "{{deviceName}} 透過 Orca Relay 連線。",
           "pairedLocalNetworkBody": "{{deviceName}} 在你的區域網路連線。",
           "revokeError": "無法撤銷存取權。請開啟設定檢視已連線的裝置。",
           "manage": "管理",
           "revoking": "撤銷中…",
           "revoke": "撤銷",
-          "publicBadge": "外部網路",
           "defaultDeviceName": "裝置",
-          "tailnetBadge": "Tailnet",
           "pairedTailnetBody": "{{deviceName}} 透過 Tailnet 連線。",
-          "okay": "好"
+          "okay": "好",
+          "accountPhoneBody": "{{deviceName}} 已使用你的 Orca 帳戶連線。",
+          "cliManageBody": "由這台電腦的命令列建立。如果你並未執行 <code>orca pair</code>，請選擇「管理」。",
+          "loopbackManageBody": "{{deviceName}} 已從這台電腦連線。如果這不是你預期的連線，請選擇「管理」。",
+          "publicManageBody": "{{deviceName}} 已從外部網路連線。如果這不是你預期的連線，請選擇「管理」。"
+        },
+        "phoneRemoval": {
+          "title": "要移除 {{deviceName}} 嗎？",
+          "description": "它會登出 Orca，且無法再開啟你的電腦。",
+          "remove": "移除",
+          "removedHere": "已從這台電腦移除",
+          "stillSignedIn": "Orca 尚無法將這支手機登出，因此它仍可開啟你的其他電腦。Orca 會繼續嘗試。",
+          "pairedDescription": "重新配對之前，它無法連線。",
+          "removed": "手機已移除",
+          "notRemoved": "無法移除手機"
         }
       },
       "gitlab": {
@@ -21342,9 +21378,6 @@
           "4c22bc9913": "外部自動化已刪除。",
           "3a4c476aa0": "無法重新執行自動化。",
           "a1bdb57008": "自動化執行排隊。",
-          "8a3226f172": "開啟設定",
-          "d2a01b0b6f": "您可以在「設定」中變更此設定。",
-          "690b94da54": "下次我們將跳過此確認。",
           "b11170a008": "無法儲存自動化。",
           "2a20596d6b": "自動化已儲存。",
           "244727e655": "自動化已更新。",
@@ -23467,6 +23500,7 @@
         "forkedFrom": "分支來源",
         "forkedFromUnknown": "分支來源：另一個聊天",
         "antigravityOutdated": "您的 Antigravity CLI 版本低於 1.5.15。當此對話進入閒置狀態時，背景子代理可能會被停止；已完成的背景命令可能要在您傳送下一則訊息後才會顯示。請執行 \"agy update\"，然後開始新的對話。",
+        "dshSandboxKept": "此聊天儲存時已開啟 DeepSeek Harness 沙箱，因此命令和檔案變更一開始都會在沙箱中執行。若使用「完整存取權」，Orca 會自動核准在沙箱外執行的請求。若不想使用沙箱，請開始新的聊天。",
         "antigravityUpdated": "Antigravity CLI 已更新。開始新對話即可使用新版本。",
         "orcaStopReboot": "{{machine}} 在此回覆進行期間重新啟動了。",
         "orcaStopRebootUnnamed": "遠端伺服器在此回覆進行期間重新啟動了。",
@@ -24228,6 +24262,22 @@
         "checks_one": "{{count}} 項檢查",
         "checks_other": "{{count}} 項檢查",
         "last-check": "最近一次目標檢查"
+      },
+      "piGoal": {
+        "label": "目標",
+        "statusLabel": "狀態",
+        "objectiveLabel": "目標",
+        "usageLabel": "用量",
+        "tokenUsage": "{{used}} / {{budget}} token",
+        "status": {
+          "active": "進行中",
+          "continuation": "繼續進行中",
+          "paused": "已暫停",
+          "resumed": "已恢復",
+          "cleared": "已清除",
+          "budgetLimited": "已達 token 上限",
+          "complete": "已達成"
+        }
       },
       "fileLinks": {
         "notFound": "未找到檔案：{{value0}}",
@@ -25845,7 +25895,13 @@
       },
       "paste": {
         "clipboardUnpastable": "無法貼上複製的檔案。請試著將它拖曳到終端機中。"
-      }
+      },
+      "draftRestored": "已在聊天中還原未傳送的草稿",
+      "draftChanged": "窗格或草稿已變更。請重新開啟選單後再試一次。",
+      "restoreDraft": "還原先前的聊天草稿",
+      "draftCopied": "已複製草稿文字和檔案參照",
+      "draftCopyFailed": "無法複製草稿",
+      "copyPreviousDraft": "複製先前的聊天草稿"
     },
     "settings": {
       "TerminalRendering": {
@@ -28029,7 +28085,11 @@
       "turnOffAndStop": "Turn off and stop server"
     },
     "paneMove": {
-      "failed": "無法將窗格移動到新分頁。"
+      "failed": "無法將窗格移動到新分頁。",
+      "pending": "正在移動窗格…輸入已暫停。",
+      "toTabFailed": "無法將窗格移動到此分頁。",
+      "unconfirmed": "Orca 無法確認窗格是否已移動。請先檢查分頁，再重試。",
+      "draftsUnavailable": "Orca 載入已儲存的聊天草稿後，才能移動此窗格。"
     },
     "claudeOldTerminalBanner": {
       "title": "此終端機是在 Orca 的 Claude 帳戶更新之前開啟的，因此這裡的 claude 使用系統預設的登入資訊。",
@@ -31322,7 +31382,8 @@
         "unreachable": "無法連線至 Orca Cloud。請檢查你的連線後再試。",
         "handOffExpired": "該交接已過期或已被使用。請再試一次。",
         "tripExpired": "Slack 未完成連線。可能有較新的登入流程取代了它。請重新開始。",
-        "wrongAccount": "此登入流程是從另一個 Orca 帳號發起的。請從目前這個帳號重新使用 Slack 登入。"
+        "wrongAccount": "此登入流程是從另一個 Orca 帳號發起的。請從目前這個帳號重新使用 Slack 登入。",
+        "orcaLimit": "Orca 目前無法在此 Slack 工作區加入更多 bot。你仍可只連接這一個。"
       },
       "howToAsk": "在頻道中提及 <code>@{{name}}</code>，或傳送私訊給它。",
       "handOff": {
@@ -31399,7 +31460,15 @@
       "connect": {
         "linked": "已連結 Slack。"
       },
-      "setupTitle": "設定 Slack"
+      "setupTitle": "設定 Slack",
+      "orca": {
+        "only": "只連接 {{name}}",
+        "already": "{{workspace}} 的 Slack 已有 Orca。請在 Slack 中按「允許」以加入 {{name}}。",
+        "waitingDetail": "請在 Slack 中完成設定。如果需要管理員核准 Orca，請在核准後返回此處。",
+        "continue": "在 Slack 中繼續",
+        "ownApproval": "Slack 要求單獨核准 {{name}}。",
+        "adding": "正在將 {{name}} 加入 Slack…"
+      }
     },
     "whoCanAsk": {
       "searching": "正在搜尋…",
@@ -31475,14 +31544,11 @@
     "workspaces": {
       "showMore": "再顯示 {{count}} 個工作區",
       "showFewer": "顯示較少",
-      "moreAgents_one": "再 {{count}} 個代理程式",
-      "moreAgents_other": "再 {{count}} 個代理程式",
       "hideBotWorkspaces": "隱藏機器人工作區",
       "hideBotWorkspacesAria": "只在機器人底下列出其建立或接手的工作區，不在所屬專案中列出",
       "madeBy": "由 {{name}} 建立",
       "botHeader": "機器人",
       "moveToProject": "移至專案",
-      "moreAgents": "再 {{count}} 個代理程式",
       "heading": "工作區 · {{total}}"
     },
     "connectorSetup": {
@@ -31533,6 +31599,7 @@
       "emptySubtitle": "任何事都能問 {{name}}。它會記住跨聊天的重要資訊。",
       "nothingToReport": "沒有可回報的事項",
       "mentionPaused": "已暫停",
+      "mentionUnreachable": "無法聯絡",
       "mentionPlaceholder": "盡情提問，輸入 @ 提及機器人或檔案，輸入 / 使用指令",
       "mentionLabel": "提及的機器人：{{name}}",
       "mentionMissing": "這個機器人已不存在；此訊息無法送達",
@@ -31590,7 +31657,8 @@
         "face": "產生圖片",
         "agent": "使用 {{agent}} 產生",
         "setupAgents": "設定 Codex、Grok 或 Antigravity 以產生圖片。",
-        "signInForPicture": "登入以產生圖片"
+        "signInForPicture": "登入以產生圖片",
+        "checking": "正在檢查…"
       }
     },
     "linear": {
@@ -33777,9 +33845,7 @@
     },
     "page": {
       "serverDownTitle": "無法連線到 {{host}}",
-      "serverReconnectingTitle": "正在重新連線到 {{host}}",
       "serverDownBody": "確認 Orca 正在 {{host}} 上執行，然後重新連線。",
-      "serverReconnectingBody": "與伺服器的連線已中斷。Orca 正在自動重試。",
       "serverReconnect": "重新連線"
     },
     "host": {
@@ -34262,6 +34328,13 @@
         "label": "搜尋項目",
         "placeholder": "搜尋項目…",
         "noMatches": "沒有與「{{query}}」符合的項目。"
+      },
+      "commentWait": {
+        "working": "正在處理…",
+        "busy": "正在完成其他工作…",
+        "compacting": "正在壓縮聊天…",
+        "starting": "正在啟動…",
+        "attention": "在聊天中等你回覆"
       }
     },
     "search": {
@@ -34398,6 +34471,7 @@
       "groupMentionUnavailable": "請先修正無法使用或有歧義的機器人提及，再傳送。",
       "groupReplierNotMember": "請在「聊天室回覆」中選擇一位目前的聊天室成員。",
       "groupMailNeverStarted": "這封郵件從未開始一輪對話。",
+      "groupRemoteCompact": "{{name}} 在 {{host}} 上執行，無法從這裡壓縮。",
       "groupRemoteUnreachable": "無法連線到 {{host}}。{{detail}}",
       "groupRemoteUnreachableRetry": "無法連線到 {{host}}。{{detail}} 重新發布即可重試。",
       "composioKeyCantCreateSessions": "此 Composio 金鑰無法建立工作階段。所需權限：{{permission}}。",
@@ -34892,7 +34966,9 @@
         "noMatchWithGroupsDetail": "這裡會顯示 {{name}} 所在的群組，以及它曾在 {{org}} 中見過的人員。",
         "outsidersWithGroups": "{{org}} 中不屬於 {{groups}} 的其他人會收到提示，說明只有擁有者或受邀人員可以提問。",
         "groupNoteOne": "{{groups}} 中的所有人都可以在該群組中 @ 提及 {{name}} 來提問，但無法私訊它或核准操作。",
-        "groupNoteMany": "{{groups}} 中的所有人都可以在這些群組中 @ 提及 {{name}} 來提問，但無法私訊它或核准操作。"
+        "groupNoteMany": "{{groups}} 中的所有人都可以在這些群組中 @ 提及 {{name}} 來提問，但無法私訊它或核准操作。",
+        "hearAppsFeishu": "要接收 {{names}} 的 @ 訊息，請在 <permissions>Feishu 權限設定</permissions>中開啟「獲取群組中其他機器人和用戶@當前機器人的消息」（Receive mentions from other bots and users）",
+        "hearAppsLark": "要接收 {{names}} 的 @ 訊息，請在 <permissions>Lark 權限設定</permissions>中開啟「獲取群組中其他機器人和用戶@當前機器人的消息」（Receive mentions from other bots and users）"
       },
       "connection": {
         "diagnosticsCopied": "已將診斷資訊複製到剪貼簿",
@@ -35416,8 +35492,14 @@
     "remindHelp": "有可用更新時提醒",
     "auto": "自動更新",
     "policy": "更新由團隊管理",
-    "invite": "自動更新代理程式 CLI？",
-    "keep": "保留提醒",
+    "defaultOn": "更快用上最新模型",
+    "defaultOnBody": "Orca 會在可行時安裝代理程式更新，否則會提醒你。",
+    "gotIt": "知道了",
+    "turnOff": "關閉自動更新",
+    "turnedOff": "自動更新已關閉",
+    "turnedOffBody": "你仍會收到更新提醒。",
+    "latestModel": "最新模型",
+    "newBadge": "新",
     "updating": "正在更新…",
     "tryAgain": "重試",
     "update": "更新",
@@ -36064,7 +36146,9 @@
     "expand": "展開討論串",
     "collapse": "收合討論串",
     "reopen": "重新開啟討論串",
-    "markDone": "標示為已完成",
+    "moveToDone": "移至「已完成」",
+    "finished": "代理程式已完成",
+    "finishedUnread": "代理程式已完成 · 未讀",
     "delete": "刪除討論串",
     "deleteTitle": "要刪除討論串「{{title}}」嗎？",
     "deleteClosed": "這會從側邊欄移除討論串。已儲存的工作階段和工作區檔案會保留。",
@@ -36104,5 +36188,29 @@
   "repoBaseRefPicker": {
     "wslDistroStopped": "WSL 發行版「{{distro}}」未在執行。",
     "startAndRetry": "啟動並重試"
+  },
+  "agentHooks": {
+    "removeFailedTitle": "無法移除 {{agent}} 的 CLI 鉤子",
+    "removeFailedTitleCount": "無法移除 {{n}} 個代理程式的 CLI 鉤子",
+    "tryAgain": "重試",
+    "copyPath": "複製路徑",
+    "copyPaths": "複製路徑",
+    "liveStatusFailedTitle": "無法為 {{agent}} 開啟即時狀態",
+    "liveStatusFailedTitleCount": "無法為 {{n}} 個代理程式開啟即時狀態",
+    "liveStatusFailedBody": "請修正 <file>{{agent}} 設定檔</file>中的語法錯誤，然後再試一次。",
+    "liveStatusFailedBodyMany": "請修正其<file>設定檔</file>中的語法錯誤，然後再試一次。",
+    "failedPermission": "Orca 沒有權限變更 <file>{{agent}} 設定檔</file>。",
+    "failedPermissionMany": "Orca 沒有權限變更其<file>設定檔</file>。",
+    "failedRead": "Orca 無法讀取 <file>{{agent}} 設定檔</file>。",
+    "failedReadMany": "Orca 無法讀取其<file>設定檔</file>。",
+    "failedDiskFull": "你的磁碟已滿。",
+    "failedNotFound": "Orca 在這台電腦上找不到 {{agent}}。",
+    "failedVersion": "此版本的 {{agent}} 不支援即時狀態。",
+    "failedSave": "Orca 無法儲存你的設定。",
+    "noticeTitle": "代理程式即時狀態已開啟",
+    "noticeBody": "Orca 已設定 CLI 鉤子，讓你查看代理程式何時正在工作、等待你的輸入或已完成。",
+    "noticeSettingsLink": "設定 › 代理程式",
+    "turnOff": "關閉",
+    "gotIt": "知道了"
   }
 }
