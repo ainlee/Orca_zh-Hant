@@ -380,6 +380,7 @@
       "serverUpdateAnyway": "仍要更新 {{server}} 嗎？",
       "updateAnyway": "仍要更新",
       "notNow": "暫時不要",
+      "updateAnywayLegacyChats": "目前的聊天和終端機可以繼續執行。此伺服器版本較舊，更新期間傳送的訊息可能無法送達。請等更新完成後再傳送新訊息。",
       "updateAnywayUncounted": "Orca 無法計算此主機上的終端機數量。僅在該處沒有終端機守護程式執行時才會繼續更新，且 Orca 伺服器自行啟動的任何終端機都會結束。",
       "updateAnywayCounted": "此主機上有終端機正在執行。更新期間會持續執行，Orca 伺服器重新啟動後，終端機窗格會重新連線。",
       "serverUpdatedTo": "{{server}} 已更新至 {{version}}",
@@ -897,7 +898,12 @@
       "cloudModelNeedsKey": "需要 OpenAI 金鑰",
       "openAiCompatibleLabel": "OpenAI 相容",
       "inUseNeedsUpdate": "聽寫功能已在另一部裝置使用。{{update}}即可在兩部裝置上使用聽寫。",
-      "connectionTooSlow": "連線速度過慢，無法進行語音聽寫。請在連線改善後重試。"
+      "connectionTooSlow": "連線速度過慢，無法進行語音聽寫。請在連線改善後重試。",
+      "modelInUse": "此語音模型目前忙碌中。請稍候再試。",
+      "modelNotDownloadable": "無法下載此語音模型。",
+      "modelUnknown": "此語音模型已無法使用。",
+      "modelNotDeletable": "無法刪除此語音模型。",
+      "dictationUnavailable": "語音聽寫目前無法使用。"
     },
     "controls": {
       "start": "聽寫",
@@ -2026,7 +2032,11 @@
         "ran": "已執行",
         "automationCreated": "已建立自動化",
         "automationUpdated": "已更新自動化",
-        "waitOver": "等待結束"
+        "waitOver": "等待結束",
+        "ranTimes": "已執行 {{count}} 次",
+        "didNotFinish": "{{count}} 次未完成",
+        "messages": "{{count}} 則訊息",
+        "since": "自 {{time}} 起"
       },
       "botRequest": {
         "asked": "已詢問",
@@ -2089,10 +2099,12 @@
         "noAccess": "無存取權",
         "earlierMessages_one": "這個討論串中較早的 {{count}} 則訊息",
         "earlierMessages_other": "這個討論串中較早的 {{count}} 則訊息",
-        "via": "{{name}}（透過 {{bot}}）"
+        "via": "{{name}}（透過 {{bot}}）",
+        "itemPlace": "{{source}} {{place}}",
+        "captionPlace": "透過 {{place}}",
+        "caption": "{{name}}（透過 {{place}}）"
       },
       "slackMirror": {
-        "retry": "重試",
         "switch": "將這則對話張貼到 Slack",
         "delete": "從 Slack 刪除",
         "channel": "同時張貼到 {{channel}} 討論串",
@@ -2123,7 +2135,11 @@
         "shortThread": "Slack 討論串",
         "someonesDm": "同時張貼到與 {{bot}} 的私訊",
         "theirDm": "同時張貼到 {{name}} 與 {{bot}} 的私訊",
-        "thread": "同時張貼到 Slack 討論串"
+        "thread": "同時張貼到 Slack 討論串",
+        "copyText": "複製文字",
+        "reasonEmpty": "沒有可張貼的內容。",
+        "reasonTooLong": "訊息過長，無法張貼到 Slack。",
+        "reasonFile": "檔案過大，無法張貼到 Slack。"
       },
       "dismissDeliveryNotice": "關閉",
       "typedBy": {
@@ -2224,6 +2240,17 @@
       },
       "usageLimitActions": {
         "statusUnknown": "重設時間未知。"
+      },
+      "botRuns": {
+        "today": "今天",
+        "yesterday": "昨天",
+        "didNotFinish": "未完成",
+        "finished": "已完成",
+        "runs": "執行記錄",
+        "since": "自 {{time}} 起執行了 {{count}} 次",
+        "all": "全部",
+        "count_one": "{{count}} 次執行",
+        "count_other": "{{count}} 次執行"
       }
     },
     "hostOfflineBanner": {
@@ -4288,7 +4315,8 @@
       "temporaryErrorWithHttpStatusRetryingIn": "暫時性錯誤 · {{duration}} 後重試（HTTP {{httpStatus}}）",
       "temporaryErrorWithHttpStatusRetryingAttempts": "暫時性錯誤 · 正在重試（{{attempt}}/{{maxAttempts}}）（HTTP {{httpStatus}}）",
       "temporaryErrorWithHttpStatusRetrying": "暫時性錯誤 · 正在重試（HTTP {{httpStatus}}）",
-      "waitingForYou": "等待你處理"
+      "waitingForYou": "等待你處理",
+      "retryWithAttemptNumber": "{{label}}（#{{attempt}}）"
     },
     "message": {
       "copyMessage": "複製訊息",
@@ -4316,6 +4344,8 @@
       "permissionDenied": "{{agent}} 拒絕了權限。查看詳細資訊。",
       "safetyReviewApproved": "{{agent}} 已核准此操作。查看詳細資訊。",
       "safetyReview": "{{agent}} 回報了安全審查警告。查看詳細資訊。",
+      "configurationWarning": "{{agent}} 設定警告。查看詳細資訊。",
+      "deprecationNotice": "{{agent}} 棄用通知。查看詳細資訊。",
       "autoReviewDenied": "{{agent}} 的自動審查已拒絕：{{action}}",
       "truncatedResponse": "供應商回應已截斷（原始大小：{{bytes}} 位元組）。",
       "accountSwitch": "正在使用 {{from}} 完成此回合。你的下一則訊息將使用 {{to}}。",
@@ -4343,8 +4373,7 @@
       "harnessSwitched": "已從 {{from}} 切換為 {{to}}",
       "changedFromCli": "已從命令列變更 · {{when}}",
       "changedInChat": "已在此聊天中變更 · {{when}}",
-      "changedAt": "已變更 · {{when}}",
-      "opensDetails": "顯示完整通知"
+      "changedAt": "已變更 · {{when}}"
     },
     "lookAroundOff": {
       "turnedOff_one": "環顧功能已關閉：最近 {{count}} 次環顧失敗。請到「設定」中重新開啟。",
@@ -4541,12 +4570,19 @@
       "metaResets": "{{time}} 重設",
       "metaLimitedAccount": "{{account}} · {{time}}",
       "autoContinue": "自動繼續",
-      "autoContinueAt": "於 {{time}} 自動繼續",
       "autoContinueFailed": "無法變更自動繼續設定。請再試一次。",
       "providerAccounts": "{{agent}} 帳戶",
       "providerAccountsNote": "這會變更此電腦上所有 {{agent}} 聊天使用的帳戶。",
       "accountOutUntil": "已用完，{{time}} 恢復",
-      "accountPercentUsed": "已用 {{value}}%"
+      "accountPercentUsed": "已用 {{value}}%",
+      "continuesAt": "將於 {{time}} 繼續",
+      "continueAt": "於 {{time}} 繼續",
+      "continueOnReset": "重設後繼續",
+      "sessionReached": "已達工作階段上限",
+      "weeklyReached": "已達每週上限",
+      "weeklyModelReached": "已達模型每週上限",
+      "creditsReached": "已達額外用量上限",
+      "limitReached": "已達用量上限"
     },
     "composerPlaceholder": {
       "waitingForTerminal": "等待終端機…"
@@ -4946,64 +4982,37 @@
         "openMemory": "開啟記憶"
       },
       "google": {
-        "ended": "Google 設定已結束。",
         "receipt": {
-          "change": "變更",
-          "dismissed": "✓ 已關閉",
-          "imported": "✓ 你已新增團隊的檔案",
-          "chose": "✓ 你選擇了 {{what}}",
-          "signedInAs": "✓ 已使用 {{email}} 登入",
-          "signedIn": "✓ 已登入",
-          "done": "✓ 完成",
-          "takeOver": "✓ 接下來由 {{bot}} 接手",
-          "stopped": "設定已停止"
+          "change": "變更"
         },
-        "heading": "連線 Google",
         "path": {
           "title": "要如何設定？",
-          "why": "你建立自己的 Google 應用程式，因此登入資訊會留在你的電腦上。",
           "doIt": "幫我處理",
           "guideHere": "在這裡引導我",
           "guideBrowser": "在瀏覽器中引導我",
           "doItNote": "{{bot}} 會逐步按完流程",
-          "guideHereNote": "由你在 Orca 中按一下",
-          "guideBrowserNote": "由你在瀏覽器中按一下"
+          "stays": "你的登入資訊會留在你的電腦上。",
+          "guideHereHow": "你在 Orca 中點按",
+          "guideBrowserHow": "你點按，這裡會一步一步帶你操作"
         },
-        "notNow": "暫不",
         "progress": {
           "heading": "正在設定 Google",
-          "done": "已完成",
-          "waiting": "等待你處理",
-          "working": "工作中",
-          "stopped": "已停止",
-          "doneCount": "已完成 {{count}} 個步驟",
-          "more": "+ 另外 {{count}} 個步驟"
-        },
-        "account": {
-          "title": "我該使用哪個 Google 帳號？",
-          "personal": "個人帳號",
-          "work": "工作帳號",
-          "note": "所有 Google Cloud 頁面都會以你選擇的帳號開啟。"
-        },
-        "services": {
-          "title": "我該使用哪些 Google 服務？",
-          "note": "有了其中任何一項，我就能依姓名找到人。你之後可以再新增更多。"
+          "waiting": "等待你處理"
         },
         "continue": "繼續",
         "connect": {
-          "titleAccount": "登入以連線 {{email}}",
-          "title": "登入以連線",
-          "onComputer": "請在你電腦上的 Orca 中登入 Google。",
-          "signIn": "登入 Google"
+          "signIn": "登入 Google",
+          "inOrca": "在你電腦上的 Orca 中",
+          "whichAccount": "{{bot}} 應該使用哪個帳號？",
+          "signedInAs": "你已使用 {{email}} 登入。",
+          "orOnComputer": "若要使用 {{email}}，請在你的電腦上登入。",
+          "finish": "登入以完成"
         },
-        "movedDown": "已往下繼續。",
         "connected": {
-          "heading": "Google 已連線",
-          "canUse": "{{bot}} 可以使用 {{services}}。"
+          "heading": "Google 已連線"
         },
         "copied": "已複製。請傳送給你的 Google 管理員。",
         "action": {
-          "onComputer": "請在你電腦上的 Orca 中進行「{{action}}」。",
           "makeNewKey": "建立新金鑰",
           "importKey": "匯入金鑰檔案",
           "allow": "允許 {{services}}",
@@ -5015,14 +5024,12 @@
           "copyForAdmin": "複製給管理員",
           "checkAgain": "再次檢查",
           "continue": "繼續",
-          "startOver": "重新開始"
+          "startOver": "重新開始",
+          "orOnComputer": "在你電腦上的 Orca 中{{action}}"
         },
         "otherAccount": "使用其他帳號",
         "letMe": "這次讓我來",
         "step": {
-          "headingCount": "換你了 · {{n}} / {{total}}",
-          "watching": "正在監看頁面",
-          "onComputer": "請在你電腦上的 Google Cloud 中完成此步驟。",
           "account": "登入 Google",
           "project": "建立專案",
           "apis": "開啟 {{services}}",
@@ -5033,14 +5040,11 @@
           "connect": "連線並檢查"
         },
         "done": "已完成",
-        "takeOver": "從這裡接手",
         "choice": {
           "gmail": "Gmail",
           "calendar": "Calendar",
           "files": "Drive、Docs 和 Sheets",
-          "gmailDescription": "搜尋及讀取郵件、撰寫草稿，並在你指示時寄出",
-          "calendarDescription": "查看、建立及移動活動",
-          "filesDescription": "尋找、讀取及編輯檔案"
+          "drive": "雲端硬碟"
         },
         "notes": {
           "project": {
@@ -5050,15 +5054,6 @@
           "apis": {
             "project": "確認頂端的專案是你剛剛建立的專案。",
             "enable": "按一下 <b>下一步</b>，然後按 <b>啟用</b>。"
-          },
-          "branding": {
-            "start": "按一下 <b>開始使用</b>。",
-            "name": "應用程式名稱 <b>Orca</b>，並將你的電子郵件做為支援電子郵件。",
-            "external": "對象：<b>外部</b>。",
-            "internal": "對象：<b>內部</b>。",
-            "either": "對象：Gmail 帳號選<b>外部</b>，工作帳號選<b>內部</b>。",
-            "contact": "將你的電子郵件做為聯絡電子郵件。",
-            "agree": "勾選 <b>我同意 Google API 服務：使用者資料政策</b>，然後按 <b>建立</b>。"
           },
           "links": {
             "domain": "在<b>應用程式網域</b>下，貼上首頁與隱私權政策的連結。",
@@ -5073,12 +5068,20 @@
             "type": "應用程式類型：<b>桌面應用程式</b>，然後按<b>建立</b>。",
             "agent": "若看到<b>使用此用戶端作為 AI 代理程式</b>，請勾選。",
             "download": "按一下<b>下載 JSON</b>。Orca 會儲存金鑰。"
+          },
+          "branding": {
+            "begin": "點按 <b>開始使用</b>",
+            "app": "應用程式名稱填 <b>Orca</b>",
+            "emails": "將你自己的電子郵件填入<b>支援</b>和<b>聯絡</b>",
+            "isExternal": "對象選擇<b>外部</b>",
+            "isInternal": "對象選擇<b>內部</b>",
+            "isEither": "Gmail 選擇<b>外部</b>，工作帳號選擇<b>內部</b>",
+            "accept": "勾選<b>我同意</b>，然後點按<b>建立</b>"
           }
         },
         "blocker": {
           "stoppedWhy": "設定已停止：{{reason}}",
           "stopped": "設定已停止。",
-          "paused": "設定在 {{step}} 暫停。目前為止的進度都已儲存。",
           "yourTurn": "換你了：{{step}}。",
           "noKey": "Orca 需要先取得應用程式的金鑰。",
           "keyGone": "這個應用程式的金鑰已失效：它已在 Google Cloud 中被移除。",
@@ -5088,10 +5091,33 @@
           "needsPermission": "快要完成了：請允許 {{services}}。Google 會逐項顯示核取方塊，請全部勾選。",
           "apiOff": "{{services}} 在 Google Cloud 中已關閉。",
           "adminBlocked": "你公司的 Google 管理員封鎖了 {{services}}。",
-          "checkFailed": "Orca 無法檢查 {{services}}。"
+          "checkFailed": "Orca 無法檢查 {{services}}。",
+          "pausedHere": "已在此暫停。目前為止的內容都已儲存。"
         },
-        "ownerStep": "步驟 {{step}} / 3",
-        "adminRequest": "請在管理控制台中將這個 Google 應用程式標示為信任（安全性 › API 控制 › 管理第三方應用程式存取權）：{{clientId}}"
+        "adminRequest": "請在管理控制台中將這個 Google 應用程式標示為信任（安全性 › API 控制 › 管理第三方應用程式存取權）：{{clientId}}",
+        "fallbackTitle": "Google 設定",
+        "endedCapsule": "Google 設定已結束",
+        "changeServices": "變更 {{bot}} 可使用的項目",
+        "changeAccount": "使用其他 Google 帳號",
+        "connectTitle": "連接 Google",
+        "connectHow": "{{bot}} 會在 Google Cloud 為你完成設定。",
+        "dontSetUp": "不要設定 Google",
+        "account": {
+          "which": "要使用哪個 Google 帳號？"
+        },
+        "services": {
+          "canUse": "{{bot}} 可以使用哪些項目？",
+          "changesToo": "它也可以讀取及變更你選取的內容。",
+          "findsNames": "它也會在你的聯絡人中查找名稱。"
+        },
+        "keepChatting": "你可以繼續聊天。",
+        "paused": "Google 設定已暫停",
+        "savedSoFar": "目前為止的內容都已儲存。",
+        "letBot": "讓 {{bot}} 處理",
+        "capsule": {
+          "stopped": "Google 設定已停止"
+        },
+        "stopSetup": "停止設定"
       },
       "importDone": {
         "heading": "匯入完成",
@@ -5116,61 +5142,61 @@
         "askedMany": "要求匯入 {{count}} 個項目"
       },
       "composio": {
-        "heading": "Composio",
-        "step": "第 {{index}} 步，共 {{total}} 步",
         "setUpTitle": "{{app}} 需要在 Composio 中進行一次性設定",
-        "setUpDeveloperApp": "在 {{app}} 的開發者網站建立開發者應用程式。Composio 的 {{app}} 頁面有相關說明。",
         "setUpAuthConfig": "在 Composio 中開啟 Auth Configs，新增 {{app}} 的設定，並貼上開發者應用程式的金鑰。",
-        "setUpCheckAgain": "回到這裡並選擇再次檢查。",
-        "setUpNotYet": "Composio 目前還沒有 {{app}} 的 Auth Config。",
         "openAuthConfigs": "開啟 Auth Configs",
         "appGuide": "{{app}} 頁面",
         "checkAgain": "再次檢查",
         "connectTitle": "連線 {{app}}",
         "connecting": "正在等待你於瀏覽器中完成登入",
-        "connectKeyNote": "會開啟 Composio 讓你輸入 {{app}} API 金鑰。金鑰由 Composio 保存，而非 Orca。",
-        "connectNote": "會在瀏覽器中從 Composio 開啟 {{app}} 的登入頁面。這項登入資訊由 Composio 保存，而非 Orca。",
-        "signInOnComposio": "在 Composio 的頁面上登入 {{app}}。",
         "openAgain": "重新開啟",
-        "cancel": "取消",
         "keyFirst": "請先新增 Composio 金鑰。",
-        "connect": "連線 {{app}}",
-        "byHandCopy": "複製 {{bot}} 的網址。",
-        "byHandPaste": "在 Composio 中開啟專案設定，接著開啟 Webhooks，然後貼上。",
         "byHandOpen": "開啟 Composio",
         "byHandDone": "已完成",
-        "byHandDoneNote": "接著 Orca 會啟用 {{trigger}} 並儲存 Composio 的簽章密鑰。",
-        "eventsTitle": "讓 Composio 在 {{trigger}} 時呼叫 {{bot}}",
-        "eventsReplaceNote": "你的 Composio 專案目前會將事件傳送至另一個位址。進行此設定後，事件會改為傳送到這裡，而該位址將不再收到事件。",
-        "eventsOneAddressNote": "Orca 會為你的登入啟用 {{trigger}}。Composio 專案的事件會彙集到 Orca 的同一個網址，再各自送給對應的機器人。",
-        "eventsDone": "✓ 已設定",
-        "eventsChosenByHand": "在 Composio 中手動設定",
         "eventsReplace": "更換並設定",
-        "eventsSetUp": "進行設定",
-        "eventsByHand": "我會在 Composio 中設定",
-        "keyAdded": "✓ 金鑰已新增",
-        "declined": "已撤銷",
         "keyRejectedTitle": "更換你的 Composio 金鑰",
         "keyTitle": "新增你的 Composio 金鑰",
         "keyRejectedNote": "Composio 不再接受已儲存的金鑰。請在 Composio 的「設定」>「API 金鑰」中建立新的金鑰。",
         "keyLabel": "Composio API 金鑰",
         "keyPlaceholder": "貼上你的金鑰",
-        "keyPurposeOnHost": "你的 Composio 專案金鑰可讓 {{host}} 上的機器人使用你在那裡連線的應用程式。金鑰會留在 {{host}} 上，機器人永遠看不到它。",
-        "keyPurpose": "你的 Composio 專案金鑰可讓你的機器人使用你在那裡連接的應用程式。它只會保留在你的電腦上；機器人永遠看不到它。",
-        "checking": "檢查中…",
         "replaceKey": "更換金鑰",
         "addKey": "新增按鍵",
         "getKey": "取得金鑰",
-        "dismiss": "關閉",
-        "goneHeading": "需要設定",
-        "ready": "就緒",
         "goneTitle": "{{bot}} 目前無法使用 {{app}}",
         "readyTitle": "{{bot}} 現在可以使用 {{app}}",
         "goneDetail": "請從機器人的「工具」重新設定。",
         "readyAs": "以 {{label}} 的身分。你的應用程式登入資訊由 Composio 保存。",
         "custody": "你的應用程式登入資訊由 Composio 保存。",
-        "browseOnComputer": "請在你電腦上的 Orca 中，從機器人的「工具」瀏覽更多應用程式。",
-        "browse": "瀏覽更多應用程式"
+        "browse": "瀏覽更多應用程式",
+        "setUpFirst": "先在 Composio 中設定 {{app}}",
+        "notSetUpYet": "尚未設定",
+        "setUpOnce": "這只需要做一次",
+        "setUpMakeApp": "為 {{app}} 建立開發者應用程式。Composio 的 <b>{{app}} 頁面</b>會說明如何操作",
+        "setUpAddConfig": "在 Composio 的 <b>Auth Configs</b> 中，使用該應用程式的金鑰為 {{app}} 新增一個設定",
+        "appGuideDoes": "如何建立開發者應用程式",
+        "finishInBrowser": "在瀏覽器中完成",
+        "capsule": {
+          "connected": "已連接 {{app}}",
+          "eventsDone": "Composio 會在 {{trigger}} 時呼叫 {{bot}}",
+          "keyAdded": "已新增 Composio 金鑰",
+          "keyAddedChange": "已新增 Composio 金鑰，變更"
+        },
+        "eventsStart": "在「{{trigger}}」時啟動 {{bot}}",
+        "eventsWhy": "Composio 會在每次發生時通知 {{bot}}。",
+        "eventsTakesOver": "Composio 現在會將事件傳送到另一個位址。原本的位址將不再收到事件。",
+        "replaceShort": "取代",
+        "setUpShort": "設定",
+        "byHandCopyLink": "點按<b>複製連結</b>",
+        "byHandPasteUrl": "在 Composio 的設定中，將其貼到 <b>Webhooks</b> 下方",
+        "byHandFinish": "回來後點按<b>完成</b>",
+        "eventsUseButtons": "讓 Orca 設定",
+        "setUpByHand": "手動設定",
+        "yourComputer": "你的電腦",
+        "keyStopped": "舊的金鑰已失效",
+        "fallbackTitle": "Composio 設定",
+        "connectKept": "Composio 會保管登入資訊，而不是 Orca。",
+        "keyForAll": "適用於你所有的 Bot。會保留在 {{host}} 上。",
+        "stopWaiting": "停止等待"
       },
       "webhookSetup": {
         "heading": "設定 webhook",
@@ -5195,7 +5221,16 @@
         "cantReach": "無法連線至 {{tool}}",
         "unsupported": "尚不支援 {{tool}}",
         "updateNeeded": "{{tool}} 需要較新版本的 Orca"
-      }
+      },
+      "step": {
+        "asks": "等待你處理",
+        "done": "已完成",
+        "current": "進行中",
+        "stopped": "已暫停",
+        "failed": "失敗",
+        "todo": "尚未開始"
+      },
+      "finishOnComputer": "在你電腦上的 Orca 中完成"
     },
     "eventRow": {
       "running": "執行中",
@@ -5402,8 +5437,7 @@
       "waitingUntil": "等待至 {{time}}",
       "updated": "已更新",
       "created": "已建立",
-      "ran": "已執行",
-      "didNotStart": "{{name}} 未啟動"
+      "ran": "已執行"
     },
     "botContext": {
       "soulUpdated": "靈魂已更新",
@@ -5417,6 +5451,35 @@
       "earlierMessages": "先前的訊息",
       "notCarriedOver": "未帶入",
       "carriedOver": "已帶入"
+    },
+    "card": {
+      "savedForLater": "已儲存「{{what}}」，供稍後查看",
+      "moreOptions": "更多選項",
+      "notNow": "暫時不要",
+      "copyLink": "複製連結",
+      "paste": "貼上"
+    },
+    "question": {
+      "fromChat": "來自「{{chat}}」",
+      "saved": "問題已儲存到「項目」",
+      "answer": "回答",
+      "notSent": "無法送出回答，請再試一次。",
+      "movedOn": "這個問題已有回答。",
+      "typeAnswer": "輸入你的回答",
+      "answering": "正在回答「{{question}}」",
+      "stopAnswering": "停止回答",
+      "ownWords": "用自己的話回答",
+      "readMore": "點一下以閱讀更多",
+      "wordsOnly": "這裡只能用文字回答。關閉此列後，即可在聊天中傳送檔案。",
+      "noLongerOpen": "這個問題已不需要回答。關閉此列即可返回聊天。",
+      "openInItems": "在「項目」中開啟"
+    },
+    "turnEffects": {
+      "automationUpdated": "已更新「{{name}}」",
+      "automationCreated": "已建立「{{name}}」",
+      "remembered_one": "已記住 {{count}} 件事",
+      "remembered_other": "已記住 {{count}} 則資訊",
+      "title": "變更內容"
     }
   },
   "sourceControl": {
@@ -6580,7 +6643,8 @@
       "openIssues": "尚未關閉的議題",
       "closedIssues": "已關閉的議題",
       "closedPullRequests": "已關閉的拉取請求",
-      "mergedPullRequests": "已合併的拉取請求"
+      "mergedPullRequests": "已合併的拉取請求",
+      "showMore": "顯示更多"
     },
     "itemDetailPage": {
       "checkPassed": "通過",
@@ -7653,6 +7717,8 @@
       "showMoreWorkers_other": "再顯示 {{count}} 個工作人員",
       "moreMatches_one": "還有 {{count}} 個符合。輸入更多名稱來縮小範圍。",
       "moreMatches_other": "還有 {{count}} 個符合。輸入更多名稱來縮小範圍。",
+      "moreRuns_one": "另外 {{count}} 次執行",
+      "moreRuns_other": "另外 {{count}} 次執行",
       "readFailedTitle": "無法載入對話",
       "runningCount": "{{count}} 個執行中",
       "needsYouCount": "{{count}} 個需要你處理",
@@ -7693,8 +7759,6 @@
     "items": {
       "chat": {
         "opensInItems": "在項目中開啟",
-        "moreItems": "另有 {{count}} 個",
-        "commentOn": "開啟",
         "marked": "已將 {{items}} 標為完成",
         "canceled": "已取消 {{items}}",
         "added": "已新增 {{items}}",
@@ -7713,12 +7777,10 @@
         "youMoved": "你已將 {{items}} 移至 {{status}}",
         "youChanged": "你已變更 {{items}}",
         "changes": "{{from}} → {{to}} · {{count}} 個變更",
-        "chipLabel": "{{title}}，{{status}}",
         "addedAndMoved": "已新增並將 {{items}} 移至 {{status}}",
         "addedAndAsked": "已新增並詢問你關於 {{items}} 的事",
         "addedAndDone": "已新增並將 {{items}} 標為完成",
         "addedAndCanceled": "已新增並取消 {{items}}",
-        "openChat": "開啟 {{chat}}",
         "byChat": {
           "moved": "{{chat}} 已將 {{items}} 移至 {{status}}",
           "askedYou": "{{chat}} 已詢問你關於 {{items}} 的事",
@@ -7735,7 +7797,25 @@
         "forBotLead": "致",
         "forBot": "致 {{name}}",
         "itemUpdate": "項目更新",
-        "itemUpdateForBot": "項目更新，致 {{name}}"
+        "itemUpdateForBot": "項目更新，致 {{name}}",
+        "card": {
+          "itemsAdded_one": "已新增 {{count}} 個項目",
+          "itemsAdded_other": "已新增 {{count}} 個項目",
+          "itemsDone_one": "已完成 {{count}} 個項目",
+          "itemsDone_other": "已完成 {{count}} 個項目",
+          "itemsUpdated_one": "已更新 {{count}} 個項目",
+          "itemsUpdated_other": "已更新 {{count}} 個項目",
+          "byYou": "由你操作",
+          "byAnotherAgent": "由另一個代理程式操作",
+          "inChat": "在「{{chat}}」中",
+          "newStatus": "新增 · {{status}}",
+          "forOwner": "給 {{name}}",
+          "stateWith": "{{state}} · {{context}}",
+          "commented": "已留言 · {{status}}",
+          "linkedTo": "已連結 {{name}} · {{status}}",
+          "linked": "已連結 · {{status}}",
+          "fromChat": "來自「{{chat}}」"
+        }
       },
       "status": {
         "planned": "已規劃",
@@ -7950,7 +8030,8 @@
         "heldImagesLimit": "你的回答會作為一則留言送出，一則留言最多包含 {{max}} 張照片。請移除一些後再試一次。",
         "heldSkillsLimit": "你的回答會作為一則留言送出，一則留言最多包含 {{max}} 個技能。請移除一些後再試一次。",
         "heldTextLimit": "你的回答會作為一則留言送出，一則留言最多 {{max}} 個字元。請縮短某則回答後再試一次。",
-        "sending": "正在傳送…"
+        "sending": "正在傳送…",
+        "answeredCount": "已回答 {{count}} / {{total}}"
       },
       "readFailedClosedPage": "無法讀取更多已關閉的事項。",
       "skillLimit": "訊息未傳送。請最多選擇 {{limit}} 個技能檔案後再試一次。",
@@ -8296,8 +8377,6 @@
       "startAgent": "啟動 {{agent}}",
       "stepReply": "第一條訊息",
       "retryFailed": "無法重試。請稍後再試。",
-      "subtitle": "你的新機器人 · 執行你的 {{agent}}",
-      "setup": "設定",
       "failed": "無法完成設定",
       "tryAgain": "重試",
       "reading": "正在瞭解你的環境…",
@@ -8326,7 +8405,9 @@
       "toolsDone": "已檢視你的 MCP 伺服器",
       "toolsNone": "還沒有 MCP 伺服器",
       "toolsOne": "1 個 MCP 伺服器：{{names}}",
-      "toolsMany": "{{count}} 個 MCP 伺服器：{{names}}"
+      "toolsMany": "{{count}} 個 MCP 伺服器：{{names}}",
+      "settingUp": "正在設定 {{name}}",
+      "fewMoments": "這需要一點時間。"
     },
     "accessRequest": {
       "review": "檢視"
