@@ -241,6 +241,7 @@
         "chatFrom": "{{chat}} · 來自 {{source}}",
         "kept": "Orca · {{chat}} 已覆寫",
         "owner": "你，在設定中",
+        "cli": "來自 Orca CLI",
         "bot": "忘記 · 來自 {{chat}}",
         "undo": "復原",
         "tidyUp": "整理 · 復原會還原它對 MEMORY.md 的所有變更"
@@ -1176,6 +1177,7 @@
       "unchecked": "無法檢查變更",
       "ignoredNamesMore": "{{names}} 及其他",
       "ignoredNamesCount": "{{names}} +{{value0}}",
+      "archiveHookOnlyInCheckout": "封存指令碼不會執行：它寫在此檢出的 orca.yaml 裡，但專案根目錄沒有 orca.yaml。",
       "ignoredUnchecked": "無法完整檢查忽略的檔案",
       "removeTitle": "移除工作區",
       "removeFolderMessage": "要從 Orca 移除「{{name}}」嗎？磁碟上的資料夾會保留。"
@@ -1198,7 +1200,8 @@
       "status": "狀態",
       "handOff": "交接",
       "handOffToAgent": "給代理程式",
-      "handOffToBot": "給機器人"
+      "handOffToBot": "給機器人",
+      "workspaceKept": "已保留「{{name}}」"
     },
     "workspaceRenameSheet": {
       "title": "重新命名工作區",
@@ -1312,7 +1315,9 @@
       "removeHostFailed": "無法移除主機。請重試。"
     },
     "worktreeDelete": {
-      "trustArchiveScriptFailed": "無法將封存指令碼設為信任。"
+      "trustArchiveScriptFailed": "無法將封存指令碼設為信任。",
+      "keptUnconfirmed": "無法透過 Git 確認，因此 Orca 保留了此工作區。",
+      "keptListed": "Git 顯示此路徑仍有檢出，因此 Orca 保留了此工作區。"
     }
   },
   "webShell": {
@@ -2078,6 +2083,7 @@
         "permissionAutoDescription": "代你審查核准要求",
         "permissionFullAccessCodexDescription": "從不詢問；可編輯任何檔案並使用網路",
         "permissionFullAccessDescription": "編輯或執行命令前從不詢問",
+        "permissionFullAccessSharedDescription": "編輯或執行命令前從不詢問",
         "permissionAgentSettings": "{{agent}} 設定",
         "permissionFromAgentSettings": "{{mode}}，來自 {{agent}} 設定",
         "clearDescription": "清除對話內容",
@@ -2463,7 +2469,6 @@
       "passed_other": "{{count}} 項通過",
       "neutral_one": "{{count}} 項中性",
       "neutral_other": "{{count}} 項中性",
-      "unavailable": "無法取得檢查結果",
       "stateOpen": "開放",
       "stateMerged": "已合併",
       "stateDraft": "草稿",
@@ -3262,10 +3267,8 @@
       "fromSender": "來自"
     },
     "backgroundTask": {
-      "monitoring": "監控背景任務",
       "stop": "停止",
       "stopTask": "停止 {{value0}}",
-      "stopAll": "停止背景任務",
       "agent": "背景代理程式",
       "workflow": "背景工作流程",
       "command": "背景命令",
@@ -3273,19 +3276,6 @@
       "task": "背景任務",
       "detailsUnavailable": "無法取得此工作階段的任務詳細資訊。",
       "outputFile": "輸出：{{value0}}",
-      "countAgents_one": "{{count}} 個代理程式",
-      "countAgents_other": "{{count}} 個代理程式",
-      "countShell_one": "{{count}} 個 Shell",
-      "countShell_other": "{{count}} 個 Shell",
-      "countShellCommandOne": "1 個 Shell 命令",
-      "countMonitors_one": "{{count}} 個監控項目",
-      "countMonitors_other": "{{count}} 個監控項目",
-      "countWorkflows_one": "{{count}} 個工作流程",
-      "countWorkflows_other": "{{count}} 個工作流程",
-      "countTasks_one": "{{count}} 個任務",
-      "countTasks_other": "{{count}} 個任務",
-      "headerTotalCount_one": "{{count}} 個背景任務",
-      "headerTotalCount_other": "{{count}} 個背景任務",
       "stateWorking": "工作中",
       "stateMonitoring": "監控中",
       "stateWaiting": "等待",
@@ -3299,21 +3289,7 @@
       "groupShell": "Shell 命令",
       "groupMonitors": "監控項目",
       "groupWorkflows": "工作流程",
-      "groupTasks": "任務",
-      "stateWorkingCount_one": "處理中：{{value0}}",
-      "stateWorkingCount_other": "處理中：{{value0}}",
-      "stateMonitoringCount_one": "監控中：{{value0}}",
-      "stateMonitoringCount_other": "監控中：{{value0}}",
-      "stateWaitingCount_one": "等待中：{{value0}}",
-      "stateWaitingCount_other": "等待中：{{value0}}",
-      "stateBlockedCount_one": "受阻：{{value0}}",
-      "stateBlockedCount_other": "受阻：{{value0}}",
-      "stateDoneCount_one": "已完成：{{value0}}",
-      "stateDoneCount_other": "已完成：{{value0}}",
-      "stateIdleCount_one": "已停止：{{value0}}",
-      "stateIdleCount_other": "已停止：{{value0}}",
-      "stateUnverifiableCount_one": "無法取得狀態：{{value0}}",
-      "stateUnverifiableCount_other": "無法取得狀態：{{value0}}"
+      "groupTasks": "任務"
     },
     "bulkCloseSheetActions": {
       "closeOtherTabs": "關閉其他分頁"
@@ -3612,6 +3588,7 @@
       "pluginInputRequired": "{{agent}} 已停止，因為「{{plugin}}」外掛正在終端機窗格中等待輸入。請在聊天工作階段中停用此外掛，或在 {{agent}} 終端機中執行任務。",
       "hostFault": "Orca 遇到問題，因此此操作未完成。",
       "hostFaultTryAgain": "Orca 遇到問題，因此此操作未完成。請重試。",
+      "hostDiskFull": "{{agent}} 已停止，因為執行此聊天的電腦磁碟空間已滿。",
       "hostStopped": "{{agent}} 始終未完成啟動，因此 Orca 已將其停止。",
       "providerRateLimited": "{{agent}} 受到速率限制，正在重試。",
       "providerRetrying": "{{agent}} 遇到暫時性問題，正在重試。",
@@ -3734,6 +3711,7 @@
       "botToolsGatewayOutdated": "{{agent}} 的閘道仍在執行舊版 Orca 外掛，因此此機器人的工具無法以機器人身分運作。請執行 `hermes gateway stop`，然後開始新的聊天。",
       "launchPreparationFailed": "Orca 無法在執行此聊天的電腦上準備啟動 {{agent}}。",
       "conversationOpenElsewhere": "Codex 尚未關閉此對話。請稍後重試，或關閉其他 Codex 終端機。",
+      "conversationHeldByOrcaServer": "Orca 自己的 Codex 伺服器仍佔用此對話。請關閉其他 Codex 聊天，等待約兩分鐘後再試一次。",
       "conversationOpenInTerminal": "{{agent}} 已在另一個終端機中執行此對話。請在該處結束 {{agent}} 或關閉該終端機，以便在此繼續。",
       "chooseClaudeAccount": "請在 Claude 帳戶設定中選擇或新增一個。",
       "chooseClaudeAccountThenRunCommand": "請在 Claude 帳戶設定中選擇或新增一個，然後重新執行 /{{command}}。",
@@ -3999,11 +3977,6 @@
       "uncheckable": "Orca 無法檢查此終端機中正在執行的內容。請再試一次。",
       "unconfirmed": "Orca 無法確認聊天已開啟。再試一次前請檢查你的分頁。",
       "workerTaskOpen": "此終端機仍有進行中的背景任務。該任務結束後再試一次。"
-    },
-    "textSizeSheet": {
-      "chatTitle": "聊天文字",
-      "size": "大小",
-      "moreChat": "更多文字設定"
     },
     "terminalToolbar": {
       "directionPad": "方向鍵",
@@ -4561,11 +4534,6 @@
       "switchAccount": "切換帳戶",
       "accounts": "帳戶",
       "accountUnavailable": "此聊天無法移到其他帳戶。請改為交接給其他代理程式。",
-      "title": "用量上限",
-      "titleSession": "工作階段上限",
-      "titleWeekly": "每週上限",
-      "titleWeeklyModel": "模型每週上限",
-      "titleCredits": "額外用量上限",
       "metaReset": "已重設",
       "metaResets": "{{time}} 重設",
       "metaLimitedAccount": "{{account}} · {{time}}",
@@ -4940,8 +4908,6 @@
         "template": "範本",
         "dismiss": "關閉",
         "notSent": "無法傳送給機器人。請再試一次。",
-        "notNow": "暫不",
-        "heading": "新機器人",
         "runsOn": "在 {{agent}} 上執行",
         "runsOnLike": "在 {{agent}} 上執行，與 {{bot}} 相同",
         "asksFor": "需要 {{agent}}",
@@ -4951,7 +4917,9 @@
         "agentOff": "在 {{computer}} 的代理設定中已關閉",
         "cantRunOn": "無法在 {{computer}} 上執行",
         "respondOnDesktop": "在桌面版開啟此對話以回覆。",
-        "updateAndRespondOnDesktop": "更新提出伺服器，並在桌面版開啟此對話以回覆。"
+        "updateAndRespondOnDesktop": "更新提出伺服器，並在桌面版開啟此對話以回覆。",
+        "fallbackTitle": "新 bot 提議",
+        "createdCapsule": "已建立 {{name}}"
       },
       "toolAdded": {
         "added": "已新增",
@@ -4971,8 +4939,15 @@
         "noCalls": "尚無呼叫",
         "lastCall": "上次呼叫 {{ago}}",
         "copied": "已複製",
-        "copyUrl": "複製 URL",
-        "copyFailed": "無法複製。請再試一次"
+        "copyFailed": "無法複製。請再試一次",
+        "named": "Webhook「{{name}}」",
+        "urlInSettings": "在 {{bot}} 設定的「Webhooks」中",
+        "urlOnComputer": "請在電腦上的 Orca 複製其 URL",
+        "ready": "{{name}} 已就緒",
+        "gettingLink": "正在取得連結…",
+        "pasteLink": "將連結貼到要呼叫它的服務中。",
+        "linkTitle": "Webhook 連結",
+        "keyHidden": "這裡不顯示金鑰。「複製連結」會包含金鑰。"
       },
       "memory": {
         "added": "新增了",
@@ -4982,9 +4957,6 @@
         "openMemory": "開啟記憶"
       },
       "google": {
-        "receipt": {
-          "change": "變更"
-        },
         "path": {
           "title": "要如何設定？",
           "doIt": "幫我處理",
@@ -5043,8 +5015,7 @@
         "choice": {
           "gmail": "Gmail",
           "calendar": "Calendar",
-          "files": "Drive、Docs 和 Sheets",
-          "drive": "雲端硬碟"
+          "files": "Drive、Docs 和 Sheets"
         },
         "notes": {
           "project": {
@@ -5120,26 +5091,15 @@
         "stopSetup": "停止設定"
       },
       "importDone": {
-        "heading": "匯入完成",
         "title": "{{name}} 已從 {{app}} 移入",
-        "open": "開啟",
-        "stayed": "保留在 {{app}}：{{things}}。{{app}} 中沒有任何變更。",
         "unchanged": "{{app}} 中沒有任何變更。",
-        "paused": "自動化已暫停，以免重複執行。在 {{app}} 中關閉舊機器人後，再將其開啟。",
-        "soulOnComputer": "請在你電腦上的 Orca 中開啟靈魂與記憶。"
-      },
-      "importPlan": {
-        "comes": "已傳入",
-        "changed": "帶著變更移入",
-        "already": "已在此處",
-        "stays": "保留在 {{app}}",
-        "fromAgain": "再次從 {{app}} 移入",
-        "from": "從 {{app}}",
-        "selected": "已選取 {{chosen}} / {{total}} · 金鑰與登入資訊一律不會複製",
-        "importOne": "匯入 1 個項目",
-        "importMany": "匯入 {{count}} 個項目",
-        "askedOne": "要求匯入 1 個項目",
-        "askedMany": "要求匯入 {{count}} 個項目"
+        "soulOnComputer": "請在你電腦上的 Orca 中開啟靈魂與記憶。",
+        "automations_one": "{{count}} 個自動化",
+        "automations_other": "{{count}} 個自動化",
+        "pausedTitle": "{{things}}已暫停",
+        "pausedWhy": "舊的 {{name}} 關閉後，再開啟這些自動化。",
+        "openAutomations": "開啟自動化",
+        "stayedUnchanged": "{{things}} 保留在 {{app}}，未做任何變更。"
       },
       "composio": {
         "setUpTitle": "{{app}} 需要在 Composio 中進行一次性設定",
@@ -5167,6 +5127,7 @@
         "goneDetail": "請從機器人的「工具」重新設定。",
         "readyAs": "以 {{label}} 的身分。你的應用程式登入資訊由 Composio 保存。",
         "custody": "你的應用程式登入資訊由 Composio 保存。",
+        "browseOnComputer": "請在你電腦上的 Orca 中，從機器人的「工具」瀏覽更多應用程式。",
         "browse": "瀏覽更多應用程式",
         "setUpFirst": "先在 Composio 中設定 {{app}}",
         "notSetUpYet": "尚未設定",
@@ -5199,19 +5160,14 @@
         "stopWaiting": "停止等待"
       },
       "webhookSetup": {
-        "heading": "設定 webhook",
-        "on": "開啟",
-        "hint": "將你的服務指向此 URL",
-        "gettingUrl": "正在取得 URL…",
-        "keyAndSecret": "金鑰與簽署密鑰",
         "headerKey": "標頭金鑰",
         "copy": "複製",
         "signingSecret": "簽署密鑰",
-        "noSecret": "無",
         "sampleCall": "範例呼叫",
-        "sampleNote": "會啟動一次真實執行",
         "send": "傳送",
-        "copiedReceipt": "✓ 已複製 URL"
+        "keysShort": "金鑰與簽名金鑰",
+        "notSet": "無",
+        "startsRealRun": "會啟動一次實際執行"
       },
       "tool": {
         "needsSignIn": "{{tool}} 需要登入",
@@ -5230,7 +5186,20 @@
         "failed": "失敗",
         "todo": "尚未開始"
       },
-      "finishOnComputer": "在你電腦上的 Orca 中完成"
+      "finishOnComputer": "在你電腦上的 Orca 中完成",
+      "importPlan": {
+        "bringAgain": "再次從 {{app}} 匯入 {{name}}",
+        "bring": "從 {{app}} 匯入 {{name}}",
+        "things": "將匯入 {{count}} 個項目。",
+        "nothingPicked": "未選取任何項目。",
+        "pick": "選擇要匯入的項目",
+        "bringOver": "匯入",
+        "bringing": "正在匯入 {{name}}",
+        "neverCopied": "金鑰與登入資訊絕不會被複製。",
+        "leftOutTitle": "已排除",
+        "alreadyTitle": "已存在",
+        "staysTitle": "保留在 {{app}}"
+      }
     },
     "eventRow": {
       "running": "執行中",
@@ -5735,6 +5704,7 @@
       "discardConfirmMessage": "要放棄「{{path}}」的變更嗎？此操作無法復原。",
       "discardButton": "放棄",
       "switchBranchTitle": "切換分支",
+      "loadBranchesFailed": "無法載入分支",
       "prCreatedTitle": "已建立 PR",
       "openPrWithWarning": "要在瀏覽器中開啟嗎？\n\n{{warning}}",
       "openPrMessage": "要在瀏覽器中開啟嗎？"
@@ -5865,7 +5835,8 @@
     },
     "commitRunners": {
       "commitFailed": "提交失敗",
-      "actionFailed": "原始碼控制操作失敗"
+      "actionFailed": "原始碼控制操作失敗",
+      "unconfirmed": "尚未確認提交。再次提交前請先檢查提交紀錄。"
     },
     "loaders": {
       "loadFailed": "無法載入原始碼控制",
@@ -6683,6 +6654,7 @@
     "listErrors": {
       "connectJiraFailed": "連線至 Jira 失敗",
       "connectLinearFailed": "連線至 Linear 失敗",
+      "createIssueUnconfirmed": "尚未確認建立。再次建立前請先檢查議題。",
       "createLinearIssueFailed": "建立 Linear 議題失敗",
       "createProviderIssueFailed": "建立 {{provider}} 議題失敗",
       "createTaskFailed": "建立任務失敗",
@@ -7070,17 +7042,20 @@
       "changeTemplate": "變更「{{name}}」範本"
     },
     "connectorOffer": {
-      "connected": "已連線",
       "paused": "已暫停，直到 {{host}} 登入 Orca。",
-      "onComputer": "在你的電腦上，從此聊天中的卡片於 Orca 連線。",
-      "addGitHubAccess": "在你的電腦上，從此聊天中的卡片於 Orca 新增存放庫或組織。",
-      "addWorkspace": "在你的電腦上，從此聊天中的卡片於 Orca 新增另一個工作區。",
-      "slack": "在 Slack 頻道和私信中與機器人聊天。",
-      "google": "讓機器人在你的 Gmail、行事曆和 Drive 中工作，並在收到新郵件時啟動自動化。",
-      "linear": "透過 @ 提及機器人或將議題分配給它來交辦工作，並在 Linear 事件發生時啟動自動化。",
-      "github": "透過 @提及 給機器人派活，並在 GitHub 事件發生時啟動自動化。",
-      "heading": "連線服務",
-      "connect": "連線 {{service}}"
+      "connect": "連線 {{service}}",
+      "slackWhy": "從 Slack 傳訊息給 {{bot}}。",
+      "googleWhy": "讓 {{bot}} 使用你的郵件、日曆和檔案。",
+      "linearWhy": "將 Linear 的議題交給 {{bot}}。",
+      "githubWhy": "在議題和 PR 中提及 {{bot}}。",
+      "ghSignedOut": "{{host}} 上的 GitHub 已登出",
+      "ghRunLogin": "請在那裡執行 gh auth login。",
+      "copyCommand": "複製命令",
+      "addAccess": "新增存取權限",
+      "addMore": "讓 {{bot}} 存取更多 {{service}} 內容",
+      "moreGitHub": "更多存放庫或組織",
+      "moreWorkspaces": "另一個工作區",
+      "connectedCapsule": "{{service}} 已連線"
     },
     "section": {
       "title": "機器人",
@@ -8555,8 +8530,10 @@
       "signInFailure": {
         "unsupported": "尚不支援此應用程式。",
         "unavailable": "無法連線到此應用程式。請檢查網址後再試一次。",
+        "privateSignInServer": "此應用程式的登入伺服器 {{origin}} 位於私人位址。Orca 會阻擋位於公開位址的應用程式連到該伺服器。",
         "noTool": "這個機器人已經沒有那個工具了。",
         "desktopOnly": "請在 {{host}} 上的 Orca 中登入。",
+        "noKeyring": "這台電腦沒有系統金鑰圈，因此 Orca 無法在此儲存登入資訊。",
         "denied": "未獲准存取。",
         "expired": "登入已逾期。請再試一次。",
         "couldNotSignIn": "無法登入。請再試一次。"
@@ -8740,6 +8717,13 @@
         "already": "{{workspace}} 的 Slack 已有 Orca。請在 Slack 中按「允許」以加入 {{name}}。",
         "waitingDetail": "請在 Slack 中完成設定。如果需要管理員核准 Orca，請在核准後返回此處。",
         "continue": "在 Slack 中繼續"
+      },
+      "admin": {
+        "ask": "請求管理員核准",
+        "asked": "已通知你的 Slack 管理員。",
+        "check": "重新檢查",
+        "denied": "Slack 未允許此操作。只有你的 Slack 管理員才能更改。",
+        "noAnswer": "你的 Slack 管理員尚未答覆。"
       }
     },
     "cloudSignIn": {
@@ -9690,6 +9674,7 @@
       "workspaceHostAmbiguous": "其工作區跨越多個主機，因此沒有唯一的擁有者。"
     },
     "runFailures": {
+      "precheckExitLine": "結束代碼 {{exitCode}} · {{line}}",
       "noDispatchHost": "沒有可用來啟動自動化的 Orca 視窗。",
       "unevaluableSchedule": "Orca 無法評估此自動化，已略過此次執行。",
       "noRunnableHost": "此自動化沒有可供執行的主機。",
@@ -9747,6 +9732,7 @@
       "agentCommandMissing": "自動化代理程式未啟動；此主機無法執行其命令（{{missingCommandLine}}）。",
       "agentNoResultWithin6h": "{{agent}} 未在 6 小時內回報結果。請先開啟聊天，再重新執行。",
       "agentUnconfirmedAfterRestart": "Orca 重新啟動後，{{agent}} 無法確認此次執行。請先開啟其工作區，再重新執行。",
+      "agentStoppedOnError": "{{agent}} 因錯誤而停止，未完成此次執行。",
       "agentStoppedReporting": "{{agent}} 已停止回報此次執行的結果。請先開啟聊天，再重新執行。",
       "blocked": {
         "trustWorkspace": "代理程式正在等待你信任此資料夾。",
@@ -9898,6 +9884,11 @@
                 "message": "Codex 用量將在下次執行 Codex 時更新。"
               }
             },
+            "muse": {
+              "notReported": {
+                "label": "此時段尚無用量"
+              }
+            },
             "1804cd8c3f": "正在重新整理登入",
             "bf2e739f18": "登入不可用",
             "f8f0f9d8cc": "網路問題",
@@ -9949,6 +9940,9 @@
           },
           "StatusBar": {
             "c676918adc": "系統預設"
+          },
+          "UsageRosterPanel": {
+            "earlierReading": "較早的讀數：{{time}}"
           }
         }
       }
@@ -10054,6 +10048,7 @@
           "museApiKeySignIn": "無法取得 Muse 用量。Muse 是以 API 金鑰登入，而不是訂閱方案。",
           "museNoAllowance": "無法取得 Muse 用量。這個帳戶沒有 Muse 訂閱額度。",
           "museAllowanceNotReported": "無法取得 Muse 用量。Muse 未回報訂閱額度。",
+          "museUsageNotReported": "Muse 尚未回報此時段的用量。下次使用 Muse 後會顯示。",
           "opencodeGoFailedStatus": "OpenCode Go 用量請求失敗（{{status}}）",
           "opencodeGoFailedNetwork": "OpenCode Go 用量請求失敗（網路錯誤）",
           "opencodeGoFailedErrorName": "OpenCode Go 用量請求失敗（{{errorName}}）",
@@ -10078,6 +10073,7 @@
           "antigravityNoQuotaReported": "無法取得 Antigravity 用量。Antigravity CLI 未回報配額。",
           "antigravityNoQuotaReportedExit": "無法取得 Antigravity 用量。Antigravity CLI 未回報配額（結束代碼 {{code}}）。",
           "antigravitySignedOut": "無法取得 Antigravity 用量。請使用 `agy` 登入，以回報這個帳戶的配額。",
+          "antigravityAccountUnconfirmed": "無法取得 Antigravity 用量。Orca 無法確認這份用量屬於哪個帳戶。請重新整理用量後再試一次。",
           "antigravityRefreshCancelled": "已取消重新整理 Antigravity 用量。",
           "antigravityCliTooOld": "Antigravity 用量需要 agy {{minVersion}} 或更新版本（目前為 {{detectedVersion}}）。請更新 agy CLI，以在狀態列中顯示配額。",
           "antigravityCliVersionUnreadable": "無法取得 Antigravity 用量，因為無法讀取 agy CLI 版本。請將 agy 更新至 {{minVersion}} 或更新版本。",
@@ -10622,6 +10618,18 @@
       "placeholder": "電子郵件",
       "title": "輸入您的工作電子郵件",
       "unknownCompany": "此電子郵件尚未設定公司登入。"
+    }
+  },
+  "github": {
+    "hiddenComment": {
+      "abuse": "{{author}} 的留言已標記為濫用",
+      "duplicate": "{{author}} 的留言已標記為重複",
+      "lowQuality": "{{author}} 的留言已標記為低品質",
+      "offTopic": "{{author}} 的留言已標記為離題",
+      "outdated": "{{author}} 的留言已標記為過時",
+      "resolved": "{{author}} 的留言已標記為已解決",
+      "spam": "{{author}} 的留言已標記為垃圾內容",
+      "hidden": "{{author}} 的隱藏留言"
     }
   }
 }
